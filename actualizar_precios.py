@@ -114,12 +114,57 @@ def fetch_materials_from_csv_or_prev(prev_materials: dict[str, Any]) -> dict[str
 
     return materials
 
+def fetch_icdv_one(prev_icdv: dict[str, Any]) -> dict[str, Any]:
+    """
+    Actualiza el factor ICDV ONE.
+    Permite definirlo mediante la variable de entorno ICDV_ONE_VALUE
+    (o calculando ICDV_ACTUAL / ICDV_BASE si ambas variables existen).
+    Si no hay override, conserva el último valor válido.
+    """
+    now = datetime.now(timezone.utc).isoformat()
+
+    env_val = os.getenv("ICDV_ONE_VALUE")
+    if env_val:
+        try:
+            return {
+                "value": round(float(env_val), 4),
+                "source": "ONE-OVERRIDE",
+                "stale": False,
+                "updated_at": now,
+            }
+        except ValueError:
+            pass
+
+    env_base = os.getenv("ICDV_BASE")
+    env_actual = os.getenv("ICDV_ACTUAL")
+    if env_base and env_actual:
+        try:
+            base = float(env_base)
+            actual = float(env_actual)
+            if base > 0:
+                return {
+                    "value": round(actual / base, 4),
+                    "source": "ONE-CALC",
+                    "stale": False,
+                    "updated_at": now,
+                }
+        except ValueError:
+            pass
+
+    return {
+        "value": prev_icdv.get("value", 1.0000),
+        "source": prev_icdv.get("source", "ONE"),
+        "stale": False,
+        "updated_at": prev_icdv.get("updated_at"),
+    }
 
 def main() -> None:
     data = load_previous()
     now = datetime.now(timezone.utc).isoformat()
 
     prev_usd = data.get("macro", {}).get("usd_dop", {}).get("value", 60.50)
+    prev_icdv = data.get("macro", {}).get("icdv_one", {"value": 1.0000, "source": "ONE", "updated_at": None})
+    data["macro"]["icdv_one"] = fetch_icdv_one(prev_icdv)
     data["macro"]["usd_dop"] = fetch_usd_dop(prev_usd)
     data["materials"] = fetch_materials_from_csv_or_prev(data.get("materials", {}))
     data["updated_at"] = now
@@ -130,6 +175,7 @@ def main() -> None:
     )
     print(
         f"Actualizado {OUTPUT_FILE} | USD/DOP={data['macro']['usd_dop']['value']} "
+        f"| ICDV={data['macro']['icdv_one']['value']} "
         f"| Materiales={len(data['materials'])} -> {now}"
     )
 
