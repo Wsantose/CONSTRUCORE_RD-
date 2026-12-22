@@ -2,6 +2,7 @@ import csv
 import json
 import os
 import urllib.request
+import re
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -10,6 +11,62 @@ OUTPUT_FILE = Path("precios_live.json")
 DEFAULT_SOURCES = ["propia", "ferremix", "max", "ochoa", "innova", "tonos"]
 FX_API_URL = "https://open.er-api.com/v6/latest/USD"
 
+def fetch_price_from_url(url):
+    req = urllib.request.Request(
+        url,
+        headers={"User-Agent": "Mozilla/5.0 (compatible; ConstrucoreBot/1.0)"}
+    )
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        html = resp.read().decode("utf-8", errors="ignore")
+
+    for block in re.findall(
+        r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>',
+        html,
+        re.S | re.I,
+    ):
+        try:
+            obj = json.loads(block.strip())
+            items = obj if isinstance(obj, list) else [obj]
+            for it in items:
+                offers = it.get("offers")
+                if isinstance(offers, dict) and offers.get("price"):
+                    return float(str(offers["price"]).replace(",", ""))
+        except Exception:
+            pass
+
+    m = re.search(
+        r'property=["\']product:price:amount["\']\s+content=["\']([\d.,]+)["\']',
+        html,
+        re.I,
+    )
+    if m:
+        return float(m.group(1).replace(",", ""))
+
+    return None
+
+def apply_web_prices(data, csv_path="urls_suplidores.csv"):
+    try:
+        with open(csv_path, newline="", encoding="utf-8") as f:
+            for row in csv.DictReader(f):
+                code = row["code"].strip()
+                source = row["source"].strip()
+                url = row["url"].strip()
+                includes_itbis = row.get("includes_itbis", "true").strip().lower() == "true"
+                factor = float(row.get("factor_conversion", "1") or 1)
+                if not url:
+                    continue
+                try:
+                    raw = fetch_price_from_url(url)
+                    if raw is not None:
+                        price = (raw / 1.18 if includes_itbis else raw) * factor
+                        data.setdefault("materials", {}).setdefault(code, {})[source] = round(price, 2)
+                        print(f"[WEB OK] {code} ({source}): {round(price, 2)}")
+                    else:
+                        print(f"[WEB SIN PRECIO] {code} ({source}) -> se mantiene respaldo CSV")
+                except Exception as e:
+                    print(f"[WEB ERROR] {code} ({source}): {e} -> se mantiene respaldo CSV")
+    except FileNotFoundError:
+        pass
 
 def load_previous() -> dict[str, Any]:
     if OUTPUT_FILE.exists():
@@ -168,6 +225,7 @@ def main() -> None:
     data["macro"]["usd_dop"] = fetch_usd_dop(prev_usd)
     data["materials"] = fetch_materials_from_csv_or_prev(data.get("materials", {}))
     data["updated_at"] = now
+    apply_web_prices(data)
 
     OUTPUT_FILE.write_text(
         json.dumps(data, ensure_ascii=False, indent=2),
