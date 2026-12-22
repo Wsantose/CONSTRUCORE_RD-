@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-22T18:24:35.202023+00:00",
+  "updated_at": "2026-12-22T19:39:41.616492+00:00",
   "macro": {
     "usd_dop": {
       "value": 61.4912,
       "source": "open.er-api.com",
       "stale": false,
-      "updated_at": "2026-12-22T18:24:35.202062+00:00"
+      "updated_at": "2026-12-22T19:39:41.616540+00:00"
     },
     "icdv_one": {
       "value": 1.0,
@@ -63,6 +63,1253 @@
           "includes_itbis": false,
           "stale": false,
           "updated_at": "2026-12-22T18:24:35.720523+00:00"
+        }
+      }
+    },
+    "MAT-03-30-00-01": {
+      "category": "MAT",
+      "unit": "funda",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 515.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 540.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 535.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 545.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 530.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 538.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-03-30-00-02": {
+      "category": "MAT",
+      "unit": "m3",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 1320.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 1500.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 1480.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 1520.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 1440.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 1460.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-03-30-00-03": {
+      "category": "MAT",
+      "unit": "m3",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 1550.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 1700.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 1680.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 1710.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 1640.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 1660.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-03-30-00-04": {
+      "category": "MAT",
+      "unit": "p2",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 82.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 90.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 88.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 92.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 86.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 89.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-03-20-00-01": {
+      "category": "MAT",
+      "unit": "qq",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 3720.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 3890.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 3860.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 3910.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 3840.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 3870.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-03-20-00-02": {
+      "category": "MAT",
+      "unit": "m2",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 185.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 200.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 198.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 205.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 192.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 196.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-04-22-00-01": {
+      "category": "MAT",
+      "unit": "und",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 46.5,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 49.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 48.5,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 50.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 47.5,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 48.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-07-14-00-01": {
+      "category": "MAT",
+      "unit": "cub",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 6500.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 6950.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 6890.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 7050.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 6790.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 6720.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-07-14-00-02": {
+      "category": "MAT",
+      "unit": "gal",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 1100.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 1210.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 1190.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 1230.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 1160.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 1150.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-09-30-00-01": {
+      "category": "MAT",
+      "unit": "m2",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 645.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 710.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 695.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 720.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 680.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 690.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-09-30-00-02": {
+      "category": "MAT",
+      "unit": "funda",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 385.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 420.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 415.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 430.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 405.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 410.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-09-30-00-03": {
+      "category": "MAT",
+      "unit": "fda",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 136.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 156.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 150.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 160.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 144.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 150.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-09-91-00-01": {
+      "category": "MAT",
+      "unit": "cub",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 4400.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 4700.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 4680.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 4750.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 4620.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 4550.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-22-11-00-01": {
+      "category": "MAT",
+      "unit": "gl",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 610.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 660.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 655.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 670.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 645.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 650.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-22-41-00-01": {
+      "category": "MAT",
+      "unit": "jgo",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 5900.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 6350.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 6280.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 6450.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 6190.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 6250.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-22-41-00-02": {
+      "category": "MAT",
+      "unit": "jgo",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 3900.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 4220.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 4180.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 4300.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 4100.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 4150.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-22-41-00-03": {
+      "category": "MAT",
+      "unit": "jgo",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 4280.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 4620.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 4580.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 4700.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 4490.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 4550.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-22-41-00-04": {
+      "category": "MAT",
+      "unit": "jgo",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 3250.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 3500.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 3480.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 3560.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 3400.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 3450.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-22-41-00-05": {
+      "category": "MAT",
+      "unit": "jgo",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 2680.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 2920.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 2880.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 2980.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 2800.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 2850.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-22-41-00-06": {
+      "category": "MAT",
+      "unit": "und",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 390.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 435.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 425.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 445.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 410.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 420.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-26-05-00-01": {
+      "category": "MAT",
+      "unit": "ml",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 172.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 190.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 188.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 192.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 182.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 185.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-08-11-00-01": {
+      "category": "MAT",
+      "unit": "und",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 6450.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 6980.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 6900.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 7100.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 6780.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 6850.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-08-51-00-01": {
+      "category": "MAT",
+      "unit": "und",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 2950.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 3220.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 3180.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 3280.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 3100.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 3150.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-12-35-00-01": {
+      "category": "MAT",
+      "unit": "ml",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 5050.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 5520.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 5450.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 5600.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 5350.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 5400.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-12-36-00-01": {
+      "category": "MAT",
+      "unit": "ml",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 4880.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 5320.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 5250.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 5400.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 5150.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 5200.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-26-24-00-01": {
+      "category": "MAT",
+      "unit": "und",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 5950.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 6550.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 6450.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 6680.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 6320.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 6400.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "MAT-26-27-00-01": {
+      "category": "MAT",
+      "unit": "pto",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 450.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 495.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 490.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 510.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 478.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 485.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "EQ-03-30-00-01": {
+      "category": "EQ",
+      "unit": "dia",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 2000.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 2250.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 2200.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 2300.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 2150.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 2200.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        }
+      }
+    },
+    "EQ-31-23-00-01": {
+      "category": "EQ",
+      "unit": "m3",
+      "currency": "DOP",
+      "prices": {
+        "propia": {
+          "price": 240.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ferremix": {
+          "price": 265.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "ochoa": {
+          "price": 260.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "innova": {
+          "price": 270.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "max": {
+          "price": 255.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
+        },
+        "tonos": {
+          "price": 260.0,
+          "includes_itbis": false,
+          "stale": false,
+          "updated_at": "2026-12-22T19:39:41.964857+00:00"
         }
       }
     }
