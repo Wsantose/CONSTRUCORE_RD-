@@ -2,7 +2,6 @@ name: Actualizar Precios Construcore RD
 
 on:
   schedule:
-    # 10:00 UTC = 6:00 AM AST (Santo Domingo, sin horario de verano)
     - cron: "0 10 * * *"
   workflow_dispatch:
 
@@ -32,7 +31,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Sin cambios en precios_live.json"
           else
-            git commit -m "chore: actualizar precios_live.json"
+            git commit -m "chore: actualizar precios"
             git push
-          
-          
+          fi
