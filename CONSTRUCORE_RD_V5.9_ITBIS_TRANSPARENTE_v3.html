@@ -2538,25 +2538,33 @@ function resetIcdvIndexation() {
         return res.json();
       })
       .then(function (data) {
-        if (!window.RESOURCES) return;
-
-        // Si el JSON viene directo como { "MAT-03-30-00-01": { ... } } o dentro de data.resources / data.precios
-        const live = data.resources || data.precios || data;
-
-        Object.keys(live).forEach(function (codigo) {
-          if (window.RESOURCES[codigo] && typeof live[codigo] === "object") {
-            Object.assign(window.RESOURCES[codigo], live[codigo]);
+        // 1. Actualizar dólar (US$) e ICDV ONE desde macro
+        if (data.macro) {
+          if (data.macro.usd_dop && data.macro.usd_dop.value) {
+            const usdEl = document.getElementById("usdRate");
+            if (usdEl) usdEl.value = Number(data.macro.usd_dop.value).toFixed(2);
           }
-        });
-
-        // Recalcula la tabla automáticamente si la función existe en la app
-        if (typeof recalcAll === "function") {
-          recalcAll();
+          if (data.macro.icdv_one && data.macro.icdv_one.value) {
+            const idcvEl = document.getElementById("idcvInput");
+            if (idcvEl) idcvEl.value = Number(data.macro.icdv_one.value).toFixed(4);
+          }
         }
-        console.log("Precios actualizados desde precios_live.json");
+
+        // 2. Actualizar materiales cuando existan en data.materials
+        if (data.materials && window.RESOURCES) {
+          Object.keys(data.materials).forEach(function (codigo) {
+            if (window.RESOURCES[codigo] && typeof data.materials[codigo] === "object") {
+              Object.assign(window.RESOURCES[codigo], data.materials[codigo]);
+            }
+          });
+        }
+
+        // 3. Recalcular todo si existe la función
+        if (typeof recalcAll === "function") recalcAll();
+        console.log("Datos en vivo aplicados desde precios_live.json");
       })
       .catch(function (err) {
-        console.warn("Usando precios locales:", err);
+        console.warn("Usando valores locales:", err);
       });
   })();
 </script>
