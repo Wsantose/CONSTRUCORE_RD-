@@ -1,11 +1,14 @@
-﻿import json
+import csv
+import json
 import os
+import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
 OUTPUT_FILE = Path("precios_live.json")
 DEFAULT_SOURCES = ["propia", "ferremix", "max", "ochoa", "innova", "tonos"]
+FX_API_URL = "https://open.er-api.com/v6/latest/USD"
 
 
 def load_previous() -> dict[str, Any]:
@@ -17,7 +20,7 @@ def load_previous() -> dict[str, Any]:
     return {
         "updated_at": None,
         "macro": {
-            "usd_dop": {"value": 60.50, "source": "BCRD", "stale": False, "updated_at": None},
+            "usd_dop": {"value": 60.50, "source": "BCRD/ER-API", "stale": False, "updated_at": None},
             "icdv_one": {"value": 1.0000, "source": "ONE", "stale": False, "updated_at": None},
             "cns_vigencia": {"value": "base", "source": "CNS", "stale": False, "updated_at": None},
         },
@@ -27,34 +30,47 @@ def load_previous() -> dict[str, Any]:
 
 def fetch_usd_dop(prev_value: float) -> dict[str, Any]:
     """
-    Conector de tasa USD/DOP.
-    Reemplaza esta lógica por el feed/endpoint oficial que elijas.
+    Obtiene la tasa USD/DOP desde una API pública (open.er-api.com).
+    Permite override manual mediante la variable de entorno USD_DOP_RATE.
+    Si la consulta falla, conserva el último valor válido y marca stale=True.
     """
     now = datetime.now(timezone.utc).isoformat()
-    try:
-        # Si aún no hay scraper/API conectado, lee override por variable de entorno
-        env_rate = os.getenv("USD_DOP_RATE")
-        if env_rate:
+    env_rate = os.getenv("USD_DOP_RATE")
+    if env_rate:
+        try:
             return {
                 "value": round(float(env_rate), 4),
-                "source": "BCRD",
+                "source": "OVERRIDE",
                 "stale": False,
                 "updated_at": now,
             }
-        # Fallback seguro al último valor válido
-        return {
-            "value": prev_value,
-            "source": "BCRD",
-            "stale": False,
-            "updated_at": now,
-        }
-    except Exception:
-        return {
-            "value": prev_value,
-            "source": "BCRD",
-            "stale": True,
-            "updated_at": now,
-        }
+        except ValueError:
+            pass
+
+    try:
+        req = urllib.request.Request(
+            FX_API_URL,
+            headers={"User-Agent": "ConstrucoreRD-Bot/1.0"},
+        )
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            payload = json.loads(resp.read().decode("utf-8"))
+        dop_rate = payload.get("rates", {}).get("DOP")
+        if dop_rate is not None:
+            return {
+                "value": round(float(dop_rate), 4),
+                "source": "open.er-api.com",
+                "stale": False,
+                "updated_at": now,
+            }
+    except Exception as exc:
+        print(f"Aviso: no se pudo consultar USD/DOP ({exc}). Se mantiene {prev_value}.")
+
+    return {
+        "value": prev_value,
+        "source": "open.er-api.com",
+        "stale": True,
+        "updated_at": now,
+    }
 
 
 def fetch_materials_from_csv_or_prev(prev_materials: dict[str, Any]) -> dict[str, Any]:
@@ -70,7 +86,6 @@ def fetch_materials_from_csv_or_prev(prev_materials: dict[str, Any]) -> dict[str
     if not csv_path.exists():
         return materials
 
-    import csv
     with csv_path.open("r", encoding="utf-8-sig", newline="") as f:
         reader = csv.DictReader(f)
         for row in reader:
@@ -113,7 +128,10 @@ def main() -> None:
         json.dumps(data, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
-    print(f"Actualizado {OUTPUT_FILE} ({len(data['materials'])} códigos) -> {now}")
+    print(
+        f"Actualizado {OUTPUT_FILE} | USD/DOP={data['macro']['usd_dop']['value']} "
+        f"| Materiales={len(data['materials'])} -> {now}"
+    )
 
 
 if __name__ == "__main__":
