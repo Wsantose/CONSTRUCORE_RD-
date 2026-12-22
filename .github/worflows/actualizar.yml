@@ -34,5 +34,5 @@ jobs:
           else
             git commit -m "chore: actualizar precios_live.json"
             git push
-          fi
+          
           
