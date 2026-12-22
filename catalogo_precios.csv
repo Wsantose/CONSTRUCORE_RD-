@@ -1,0 +1,5 @@
+code,source,category,unit,price,currency,includes_itbis
+CEM-001,ferremix,MAT,FUNDA,535.00,DOP,true
+CEM-001,ochoa,MAT,FUNDA,530.00,DOP,true
+VAR-38,max,MAT,QQ,2950.00,DOP,true
+ARE-LAV,propia,MAT,M3,1450.00,DOP,false
