@@ -1,0 +1,24 @@
+{
+  "updated_at": "2026-12-22T02:58:41.198533+00:00",
+  "macro": {
+    "usd_dop": {
+      "value": 61.4912,
+      "source": "open.er-api.com",
+      "stale": false,
+      "updated_at": "2026-12-22T02:58:41.198554+00:00"
+    },
+    "icdv_one": {
+      "value": 1.0,
+      "source": "ONE",
+      "stale": false,
+      "updated_at": null
+    },
+    "cns_vigencia": {
+      "value": "base",
+      "source": "CNS",
+      "stale": false,
+      "updated_at": null
+    }
+  },
+  "materials": {}
+}
