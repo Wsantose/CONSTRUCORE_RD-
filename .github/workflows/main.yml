@@ -2,7 +2,7 @@ name: Actualizar Precios Construcore RD
 
 on:
   schedule:
-    - cron: "0 10 * * *"
+    - cron: '0 10 * * 1,4'   # Lunes y jueves a las 6:00 AM (hora RD)
   workflow_dispatch:
 
 permissions:
