@@ -3,6 +3,7 @@ import json
 import os
 import urllib.request
 import re
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -65,6 +66,7 @@ def apply_web_prices(data, csv_path="urls_suplidores.csv"):
                         print(f"[WEB SIN PRECIO] {code} ({source}) -> se mantiene respaldo CSV")
                 except Exception as e:
                     print(f"[WEB ERROR] {code} ({source}): {e} -> se mantiene respaldo CSV")
+                time.sleep(2)
     except FileNotFoundError:
         pass
 
