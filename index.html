@@ -1973,7 +1973,7 @@ function renderExplosion() {
   var sumNet = 0;
   var sumTax = 0;
   var sumTot = 0;
-  var rows = Object.keys(RESOURCES).map(function(code) {
+    var dataRows = Object.keys(RESOURCES).map(function(code) {
     var r = RESOURCES[code];
     var qtyTeo = state.items.reduce(function(acc, it) {
       return acc + getItemResourceQty(it, code, r);
@@ -1986,13 +1986,30 @@ function renderExplosion() {
     sumNet += subNet;
     sumTax += subTax;
     sumTot += subTot;
-    var comStyle = (r.roundRule === 'ceil' || r.roundRule === 'round') ? 'font-weight:700; color:#0369a1;' : '';
+    return {
+      code: code, r: r, qtyTeo: qtyTeo, qtyCom: qtyCom,
+      subNet: subNet, subTax: subTax, subTot: subTot
+    };
+  });
+
+  // Ordenar de mayor a menor importe neto (Pareto / ABC)
+  dataRows.sort(function(a, b) { return b.subNet - a.subNet; });
+
+  var acumPct = 0;
+  var rows = dataRows.map(function(x) {
+    var r = x.r;
+    var inc = sumNet > 0 ? (x.subNet / sumNet) * 100 : 0;
+    acumPct += inc;
+    var abc = x.subNet <= 0 ? '-' : (acumPct <= 80 ? 'A' : (acumPct <= 95 ? 'B' : 'C'));
+    var abcColor = abc === 'A' ? '#dc2626' : (abc === 'B' ? '#d97706' : '#475569');
+    var comStyle = (r.roundRule === 'ceil' || r.roundRule === 'round') ? 'font-weight:700;color:#0284c7;' : '';
+    var badgeCls = r.source === 'norm' ? 'badge-blue' : 'badge-green';
     return '<tr>' +
-      '<td><span class="code-badge">' + code + '</span></td>' +
+      '<td><span class="code-badge">' + x.code + '</span></td>' +
       '<td>' + r.name + '</td>' +
       '<td>' + r.unit + '</td>' +
-      '<td class="num">' + qtyTeo.toFixed(2) + '</td>' +
-      '<td class="num" style="' + comStyle + '">' + qtyCom.toFixed(2) + ' ' + r.unit + '</td>' +
+      '<td class="num">' + x.qtyTeo.toFixed(2) + '</td>' +
+      '<td class="num" style="' + comStyle + '">' + x.qtyCom.toFixed(2) + ' ' + r.unit + '</td>' +
       '<td class="num">' + fmt(r.norm) + '</td>' +
       '<td class="num">' + fmt(r.propia) + '</td>' +
       '<td class="num">' + fmt(r.ferremix) + '</td>' +
@@ -2000,10 +2017,13 @@ function renderExplosion() {
       '<td class="num">' + fmt(r.innova) + '</td>' +
       '<td class="num">' + fmt(r.max) + '</td>' +
       '<td class="num">' + fmt(r.tonos) + '</td>' +
-      '<td class="num">' + fmt(subNet) + '</td>' +
-      '<td class="num" style="color:#0369a1;">' + fmt(subTax) + '</td>' +
-      '<td class="num"><strong>' + fmt(subTot) + '</strong></td>' +
-      '<td><span class="badge ' + (r.source==='propia'?'b-prop':'b-norm') + '">' + (r.source==='propia'?'Lista Propia':'Normalizado') + '</span></td>' +
+      '<td class="num">' + fmt(x.subNet) + '</td>' +
+      '<td class="num" style="color:#0369a1;">' + fmt(x.subTax) + '</td>' +
+      '<td class="num"><strong>' + fmt(x.subTot) + '</strong></td>' +
+      '<td><span class="badge ' + badgeCls + '">' + r.source + '</span></td>' +
+      '<td class="num"><strong>' + inc.toFixed(2) + '%</strong></td>' +
+      '<td class="num">' + acumPct.toFixed(2) + '%</td>' +
+      '<td style="text-align:center;font-weight:700;color:' + abcColor + ';">' + abc + '</td>' +
     '</tr>';
   }).join('');
   rows += '<tr style="background:#f1f5f9; font-weight:800;"><td colspan="12" style="text-align:right;">Totales Explosión de Insumos:</td><td class="num">' + fmt(sumNet) + '</td><td class="num" style="color:#0369a1;">' + fmt(sumTax) + '</td><td class="num">' + fmt(sumTot) + '</td><td></td></tr>';
