@@ -2532,7 +2532,7 @@ function resetIcdvIndexation() {
   (function () {
     const URL_PRECIOS = "https://raw.githubusercontent.com/Wsantose/CONSTRUCORE_RD-/main/precios_live.json?t=" + Date.now();
 
-    fetch(URL_PRECIOS)
+    fetch(URL_PRECIOS + "?t=" + Date.now()
       .then(function (res) {
         if (!res.ok) throw new Error("No se pudo cargar precios_live.json");
         return res.json();
