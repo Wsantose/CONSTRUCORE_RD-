@@ -1997,38 +1997,64 @@ function renderExplosion() {
   // Ordenar de mayor a menor importe neto (Pareto / ABC)
   dataRows.sort(function(a, b) { return b.subNet - a.subNet; });
 
-  var acumPct = 0;
-  var rows = dataRows.map(function(x) {
-    var r = x.r;
-    var inc = sumNet > 0 ? (x.subNet / sumNet) * 100 : 0;
-    acumPct += inc;
-    var abc = x.subNet <= 0 ? '-' : (acumPct <= 80 ? 'A' : (acumPct <= 95 ? 'B' : 'C'));
-    var abcColor = abc === 'A' ? '#dc2626' : (abc === 'B' ? '#d97706' : '#475569');
-    var comStyle = (r.roundRule === 'ceil' || r.roundRule === 'round') ? 'font-weight:700;color:#0284c7;' : '';
-    var badgeCls = r.source === 'norm' ? 'badge-blue' : 'badge-green';
-    return '<tr>' +
-      '<td><span class="code-badge">' + x.code + '</span></td>' +
-      '<td>' + r.name + '</td>' +
-      '<td>' + r.unit + '</td>' +
-      '<td class="num">' + x.qtyTeo.toFixed(2) + '</td>' +
-      '<td class="num" style="' + comStyle + '">' + x.qtyCom.toFixed(2) + ' ' + r.unit + '</td>' +
-      '<td class="num">' + fmt(r.norm) + '</td>' +
-      '<td class="num">' + fmt(r.propia) + '</td>' +
-      '<td class="num">' + fmt(r.ferremix) + '</td>' +
-      '<td class="num">' + fmt(r.ochoa) + '</td>' +
-      '<td class="num">' + fmt(r.innova) + '</td>' +
-      '<td class="num">' + fmt(r.max) + '</td>' +
-      '<td class="num">' + fmt(r.tonos) + '</td>' +
-      '<td class="num">' + fmt(x.subNet) + '</td>' +
-      '<td class="num" style="color:#0369a1;">' + fmt(x.subTax) + '</td>' +
-      '<td class="num"><strong>' + fmt(x.subTot) + '</strong></td>' +
-      '<td><span class="badge ' + badgeCls + '">' + r.source + '</span></td>' +
-      '<td class="num"><strong>' + inc.toFixed(2) + '%</strong></td>' +
-      '<td class="num">' + acumPct.toFixed(2) + '%</td>' +
-      '<td style="text-align:center;font-weight:700;color:' + abcColor + ';">' + abc + '</td>' +
+    // Separar en 3 bloques: MAT, MO, EQ (y otros dentro de EQ)
+  var matRows = dataRows.filter(function(x) { return x.code.indexOf('MAT') === 0 || x.r.type === 'MAT'; });
+  var moRows  = dataRows.filter(function(x) { return x.code.indexOf('MO') === 0  || x.r.type === 'MO'; });
+  var eqRows  = dataRows.filter(function(x) {
+    var isMat = x.code.indexOf('MAT') === 0 || x.r.type === 'MAT';
+    var isMo  = x.code.indexOf('MO') === 0  || x.r.type === 'MO';
+    return !isMat && !isMo;
+  });
+
+  function renderBlock(title, bg, list) {
+    var blockNet = list.reduce(function(acc, x) { return acc + x.subNet; }, 0);
+    var blockPctCD = sumNet > 0 ? (blockNet / sumNet) * 100 : 0;
+    var acumCD = 0;
+
+    var html = '<tr style="background:' + bg + ';font-weight:700;">' +
+      '<td colspan="12">' + title + '</td>' +
+      '<td class="num">' + fmt(blockNet) + '</td>' +
+      '<td colspan="3"></td>' +
+      '<td class="num">' + blockPctCD.toFixed(2) + '%</td>' +
+      '<td></td>' +
     '</tr>';
-  }).join('');
-  rows += '<tr style="background:#f1f5f9; font-weight:800;"><td colspan="12" style="text-align:right;">Totales Explosión de Insumos:</td><td class="num">' + fmt(sumNet) + '</td><td class="num" style="color:#0369a1;">' + fmt(sumTax) + '</td><td class="num">' + fmt(sumTot) + '</td><td></td></tr>';
+
+    html += list.map(function(x) {
+      var r = x.r;
+      var inc = sumNet > 0 ? (x.subNet / sumNet) * 100 : 0;
+      acumCD += inc;
+      var comStyle = (r.roundRule === 'ceil' || r.roundRule === 'round') ? 'font-weight:700;color:#0284c7;' : '';
+      var badgeCls = r.source === 'norm' ? 'badge-blue' : 'badge-green';
+      return '<tr>' +
+        '<td><span class="code-badge">' + x.code + '</span></td>' +
+        '<td>' + r.name + '</td>' +
+        '<td>' + r.unit + '</td>' +
+        '<td class="num">' + x.qtyTeo.toFixed(2) + '</td>' +
+        '<td class="num" style="' + comStyle + '">' + x.qtyCom.toFixed(2) + ' ' + r.unit + '</td>' +
+        '<td class="num">' + fmt(r.norm) + '</td>' +
+        '<td class="num">' + fmt(r.propia) + '</td>' +
+        '<td class="num">' + fmt(r.ferremix) + '</td>' +
+        '<td class="num">' + fmt(r.ochoa) + '</td>' +
+        '<td class="num">' + fmt(r.innova) + '</td>' +
+        '<td class="num">' + fmt(r.max) + '</td>' +
+        '<td class="num">' + fmt(r.tonos) + '</td>' +
+        '<td class="num">' + fmt(x.subNet) + '</td>' +
+        '<td class="num" style="color:#0369a1;">' + fmt(x.subTax) + '</td>' +
+        '<td class="num"><strong>' + fmt(x.subTot) + '</strong></td>' +
+        '<td><span class="badge ' + badgeCls + '">' + r.source + '</span></td>' +
+        '<td class="num"><strong>' + inc.toFixed(2) + '%</strong></td>' +
+        '<td class="num">' + acumCD.toFixed(2) + '%</td>' +
+      '</tr>';
+    }).join('');
+    return html;
+  }
+
+  var rows =
+    renderBlock('BLOQUE 1: MATERIALES (MAT)', '#e0f2fe', matRows) +
+    renderBlock('BLOQUE 2: MANO DE OBRA (MO)', '#fef3c7', moRows) +
+    renderBlock('BLOQUE 3: EQUIPOS Y HERRAMIENTAS (EQ)', '#e2e8f0', eqRows);
+  rows += '<tr style="background:#f1f5f9; font-weight:800;"><td colspan="12" style="text-align:right;">Totales Explosión de Insumos:</td><td class="num">' + fmt(sumNet) + '</td><td class="num" style="color:#0369a1;">' + fmt(sumTax) + '</td><td class="num">' + fmt(sumTot) + '</td><td colspan="3"></td></tr>';
+
   setHtml('explosionBody', rows);
 }
 
