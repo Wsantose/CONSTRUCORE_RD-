@@ -1342,9 +1342,28 @@ function getItemCompDesp(it, rCode, rType) {
   return (rType === 'MAT') ? 5 : 0;
 }
 
+function getSystemPriceInfo(r) {
+  var suppliers = ['ferremix', 'ochoa', 'innova', 'max', 'tonos'];
+  var vals = [], used = [];
+  suppliers.forEach(function(s) {
+    var v = Number(r[s]);
+    if (!isNaN(v) && v > 0) {
+      vals.push(v);
+      used.push(s);
+    }
+  });
+  if (vals.length > 0) {
+    var avg = vals.reduce(function(a, b) { return a + b; }, 0) / vals.length;
+    return { price: avg, label: 'Sistema (' + used.join(', ') + ')' };
+  }
+  return { price: Number(r.norm) || 0, label: 'Sistema (norm)' };
+}
+
 function getItemCompPrice(it, rCode, r) {
   if (it._customPrice && it._customPrice[rCode] != null) return it._customPrice[rCode];
-  return (r[r.source]);
+  if (r.source === 'propia' && r.propia > 0) return r.propia;
+  if (r.source === 'sistema' || r.source === 'norm') return getSystemPriceInfo(r).price;
+  return r[r.source] || getSystemPriceInfo(r).price;
 }
 
 
@@ -1885,15 +1904,10 @@ function renderAPUDetail() {
       '<td class="num" style="color:#0369a1;">' + fmt(partialTax) + '</td>' +
       '<td class="num"><strong>' + fmt(partialTotal) + '</strong></td>' +
       '<td>' +
-         '<select class="selectorproveedor" onchange="changeResourceSource(\'' + rCode + '\', this.value)">' +
-          '<option value="norm"' + (curSource==='norm'?' selected':'') + '>Normalizado del Sistema</option>' +
-          '<option value="propia"' + (curSource==='propia'?' selected':'') + '>Lista Propia</option>' +
-          '<option value="ferremix"' + (curSource==='ferremix'?' selected':'') + '>Ferremix</option>' +
-          '<option value="ochoa"' + (curSource==='ochoa'?' selected':'') + '>Ochoa</option>' +
-          '<option value="innova"' + (curSource==='innova'?' selected':'') + '>Innovacentro</option>' +
-          '<option value="max"' + (curSource==='max'?' selected':'') + '>Max Ferretería</option>' +
-          '<option value="tonos"' + (curSource==='tonos'?' selected':'') + '>Tonos / Osco</option>' +
-          '<option value="otro"' + (curSource==='otro'?' selected':'') + '>Otro</option>' +
+      '<select class="selectorproveedor" onchange="changeResourceSource(\'' + rCode + '\', this.value)">' +
+      '<option value="sistema"' + ((curSource==='sistema' || curSource==='norm') ? ' selected' : '') + '>Sistema (Promedio)</option>' +
+      '<option value="propia"' + (curSource==='propia' ? ' selected' : '') + '>Lista Propia</option>' +
+      '<option value="otro"' + (curSource==='otro' ? ' selected' : '') + '>Otros (Manual)</option>' +
         '</select>' +
       '</td>' +
     '</tr>';
@@ -1981,7 +1995,8 @@ function renderExplosion() {
       return acc + getItemResourceQty(it, code, r);
     }, 0);
     var qtyCom = getCommercialQty(qtyTeo, r);
-    var activeP = r[r.source] || r.norm;
+    var sysInfo = getSystemPriceInfo(r);
+    var activeP = (r.source === 'propia' && r.propia > 0) ? r.propia : sysInfo.price;
     var subNet = qtyCom * activeP;
     var subTax = isTaxableResource(r) ? (subNet * taxRate) : 0;
     var subTot = subNet + subTax;
