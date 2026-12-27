@@ -716,13 +716,8 @@ MAT-04-22-00-01, 46.50</textarea>
               <th>Und.</th>
               <th class="num">Cant. Teórica</th>
               <th class="num">Cant. Comercial</th>
-              <th class="num">Normalizado</th>
+              <th class="num">Sistema (Prom.)</th>
               <th class="num">Lista Propia</th>
-              <th class="num">Ferremix</th>
-              <th class="num">Ochoa</th>
-              <th class="num">Innovacentro</th>
-              <th class="num">Max Ferr.</th>
-              <th class="num">Tonos/Osco</th>
               <th class="num">Subtotal s/ITBIS</th>
               <th class="num">ITBIS (18%)</th>
               <th class="num">Total c/ITBIS</th>
@@ -1352,11 +1347,15 @@ function getSystemPriceInfo(r) {
       used.push(s);
     }
   });
-  if (vals.length > 0) {
+    if (vals.length > 0) {
     var avg = vals.reduce(function(a, b) { return a + b; }, 0) / vals.length;
-    return { price: avg, label: 'Sistema (' + used.join(', ') + ')' };
+    return {
+      price: avg,
+      label: 'Sistema (' + vals.length + ' supl.)',
+      detail: 'Promedio de: ' + used.join(', ')
+    };
   }
-  return { price: Number(r.norm) || 0, label: 'Sistema (norm)' };
+  return { price: Number(r.norm) || 0, label: 'Sistema (norm)', detail: 'Sin precios en vivo; usando base normalizada' };
 }
 
 function getItemCompPrice(it, rCode, r) {
@@ -2005,8 +2004,7 @@ function renderExplosion() {
     sumTot += subTot;
     return {
       code: code, r: r, qtyTeo: qtyTeo, qtyCom: qtyCom,
-      subNet: subNet, subTax: subTax, subTot: subTot
-    };
+      subNet: subNet, subTax: subTax, subTot: subTot, sysInfo: sysInfo
   });
 
   // Ordenar de mayor a menor importe neto (Pareto / ABC)
@@ -2027,7 +2025,7 @@ function renderExplosion() {
     var acumCD = 0;
 
     var html = '<tr style="background:' + bg + ';font-weight:700;">' +
-      '<td colspan="12">' + title + '</td>' +
+      '<td colspan="7">' + title + '</td>' +
       '<td class="num">' + fmt(blockNet) + '</td>' +
       '<td colspan="3"></td>' +
       '<td class="num">' + blockPctCD.toFixed(2) + '%</td>' +
@@ -2046,17 +2044,12 @@ function renderExplosion() {
         '<td>' + r.unit + '</td>' +
         '<td class="num">' + x.qtyTeo.toFixed(2) + '</td>' +
         '<td class="num" style="' + comStyle + '">' + x.qtyCom.toFixed(2) + ' ' + r.unit + '</td>' +
-        '<td class="num">' + fmt(r.norm) + '</td>' +
+        '<td class="num">' + fmt(x.sysInfo.price) + '</td>' +
         '<td class="num">' + fmt(r.propia) + '</td>' +
-        '<td class="num">' + fmt(r.ferremix) + '</td>' +
-        '<td class="num">' + fmt(r.ochoa) + '</td>' +
-        '<td class="num">' + fmt(r.innova) + '</td>' +
-        '<td class="num">' + fmt(r.max) + '</td>' +
-        '<td class="num">' + fmt(r.tonos) + '</td>' +
         '<td class="num">' + fmt(x.subNet) + '</td>' +
         '<td class="num" style="color:#0369a1;">' + fmt(x.subTax) + '</td>' +
         '<td class="num"><strong>' + fmt(x.subTot) + '</strong></td>' +
-        '<td><span class="badge ' + badgeCls + '">' + r.source + '</span></td>' +
+        '<td title="' + x.sysInfo.detail + '"><span class="badge ' + badgeCls + '">' + ((r.source === 'propia' && r.propia > 0) ? 'Lista Propia' : x.sysInfo.label) + '</span></td>' +
         '<td class="num"><strong>' + inc.toFixed(2) + '%</strong></td>' +
         '<td class="num">' + acumCD.toFixed(2) + '%</td>' +
       '</tr>';
@@ -2068,7 +2061,7 @@ function renderExplosion() {
     renderBlock('BLOQUE 1: MATERIALES (MAT)', '#e0f2fe', matRows) +
     renderBlock('BLOQUE 2: MANO DE OBRA (MO)', '#fef3c7', moRows) +
     renderBlock('BLOQUE 3: EQUIPOS Y HERRAMIENTAS (EQ)', '#e2e8f0', eqRows);
-  rows += '<tr style="background:#f1f5f9; font-weight:800;"><td colspan="12" style="text-align:right;">Totales Explosión de Insumos:</td><td class="num">' + fmt(sumNet) + '</td><td class="num" style="color:#0369a1;">' + fmt(sumTax) + '</td><td class="num">' + fmt(sumTot) + '</td><td colspan="3"></td></tr>';
+  rows += '<tr style="background:#f1f5f9; font-weight:800;"><td colspan="7" style="text-align:right;">Totales Explosión de Insumos:</td><td class="num">' + fmt(sumNet) + '</td><td class="num" style="color:#0369a1;">' + fmt(sumTax) + '</td><td class="num">' + fmt(sumTot) + '</td><td colspan="3"></td></tr>';
 
   setHtml('explosionBody', rows);
 }
