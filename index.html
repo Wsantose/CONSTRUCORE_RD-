@@ -1077,7 +1077,121 @@ var BASE_ITEMS_V38 = [
   { chap:'33', code:'33-36-33-01', desc:'Pozo Filtrante / Absorción Sanitario', unit:'und', qty:1.00, pu:22800.00, moMode:'brigada', res:['MAT-03-30-00-03','MO-03-00-00-01','HERR-01-50-00-01'] },
   { chap:'33', code:'33-39-13-01', desc:'Registro Sanitario Exterior en Bloques', unit:'und', qty:3.00, pu:4618.08, moMode:'brigada', res:['MAT-04-22-00-01','MAT-03-20-00-01','MAT-03-30-00-01','MAT-03-30-00-02','MAT-03-30-00-03','MO-03-00-00-01','HERR-01-50-00-01'] }
 ];
+var N4_ITEMS = [
+  // DIV 01 - PRELIMINARES Y COSTOS GENERALES
+  { chap:'01', code:'01-01-01-01', desc:'Cierre frontal solar en madera y aluzinc natural (h=2.00 m)', unit:'m2', qty:96.31, pu:0 },
+  { chap:'01', code:'01-01-01-02', desc:'Letrero informativo de obra en HN y vinyl 6x10 pies', unit:'ud', qty:1.00, pu:0 },
+  { chap:'01', code:'01-01-01-03', desc:'Confección de charracha y replanteo', unit:'ml', qty:249.62, pu:0 },
+  { chap:'01', code:'01-01-01-04', desc:'Caseta de materiales 12x16 pies (p/200 f. cemento)', unit:'PA', qty:1.00, pu:0 },
+  { chap:'01', code:'01-01-01-05', desc:'Colocación de tela de zarán sobre andamios', unit:'m2', qty:755.64, pu:0 },
+  { chap:'01', code:'01-01-01-06', desc:'Facilidades sanitarias portátiles (1 ud)', unit:'mes', qty:12.00, pu:0 },
+  { chap:'01', code:'01-02-01-01', desc:'Protección laboral y accesorios de seguridad (EPP)', unit:'mes', qty:12.00, pu:0 },
+  { chap:'01', code:'01-02-02-01', desc:'Personal por casa / labores varias (10H)', unit:'mes', qty:12.00, pu:0 },
+  { chap:'01', code:'01-02-02-02', desc:'Sereno nocturno (1H)', unit:'mes', qty:12.00, pu:0 },
+  { chap:'01', code:'01-02-02-03', desc:'Guarda almacén (1H)', unit:'mes', qty:10.00, pu:0 },
+  { chap:'01', code:'01-02-02-04', desc:'Maestro residente (1H)', unit:'mes', qty:10.00, pu:0 },
+  { chap:'01', code:'01-02-02-05', desc:'Ingeniero residente (1H)', unit:'mes', qty:12.00, pu:0 },
+  { chap:'01', code:'01-02-03-01', desc:'Alquiler andamios metálicos (h=12.20 m)', unit:'mes', qty:3.00, pu:0 },
+  { chap:'01', code:'01-02-03-02', desc:'Grúa tipo pluma 300 kg c/ operador', unit:'mes', qty:7.00, pu:0 },
+  { chap:'01', code:'01-02-04-01', desc:'Limpieza continua y bote de escombros', unit:'mes', qty:12.00, pu:0 },
+  { chap:'01', code:'01-02-04-02', desc:'Limpieza de entrega final (12 apartamentos + escalera)', unit:'PA', qty:1.00, pu:0 },
+  { chap:'01', code:'01-02-05-01', desc:'Replanteos topográficos (marcado de ejes)', unit:'vis', qty:6.00, pu:0 },
+  { chap:'01', code:'01-02-05-02', desc:'Estudio de suelo (sondeos estimados)', unit:'ud', qty:5.00, pu:0 },
+  { chap:'01', code:'01-02-05-03', desc:'Fumigación de excavaciones', unit:'m2', qty:918.97, pu:0 },
 
+  // DIV 31 - MOVIMIENTO DE TIERRAS
+  { chap:'31', code:'31-10-00-01', desc:'Desmonte y desbroce de terreno natural (h=0.50 m)', unit:'m3', qty:368.34, pu:0 },
+  { chap:'31', code:'31-23-00-01', desc:'Excavación de corte general (h=2.00 m)', unit:'m3', qty:1473.34, pu:0 },
+  { chap:'31', code:'31-23-00-02', desc:'Excavación de zapatas aisladas, columnas y MH', unit:'m3', qty:41.91, pu:0 },
+  { chap:'31', code:'31-23-00-03', desc:'Excavación de zapatas de muros de bloques', unit:'m3', qty:128.23, pu:0 },
+  { chap:'31', code:'31-23-00-04', desc:'Excavación de cisterna y séptico', unit:'m3', qty:118.45, pu:0 },
+  { chap:'31', code:'31-23-00-05', desc:'Relleno en piedras (terreno inservible h=0.50 m)', unit:'m3s', qty:368.34, pu:0 },
+  { chap:'31', code:'31-23-00-06', desc:'Relleno de reposición suelto', unit:'m3s', qty:130.59, pu:0 },
+  { chap:'31', code:'31-23-00-07', desc:'Relleno material granular/caliche compactado (h=1.50 m)', unit:'m3s', qty:1105.01, pu:0 },
+  { chap:'31', code:'31-23-00-08', desc:'Carguío y bote de material sobrante (coef. 1.30)', unit:'m3s', qty:2599.59, pu:0 },
+
+  // DIV 03 - HORMIGON ARMADO
+  { chap:'03', code:'03-30-00-01', desc:'Plantilla de fundación f\'c=140 kg/cm² (e=5 cm)', unit:'m3', qty:10.23, pu:0 },
+  { chap:'03', code:'03-30-00-02', desc:'Platea de fundación e=25 cm f\'c=210 kg/cm²', unit:'m3', qty:82.00, pu:0 },
+  { chap:'03', code:'03-30-00-03', desc:'Zapatas corridas, aisladas y muro cisterna f\'c=210 kg/cm²', unit:'m3', qty:15.23, pu:0 },
+  { chap:'03', code:'03-30-00-04', desc:'Columnas CF1 15x40 cm f\'c=210 kg/cm² (4 niveles)', unit:'m3', qty:23.37, pu:0 },
+  { chap:'03', code:'03-30-00-05', desc:'Dinteles 15x20 cm f\'c=210 kg/cm² (4 niveles + techo)', unit:'m3', qty:10.10, pu:0 },
+  { chap:'03', code:'03-30-00-06', desc:'Vigas de amarre y entrepiso 15x28 cm f\'c=210 kg/cm² (4 niveles)', unit:'m3', qty:53.88, pu:0 },
+  { chap:'03', code:'03-30-00-07', desc:'Losas planas h=12/15 cm y vuelos (4 niveles + techo)', unit:'m3', qty:141.26, pu:0 },
+  { chap:'03', code:'03-30-00-08', desc:'Rampa y escalones de escalera h=15 cm (4 tramos)', unit:'m3', qty:15.68, pu:0 },
+  { chap:'03', code:'03-30-00-09', desc:'Losa piso parqueos e=10 cm c/ malla electrosoldada', unit:'m3', qty:31.87, pu:0 },
+
+  // DIV 04 - MAMPOSTERIA
+  { chap:'04', code:'04-22-00-01', desc:'Muros de bloques 6" armados (soterrado + 4 niveles + antepecho)', unit:'m2', qty:2016.87, pu:0 },
+
+  // DIV 07 - PROTECCION TERMICA E IMPERMEABILIZACION
+  { chap:'07', code:'07-14-00-01', desc:'Impermeabilizante cementicio en terrazas/balcones (N2-N4)', unit:'m2', qty:46.65, pu:0 },
+  { chap:'07', code:'07-14-00-02', desc:'Impermeabilizante cementicio pisos baños/lavado y duchas (N2-N4)', unit:'m2', qty:168.21, pu:0 },
+  { chap:'07', code:'07-14-00-03', desc:'Impermeabilizante lona asfáltica 3 mm en techo y antepecho', unit:'m2', qty:380.80, pu:0 },
+
+  // DIV 08 - PUERTAS, VENTANAS Y VIDRIOS
+  { chap:'08', code:'08-14-00-01', desc:'Puerta principal ingeniería jequitiba 1.00x2.10 m (12 aptos)', unit:'ud', qty:12.00, pu:0 },
+  { chap:'08', code:'08-14-00-02', desc:'Puertas interiores en melamina 0.90/0.80/0.70x2.10 m', unit:'ud', qty:72.00, pu:0 },
+  { chap:'08', code:'08-14-00-03', desc:'Puertas corredizas y batientes de closet en melamina/roble', unit:'ud', qty:36.00, pu:0 },
+  { chap:'08', code:'08-11-00-01', desc:'Puertas polimetal lisas (cuarto bomba + 2 techo)', unit:'ud', qty:3.00, pu:0 },
+  { chap:'08', code:'08-11-00-02', desc:'Puertas aluminio/vidrio P40 y corredizas P92 balcones', unit:'ud', qty:14.00, pu:0 },
+  { chap:'08', code:'08-11-00-03', desc:'Puerta aluminio tipo louver depósito basura', unit:'ud', qty:1.00, pu:0 },
+  { chap:'08', code:'08-51-00-01', desc:'Ventanas corredizas aluminio negro P65 vidrio 1/4"', unit:'p2', qty:1089.72, pu:0 },
+  { chap:'08', code:'08-51-00-02', desc:'Vidrios fijos aluminio P40 vidrio 3/8" cajas escalera', unit:'p2', qty:251.76, pu:0 },
+
+  // DIV 09 - TERMINACIONES Y ACABADOS
+  { chap:'09', code:'09-24-00-01', desc:'Fraguache en elementos de H.A. (4 niveles)', unit:'m2', qty:959.77, pu:0 },
+  { chap:'09', code:'09-24-00-02', desc:'Pañete hidrófugo en muros exteriores + antepecho', unit:'m2', qty:804.78, pu:0 },
+  { chap:'09', code:'09-24-00-03', desc:'Pañete en mezcla muros interiores, verja y rústico baños/cocina', unit:'m2', qty:3862.92, pu:0 },
+  { chap:'09', code:'09-24-00-04', desc:'Pañete en yeso en techos (4 niveles)', unit:'m2', qty:892.56, pu:0 },
+  { chap:'09', code:'09-24-00-05', desc:'Fino de techo y pisos mezcla hidrófuga (techo, baños, balcones)', unit:'m2', qty:465.24, pu:0 },
+  { chap:'09', code:'09-24-00-06', desc:'Zabaletas, cantos plásticos y mochetas (4 niveles + techo)', unit:'ml', qty:1049.68, pu:0 },
+  { chap:'09', code:'09-30-00-01', desc:'Porcelanato 60x60 cm (aptos + lobby)', unit:'m2', qty:993.26, pu:0 },
+  { chap:'09', code:'09-30-00-02', desc:'Porcelanato 30x60 cm baños', unit:'m2', qty:101.92, pu:0 },
+  { chap:'09', code:'09-30-00-03', desc:'Zócalos de porcelanato 10x60 cm (aptos y escalera)', unit:'ml', qty:1202.04, pu:0 },
+  { chap:'09', code:'09-30-00-04', desc:'Huellas, contrahuellas y descansos escalera porcelanato', unit:'ml', qty:123.20, pu:0 },
+  { chap:'09', code:'09-30-00-05', desc:'Revestimiento en cerámica (baños, cocinas, lavado y basura)', unit:'m2', qty:398.52, pu:0 },
+  { chap:'09', code:'09-51-00-01', desc:'Plafón PVC machiembrado baños, lavado y servicio', unit:'m2', qty:137.88, pu:0 },
+  { chap:'09', code:'09-91-00-01', desc:'Primer y pintura acrílica en muros exteriores', unit:'m2', qty:2199.36, pu:0 },
+  { chap:'09', code:'09-91-00-02', desc:'Pintura en muros interiores, vigas, vuelos y techos yeso', unit:'m2', qty:4349.10, pu:0 },
+
+  // DIV 12 / 05 - COCINAS, BARANDAS Y HERRERIA
+  { chap:'12', code:'12-35-00-01', desc:'Gabinetes de piso y pared en melamina 5/8" (12 aptos)', unit:'pi', qty:239.64, pu:0 },
+  { chap:'12', code:'12-35-00-02', desc:'Meseta y zócalos de granito blanco cristal', unit:'m2', qty:37.36, pu:0 },
+  { chap:'05', code:'05-52-00-01', desc:'Barandas de escalera en hierro galvanizado (h=1.00 m)', unit:'p2', qty:541.77, pu:0 },
+  { chap:'05', code:'05-52-00-02', desc:'Barandas balcones aluminio negro y vidrio laminado 3/16"', unit:'p2', qty:707.33, pu:0 },
+  { chap:'05', code:'05-50-00-01', desc:'Portón vehicular y puerta peatonal en HG + basura', unit:'p2', qty:258.37, pu:0 },
+
+  // DIV 22 - INSTALACIONES HIDROSANITARIAS Y GAS
+  { chap:'22', code:'22-11-00-01', desc:'Red de agua potable fría PPR (50/32/25/20 mm)', unit:'m', qty:506.92, pu:0 },
+  { chap:'22', code:'22-11-00-02', desc:'Red de agua caliente PPR (25/20 mm)', unit:'m', qty:360.84, pu:0 },
+  { chap:'22', code:'22-13-00-01', desc:'Red sanitaria y pluvial PVC SDR-41 (6", 4", 3", 2")', unit:'m', qty:513.84, pu:0 },
+  { chap:'22', code:'22-11-00-03', desc:'Sistema de gas (tubería PVC camisa + manguera PE)', unit:'m', qty:550.26, pu:0 },
+  { chap:'22', code:'22-42-00-01', desc:'Inodoros Corona (12 principal + 16 secundario)', unit:'ud', qty:28.00, pu:0 },
+  { chap:'22', code:'22-42-00-02', desc:'Lavamanos c/ mueble melamina hidrófuga y espejo', unit:'ud', qty:28.00, pu:0 },
+  { chap:'22', code:'22-42-00-03', desc:'Fregaderos inox 2 bocas + lavaderos plásticos', unit:'ud', qty:24.00, pu:0 },
+  { chap:'22', code:'22-42-00-04', desc:'Mamparas de vidrio templado 3/8" (28 baños)', unit:'ud', qty:28.00, pu:0 },
+  { chap:'22', code:'22-42-00-05', desc:'Calentadores eléctricos 8 gls 110V (12 aptos)', unit:'ud', qty:12.00, pu:0 },
+  { chap:'22', code:'22-42-00-06', desc:'Mezcladoras, llaves de chorro y accesorios de baño', unit:'ud', qty:146.00, pu:0 },
+  { chap:'22', code:'22-13-00-02', desc:'Cisterna 7.00x4.90x4.40 m, bomba 3HP y tanque 120 gls', unit:'ud', qty:1.00, pu:0 },
+  { chap:'22', code:'22-13-00-03', desc:'Séptico 8.30x1.95x2.40 m, pozos, registros y trampas de grasa', unit:'ud', qty:1.00, pu:0 },
+
+  // DIV 26 - INSTALACIONES ELECTRICAS
+  { chap:'26', code:'26-05-00-01', desc:'Acometida baja tensión, poste pretensado 35 pies y zanja', unit:'PA', qty:1.00, pu:0 },
+  { chap:'26', code:'26-24-00-01', desc:'Paneles de distribución 12/24 ctos (12 aptos + 1 PSG)', unit:'ud', qty:13.00, pu:0 },
+  { chap:'26', code:'26-05-00-02', desc:'Alimentadores principales THHN desde portacontador', unit:'pi', qty:1271.53, pu:0 },
+  { chap:'26', code:'26-27-00-01', desc:'Salidas cenitales e interruptores (sencillo, doble, 3W, 4W)', unit:'ud', qty:377.00, pu:0 },
+  { chap:'26', code:'26-27-00-02', desc:'Salidas tomacorrientes 120V, GFCI, 220V A/A, tel/cable', unit:'ud', qty:474.00, pu:0 },
+  { chap:'26', code:'26-12-00-01', desc:'Transformador poste 100 kVA + módulo portacontador 400A', unit:'ud', qty:2.00, pu:0 },
+  { chap:'26', code:'26-51-00-01', desc:'Luminarias LED (plafón 12W, exteriores, poste cobra 50W)', unit:'ud', qty:94.00, pu:0 },
+  { chap:'26', code:'26-05-00-03', desc:'Automatización portón Motorline 800 kg y registros', unit:'PA', qty:1.00, pu:0 },
+
+  // DIV 32 - OBRAS EXTERIORES
+  { chap:'32', code:'32-13-00-01', desc:'Pavimento concreto parqueos y entrada peatonal e=20 cm', unit:'m2', qty:291.03, pu:0 },
+  { chap:'32', code:'32-16-00-01', desc:'Aceras concreto e=10 cm c/ malla, bordillos y labios', unit:'m2', qty:111.44, pu:0 },
+  { chap:'32', code:'32-17-00-01', desc:'Paragomas, líneas de división y señalización parqueos', unit:'PA', qty:1.00, pu:0 }
+];
+  
 var state = {
   template: 'v38',
   areaM2: 38.00,
@@ -1244,10 +1358,12 @@ function switchTemplate() {
   var selEl = byId('templateSelect');
   var val = selEl ? selEl.value : 'v38';
   state.template = val;
-  var multMap = { v38: [1, 38.00], n2: [3.65, 145.00], n5: [16.8, 680.00], n9: [41.5, 1620.00] };
+  var multMap = { v38: [1, 38.00], n2: [3.65, 145.00], n4: [1, 1227.50],
+n5: [16.8, 680.00], n9: [41.5, 1620.00] };
   var pair = multMap[val] || [1, 38.00];
+  var sourceItems = (val === 'n4') ? N4_ITEMS : BASE_ITEMS_V38;
   state.areaM2 = pair[1];
-  state.items = JSON.parse(JSON.stringify(BASE_ITEMS_V38)).map(function(it) {
+  state.items = JSON.parse(JSON.stringify(sourceItems)).map(function(it) {
     it.qty = Number((it.qty * pair[0]).toFixed(2));
     it.certQty = 0;
     it.source = 'norm';
