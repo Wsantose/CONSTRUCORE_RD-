@@ -2005,7 +2005,7 @@ function renderExplosion() {
     return {
       code: code, r: r, qtyTeo: qtyTeo, qtyCom: qtyCom,
       subNet: subNet, subTax: subTax, subTot: subTot, sysInfo: sysInfo
-  });
+  };
 
   // Ordenar de mayor a menor importe neto (Pareto / ABC)
   dataRows.sort(function(a, b) { return b.subNet - a.subNet; });
