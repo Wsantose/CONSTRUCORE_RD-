@@ -2005,7 +2005,7 @@ function renderExplosion() {
     return {
       code: code, r: r, qtyTeo: qtyTeo, qtyCom: qtyCom,
       subNet: subNet, subTax: subTax, subTot: subTot, sysInfo: sysInfo
-  };
+  });
 
   // Ordenar de mayor a menor importe neto (Pareto / ABC)
   dataRows.sort(function(a, b) { return b.subNet - a.subNet; });
@@ -2588,7 +2588,7 @@ function resetIcdvIndexation() {
   (function () {
     const URL_PRECIOS = "https://raw.githubusercontent.com/Wsantose/CONSTRUCORE_RD-/main/precios_live.json?t=" + Date.now();
 
-    fetch(URL_PRECIOS + "?t=" + Date.now()
+    fetch(URL_PRECIOS)
       .then(function (res) {
         if (!res.ok) throw new Error("No se pudo cargar precios_live.json");
         return res.json();
