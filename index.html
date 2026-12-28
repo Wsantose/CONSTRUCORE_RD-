@@ -1736,10 +1736,10 @@ function recalcAll() {
   var usd = numVal('usdRate', 60.5) || 60.5;
   var area = state.areaM2 > 0 ? state.areaM2 : 38.0;
 
-  setText('kpiCD', fmt(cd));
+  setText('kpiCD', fmt(cdNet));
   setText('kpiItemsCount', state.items.length + ' partidas · 13 capítulos CSI');
   setText('kpiItbisDir', fmt(cdItbis));
-  setText('kpiSubSinItbis', 's/ITBIS: ' + fmt(cdNet));
+  setText('kpiSubSinItbis', 'c/ITBIS Dir.: ' + fmt(cd));
   setText('kpiInd', fmt(totalInd));
   setText('kpiIndPct', (cd > 0 ? ((totalInd / cd) * 100).toFixed(2) : '0.00') + '% s/ Costo Directo');
   setText('kpiTotal', fmt(grandTotal));
