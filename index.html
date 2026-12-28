@@ -1256,18 +1256,70 @@ function goView(viewId) {
   if (viewId === 'viewG') { recalcAll(); drawBaseVsExec(); }
 }
 
+function renderPlanosList() {
+  var inp = byId('planosUpload');
+  var list = byId('planosFileList');
+  if (!inp || !list) return;
+  if (!inp.files || !inp.files.length) {
+    list.innerHTML = '';
+    return;
+  }
+  var html = '';
+  for (var i = 0; i < inp.files.length; i++) {
+    var f = inp.files[i];
+    var kb = (f.size / 1024).toFixed(1);
+    html += '<li><strong>' + f.name + '</strong> <span style="color:#64748b;">(' + kb + ' KB)</span></li>';
+  }
+  list.innerHTML = html;
+}
+
+function renderPartidasFileInfo() {
+  var inp = byId('inicioCsvMode1');
+  var info = byId('partidasFileInfo');
+  if (!inp || !info) return;
+  if (!inp.files || !inp.files[0]) {
+    info.textContent = '';
+    return;
+  }
+  var f = inp.files[0];
+  var ext = (f.name.split('.').pop() || '').toLowerCase();
+  var nota = (ext === 'csv' || ext === 'txt')
+    ? 'listo para importar automáticamente.'
+    : 'adjuntado como referencia (' + ext.toUpperCase() + '). Para carga directa automática usa CSV.';
+  info.innerHTML = 'Archivo seleccionado: <strong>' + f.name + '</strong> — ' + nota;
+}
+
 function startFromScratch() {
   var csvInput = byId('inicioCsvMode1');
   var planoInput = byId('planosUpload');
-  var planoName = (planoInput && planoInput.files && planoInput.files[0]) ? planoInput.files[0].name : 'Planos y Especificaciones del Proyecto';
+  var planoNames = [];
+  if (planoInput && planoInput.files && planoInput.files.length) {
+    for (var i = 0; i < planoInput.files.length; i++) {
+      planoNames.push(planoInput.files[i].name);
+    }
+  }
+  var planoLabel = planoNames.length ? planoNames.join(', ') : 'Planos y Especificaciones del Proyecto';
+
   if (csvInput && csvInput.files && csvInput.files[0]) {
-    importCSVFile(csvInput.files[0], 'mode1', planoName);
+    var partFile = csvInput.files[0];
+    var ext = (partFile.name.split('.').pop() || '').toLowerCase();
+    if (ext === 'csv' || ext === 'txt') {
+      importCSVFile(partFile, 'mode1', planoLabel);
+    } else {
+      state.items = [];
+      var bannerRef = byId('syncSummaryBanner');
+      if (bannerRef) {
+        bannerRef.style.display = 'block';
+        bannerRef.innerHTML = '<strong>Modo 1 (Desde Cero) iniciado:</strong> Planos: <strong>' + planoLabel + '</strong> · Archivo de cantidades (' + ext.toUpperCase() + '): <strong>' + partFile.name + '</strong>.';
+      }
+      recalcAll();
+    }
   } else {
     state.items = [];
     var banner = byId('syncSummaryBanner');
     if (banner) {
       banner.style.display = 'block';
-      banner.innerHTML = '<strong>Modo 1 (Desde Cero) iniciado:</strong> Documento base: <strong>' + planoName + '</strong>. Agrega partidas o carga un CSV de cubicaciones.';
+      banner.innerHTML = '<strong>Modo 1 (Desde Cero) iniciado:</strong> Documentos base: <strong>' + planoLabel + '</strong>. Agrega partidas o carga un CSV de cubicaciones.';
     }
     recalcAll();
   }
