@@ -1650,7 +1650,7 @@ function calcItemAPUBreakdown(it) {
     }
   });
 
-  var herrSubtotal = it.res.indexOf('HERR-01-50-00-01') !== -1 ? (moTaxableSubtotal * 0.03) : 0;
+  var herrSubtotal = it.res.indexOf('HERR-01-50-00-01') !== -1 ? (moSubtotal * 0.03) : 0;
   var herrTax = herrSubtotal * getItbisRate();
   var netPU = nonHerrNet + herrSubtotal;
   var taxPU = nonHerrTax + herrTax;
