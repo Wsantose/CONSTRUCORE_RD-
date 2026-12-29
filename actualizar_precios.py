@@ -1,21 +1,22 @@
 import csv
 import json
 import os
-import urllib.request
 import re
 import time
+import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
 OUTPUT_FILE = Path("precios_live.json")
-DEFAULT_SOURCES = ["propia", "ferremix", "max", "ochoa", "innova", "tonos"]
 FX_API_URL = "https://open.er-api.com/v6/latest/USD"
+RESERVED_MATERIAL_KEYS = {"category", "unit", "currency", "prices"}
 
-def fetch_price_from_url(url):
+
+def fetch_price_from_url(url: str) -> float | None:
     req = urllib.request.Request(
         url,
-        headers={"User-Agent": "Mozilla/5.0 (compatible; ConstrucoreBot/1.0)"}
+        headers={"User-Agent": "Mozilla/5.0 (compatible; ConstrucoreBot/1.0)"},
     )
     with urllib.request.urlopen(req, timeout=15) as resp:
         html = resp.read().decode("utf-8", errors="ignore")
@@ -45,22 +46,98 @@ def fetch_price_from_url(url):
 
     return None
 
-def apply_web_prices(data, csv_path="urls_suplidores.csv"):
+
+def _ensure_material_entry(
+    materials: dict[str, Any],
+    code: str,
+    category: str = "MAT",
+    unit: str = "UND",
+    currency: str = "DOP",
+) -> dict[str, Any]:
+    if code not in materials or not isinstance(materials[code], dict):
+        materials[code] = {
+            "category": category,
+            "unit": unit,
+            "currency": currency,
+            "prices": {},
+        }
+    else:
+        materials[code].setdefault("category", category)
+        materials[code].setdefault("unit", unit)
+        materials[code].setdefault("currency", currency)
+        materials[code].setdefault("prices", {})
+    return materials[code]
+
+
+def normalize_legacy_material_keys(materials: dict[str, Any], fallback_ts: str | None) -> int:
+    """Migra cualquier clave de suplidor suelta fuera de `prices` al esquema unificado."""
+    migrated = 0
+    for code, entry in list(materials.items()):
+        if not isinstance(entry, dict):
+            continue
+        prices = entry.setdefault("prices", {})
+        stray_keys = [k for k in list(entry.keys()) if k not in RESERVED_MATERIAL_KEYS]
+        for sk in stray_keys:
+            val = entry.pop(sk)
+            source = sk.strip().lower()
+            if not source:
+                continue
+            if isinstance(val, (int, float)):
+                prices[source] = {
+                    "price": round(float(val), 2),
+                    "origin": "web",
+                    "includes_itbis": False,
+                    "stale": False,
+                    "updated_at": fallback_ts,
+                }
+                migrated += 1
+            elif isinstance(val, dict) and "price" in val:
+                prices[source] = {
+                    "price": round(float(val["price"]), 2),
+                    "origin": val.get("origin", "web"),
+                    "includes_itbis": bool(val.get("includes_itbis", False)),
+                    "stale": bool(val.get("stale", False)),
+                    "updated_at": val.get("updated_at", fallback_ts),
+                }
+                migrated += 1
+    return migrated
+
+
+def apply_web_prices(data: dict[str, Any], csv_path: str = "urls_suplidores.csv") -> None:
+    """Consulta URLs de cualquier suplidor real y guarda precios sin ITBIS en materials[code]["prices"][source]."""
+    now = datetime.now(timezone.utc).isoformat()
+    materials = data.setdefault("materials", {})
+
     try:
-        with open(csv_path, newline="", encoding="utf-8") as f:
+        with open(csv_path, newline="", encoding="utf-8-sig") as f:
             for row in csv.DictReader(f):
                 code = row["code"].strip()
-                source = row["source"].strip()
+                source = row["source"].strip().lower()
                 url = row["url"].strip()
-                includes_itbis = row.get("includes_itbis", "true").strip().lower() == "true"
-                factor = float(row.get("factor_conversion", "1") or 1)
-                if not url:
+                if not code or not source or not url:
                     continue
+
+                includes_itbis = row.get("includes_itbis", "true").strip().lower() in ("true", "1", "si", "sí")
+                factor = float(row.get("factor_conversion", "1") or 1)
+
                 try:
                     raw = fetch_price_from_url(url)
                     if raw is not None:
                         price = (raw / 1.18 if includes_itbis else raw) * factor
-                        data.setdefault("materials", {}).setdefault(code, {})[source] = round(price, 2)
+                        entry = _ensure_material_entry(
+                            materials,
+                            code,
+                            category=row.get("category", "MAT").strip().upper() or "MAT",
+                            unit=row.get("unit", "UND").strip() or "UND",
+                            currency=row.get("currency", "DOP").strip().upper() or "DOP",
+                        )
+                        entry["prices"][source] = {
+                            "price": round(price, 2),
+                            "origin": "web",
+                            "includes_itbis": False,
+                            "stale": False,
+                            "updated_at": now,
+                        }
                         print(f"[WEB OK] {code} ({source}): {round(price, 2)}")
                     else:
                         print(f"[WEB SIN PRECIO] {code} ({source}) -> se mantiene respaldo CSV")
@@ -68,7 +145,8 @@ def apply_web_prices(data, csv_path="urls_suplidores.csv"):
                     print(f"[WEB ERROR] {code} ({source}): {e} -> se mantiene respaldo CSV")
                 time.sleep(2)
     except FileNotFoundError:
-        pass
+        print(f"Aviso: no se encontró {csv_path}; se omite actualización web.")
+
 
 def load_previous() -> dict[str, Any]:
     if OUTPUT_FILE.exists():
@@ -136,7 +214,7 @@ def fetch_materials_from_csv_or_prev(prev_materials: dict[str, Any]) -> dict[str
     """
     Si existe 'catalogo_precios.csv' en el repo, lo procesa con columnas:
     code,source,category,unit,price,currency,includes_itbis
-    Si no existe, conserva los últimos precios guardados.
+    Acepta cualquier suplidor real (sin lista fija DEFAULT_SOURCES).
     """
     csv_path = Path("catalogo_precios.csv")
     now = datetime.now(timezone.utc).isoformat()
@@ -150,28 +228,29 @@ def fetch_materials_from_csv_or_prev(prev_materials: dict[str, Any]) -> dict[str
         for row in reader:
             code = row["code"].strip()
             source = row["source"].strip().lower()
-            if source not in DEFAULT_SOURCES:
+            if not code or not source:
                 continue
 
             price = float(row["price"])
             includes_itbis = row.get("includes_itbis", "false").strip().lower() in ("true", "1", "si", "sí")
 
-            if code not in materials:
-                materials[code] = {
-                    "category": row.get("category", "MAT").strip().upper(),
-                    "unit": row.get("unit", "UND").strip(),
-                    "currency": row.get("currency", "DOP").strip().upper(),
-                    "prices": {},
-                }
-
-            materials[code]["prices"][source] = {
+            entry = _ensure_material_entry(
+                materials,
+                code,
+                category=row.get("category", "MAT").strip().upper() or "MAT",
+                unit=row.get("unit", "UND").strip() or "UND",
+                currency=row.get("currency", "DOP").strip().upper() or "DOP",
+            )
+            entry["prices"][source] = {
                 "price": round(price, 2),
+                "origin": "csv",
                 "includes_itbis": includes_itbis,
                 "stale": False,
                 "updated_at": now,
             }
 
     return materials
+
 
 def fetch_icdv_one(prev_icdv: dict[str, Any]) -> dict[str, Any]:
     """
@@ -217,6 +296,7 @@ def fetch_icdv_one(prev_icdv: dict[str, Any]) -> dict[str, Any]:
         "updated_at": prev_icdv.get("updated_at"),
     }
 
+
 def main() -> None:
     data = load_previous()
     now = datetime.now(timezone.utc).isoformat()
@@ -226,6 +306,9 @@ def main() -> None:
     data["macro"]["icdv_one"] = fetch_icdv_one(prev_icdv)
     data["macro"]["usd_dop"] = fetch_usd_dop(prev_usd)
     data["materials"] = fetch_materials_from_csv_or_prev(data.get("materials", {}))
+    migrated = normalize_legacy_material_keys(data["materials"], data.get("updated_at"))
+    if migrated:
+        print(f"Migradas {migrated} claves heredadas de suplidores hacia materials[code]['prices'].")
     data["updated_at"] = now
     apply_web_prices(data)
 
