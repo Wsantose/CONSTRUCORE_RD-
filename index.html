@@ -2808,76 +2808,115 @@ function resetIcdvIndexation() {
 </script>
 <script>
   (function () {
-    const URL_PRECIOS = "https://raw.githubusercontent.com/Wsantose/CONSTRUCORE_RD-/main/precios_live.json?t=" + Date.now();
+    const BASE_URL = "https://raw.githubusercontent.com/Wsantose/CONSTRUCORE_RD-/main/";
+    const URL_CATALOGO = BASE_URL + "catalogo_recursos.json?t=" + Date.now();
+    const URL_PRECIOS  = BASE_URL + "precios_live.json?t=" + Date.now();
 
-    fetch(URL_PRECIOS)
-      .then(function (res) {
-        if (!res.ok) throw new Error("No se pudo cargar precios_live.json");
-        return res.json();
-      })
-      .then(function (data) {
-        // 1. Actualizar dólar (US$) e ICDV ONE desde macro
-             if (data.macro) {
-       window.MACRO_LIVE = data.macro;
-       var usdObj = data.macro.tasa_usd || data.macro.usd_dop;
-       if (usdObj && usdObj.value) {
-         const usdEl = document.getElementById("usdRate");
-         if (usdEl) usdEl.value = Number(usdObj.value).toFixed(2);
-       }
-       if (data.macro.icdv_one && data.macro.icdv_one.value) {
-         const idcvEl = document.getElementById("idcvInput");
-         if (idcvEl) idcvEl.value = Number(data.macro.icdv_one.value).toFixed(4);
-       }
-     }
+    function mergeCatalogo(cat) {
+      if (!cat || typeof RESOURCES !== "object") return 0;
+      let added = 0;
 
-                // 2. Normalizar e inyectar data.materials sin duplicar ITBIS
-        const LIVE_TO_CSI = {
-          "CEM-001": "MAT-03-30-00-01",
-          "VAR-38":  "MAT-03-20-00-01",
-          "ARE-LAV": "MAT-03-30-00-02"
+      Object.keys(cat).forEach(function (code) {
+        if (RESOURCES[code]) return; // No pisa los recursos ya calibrados
+        const src = cat[code];
+        if (!src || typeof src !== "object") return;
+
+        const prefix = code.split("-")[0] || "MAT";
+        const type = src.type || src.tipo || src.category || (["MAT", "MO", "EQ", "HERR"].includes(prefix) ? prefix : "MAT");
+
+        RESOURCES[code] = {
+          type: type,
+          name: src.name || src.nombre || src.descripcion || src.description || code,
+          unit: src.unit || src.unidad || "und",
+          norm: Number(src.norm || src.precio_base || src.price || 0),
+          propia: Number(src.propia || 0),
+          source: src.source || "sistema",
+          roundRule: src.roundRule || (type === "MAT" ? "ceil" : "none"),
+          prices: src.prices || src.precios_suplidores || {}
         };
+        added++;
+      });
 
-        const itbisFactor = 1 + ((typeof getItbisRate === "function") ? getItbisRate() : 0.18);
+      return added;
+    }
 
-        if (data.materials && typeof RESOURCES === "object") {
-          let updatedCount = 0;
+    function applyPreciosLive(data) {
+      if (!data) return;
 
-          Object.keys(data.materials).forEach(function (liveCode) {
-            const csiCode = LIVE_TO_CSI[liveCode] || liveCode;
-            const target = RESOURCES[csiCode];
-            const src = data.materials[liveCode];
-            if (!target || !src || !src.prices) return;
-
-            target.prices = target.prices || {};
-            Object.keys(src.prices).forEach(function (vendor) {
-              const entry = src.prices[vendor];
-              const rawPrice = (entry && typeof entry === "object") ? Number(entry.price) : Number(entry);
-              if (isNaN(rawPrice) || rawPrice <= 0) return;
-
-              // Evita doble ITBIS cuando el suplidor ya incluye impuesto
-              const netPrice = (entry && entry.includes_itbis) ? (rawPrice / itbisFactor) : rawPrice;
-
-              target.prices[vendor] = {
-                price: Number(netPrice.toFixed(2)),
-                raw_price: rawPrice,
-                includes_itbis: !!(entry && entry.includes_itbis),
-                updated_at: (entry && entry.updated_at) || data.updated_at || null
-              };
-            });
-            updatedCount++;
-          });
-
-          window.PRECIOS_LIVE_META = {
-            updated_at: data.updated_at,
-            total_materials: Object.keys(data.materials).length,
-            mapped_resources: updatedCount
-          };
-          console.log("Precios en vivo mapeados:", window.PRECIOS_LIVE_META);
+      // 1. Macro (USD/DOP e ICDV ONE)
+      if (data.macro) {
+        window.MACRO_LIVE = data.macro;
+        var usdObj = data.macro.tasa_usd || data.macro.usd_dop;
+        if (usdObj && usdObj.value) {
+          const usdEl = document.getElementById("usdRate");
+          if (usdEl) usdEl.value = Number(usdObj.value).toFixed(2);
         }
+        if (data.macro.icdv_one && data.macro.icdv_one.value) {
+          const idcvEl = document.getElementById("idcvInput");
+          if (idcvEl) idcvEl.value = Number(data.macro.icdv_one.value).toFixed(4);
+        }
+      }
 
-        // 3. Recalcular todo si existe la función
+      // 2. Normalizar e inyectar data.materials sin duplicar ITBIS
+      const LIVE_TO_CSI = {
+        "CEM-001": "MAT-03-30-00-01",
+        "VAR-38":  "MAT-03-20-00-01",
+        "ARE-LAV": "MAT-03-30-00-02"
+      };
+
+      const itbisFactor = 1 + ((typeof getItbisRate === "function") ? getItbisRate() : 0.18);
+
+      if (data.materials && typeof RESOURCES === "object") {
+        let updatedCount = 0;
+
+        Object.keys(data.materials).forEach(function (liveCode) {
+          const csiCode = LIVE_TO_CSI[liveCode] || liveCode;
+          const target = RESOURCES[csiCode];
+          const src = data.materials[liveCode];
+          if (!target || !src || !src.prices) return;
+
+          target.prices = target.prices || {};
+          Object.keys(src.prices).forEach(function (vendor) {
+            const entry = src.prices[vendor];
+            const rawPrice = (entry && typeof entry === "object") ? Number(entry.price) : Number(entry);
+            if (isNaN(rawPrice) || rawPrice <= 0) return;
+
+            const netPrice = (entry && entry.includes_itbis) ? (rawPrice / itbisFactor) : rawPrice;
+
+            target.prices[vendor] = {
+              price: Number(netPrice.toFixed(2)),
+              raw_price: rawPrice,
+              includes_itbis: !!(entry && entry.includes_itbis),
+              updated_at: (entry && entry.updated_at) || data.updated_at || null
+            };
+          });
+          updatedCount++;
+        });
+
+        window.PRECIOS_LIVE_META = {
+          updated_at: data.updated_at,
+          total_materials: Object.keys(data.materials).length,
+          mapped_resources: updatedCount
+        };
+      }
+    }
+
+    Promise.all([
+      fetch(URL_CATALOGO).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
+      fetch(URL_PRECIOS).then(function (r) { if (!r.ok) throw new Error("No se pudo cargar precios_live.json"); return r.json(); })
+    ])
+      .then(function (results) {
+        const addedFromCat = mergeCatalogo(results[0]);
+        applyPreciosLive(results[1]);
+
+        window.CATALOGO_META = {
+          added_resources: addedFromCat,
+          total_resources: Object.keys(RESOURCES).length
+        };
+        console.log("Catálogo conectado:", window.CATALOGO_META);
+        console.log("Precios en vivo mapeados:", window.PRECIOS_LIVE_META);
+
         if (typeof recalcAll === "function") recalcAll();
-        console.log("Datos en vivo aplicados desde precios_live.json");
       })
       .catch(function (err) {
         console.warn("Usando valores locales:", err);
