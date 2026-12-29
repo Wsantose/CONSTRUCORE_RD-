@@ -2830,13 +2830,49 @@ function resetIcdvIndexation() {
        }
      }
 
-        // 2. Actualizar materiales cuando existan en data.materials
-        if (data.materials && window.RESOURCES) {
-          Object.keys(data.materials).forEach(function (codigo) {
-            if (window.RESOURCES[codigo] && typeof data.materials[codigo] === "object") {
-              Object.assign(window.RESOURCES[codigo], data.materials[codigo]);
-            }
+                // 2. Normalizar e inyectar data.materials sin duplicar ITBIS
+        const LIVE_TO_CSI = {
+          "CEM-001": "MAT-03-30-00-01",
+          "VAR-38":  "MAT-03-20-00-01",
+          "ARE-LAV": "MAT-03-30-00-02"
+        };
+
+        const itbisFactor = 1 + ((typeof getItbisRate === "function") ? getItbisRate() : 0.18);
+
+        if (data.materials && typeof RESOURCES === "object") {
+          let updatedCount = 0;
+
+          Object.keys(data.materials).forEach(function (liveCode) {
+            const csiCode = LIVE_TO_CSI[liveCode] || liveCode;
+            const target = RESOURCES[csiCode];
+            const src = data.materials[liveCode];
+            if (!target || !src || !src.prices) return;
+
+            target.prices = target.prices || {};
+            Object.keys(src.prices).forEach(function (vendor) {
+              const entry = src.prices[vendor];
+              const rawPrice = (entry && typeof entry === "object") ? Number(entry.price) : Number(entry);
+              if (isNaN(rawPrice) || rawPrice <= 0) return;
+
+              // Evita doble ITBIS cuando el suplidor ya incluye impuesto
+              const netPrice = (entry && entry.includes_itbis) ? (rawPrice / itbisFactor) : rawPrice;
+
+              target.prices[vendor] = {
+                price: Number(netPrice.toFixed(2)),
+                raw_price: rawPrice,
+                includes_itbis: !!(entry && entry.includes_itbis),
+                updated_at: (entry && entry.updated_at) || data.updated_at || null
+              };
+            });
+            updatedCount++;
           });
+
+          window.PRECIOS_LIVE_META = {
+            updated_at: data.updated_at,
+            total_materials: Object.keys(data.materials).length,
+            mapped_resources: updatedCount
+          };
+          console.log("Precios en vivo mapeados:", window.PRECIOS_LIVE_META);
         }
 
         // 3. Recalcular todo si existe la función
