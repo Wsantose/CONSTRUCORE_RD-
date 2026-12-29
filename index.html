@@ -2214,6 +2214,7 @@ function renderExplosion() {
     var qtyTeo = state.items.reduce(function(acc, it) {
       return acc + getItemResourceQty(it, code, r);
     }, 0);
+    if (qtyTeo <= 0) return null;
     var qtyCom = getCommercialQty(qtyTeo, r);
     var sysInfo = getSystemPriceInfo(r);
     var activeP = (r.source === 'propia' && r.propia > 0) ? r.propia : sysInfo.price;
@@ -2226,8 +2227,8 @@ function renderExplosion() {
     return {
       code: code, r: r, qtyTeo: qtyTeo, qtyCom: qtyCom,
       subNet: subNet, subTax: subTax, subTot: subTot, sysInfo: sysInfo
-  };
-});
+    };
+  }).filter(Boolean);
 
   // Ordenar de mayor a menor importe neto (Pareto / ABC)
   dataRows.sort(function(a, b) { return b.subNet - a.subNet; });
