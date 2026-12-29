@@ -2916,6 +2916,58 @@ function resetIcdvIndexation() {
         };
         console.log("Catálogo conectado:", window.CATALOGO_META);
         console.log("Precios en vivo mapeados:", window.PRECIOS_LIVE_META);
+        function hydrateN4Resources() {
+          if (typeof N4_ITEMS === "undefined" || typeof RESOURCES !== "object") return 0;
+
+          // Mapeo específico por código de partida (DIV 31 y DIV 03 visibles)
+          const N4_CODE_RES = {
+            // DIV 31 - Movimiento de tierras
+            "31-10-00-01": ["EQ-31-23-00-01"],
+            "31-23-00-01": ["EQ-31-23-00-01"],
+            "31-23-00-02": ["EQ-31-23-00-01"],
+            "31-23-00-03": ["EQ-31-23-00-01"],
+            "31-23-00-04": ["EQ-31-23-00-01"],
+            "31-23-00-05": ["EQ-31-23-00-01", "MAT-03-30-00-03"],
+            "31-23-00-06": ["EQ-31-23-00-01"],
+            "31-23-00-07": ["EQ-31-23-00-01"],
+            "31-23-00-08": ["EQ-31-23-00-01"],
+
+            // DIV 03 - Hormigón armado
+            "03-30-00-01": ["MAT-03-30-00-01", "MAT-03-30-00-02", "MAT-03-30-00-03", "EQ-03-30-00-01"],
+            "03-30-00-02": ["MAT-03-30-00-01", "MAT-03-30-00-02", "MAT-03-30-00-03", "MAT-03-20-00-01", "MAT-03-20-00-02", "MAT-03-30-00-04", "EQ-03-30-00-01"],
+            "03-30-00-03": ["MAT-03-30-00-01", "MAT-03-30-00-02", "MAT-03-30-00-03", "MAT-03-20-00-01", "MAT-03-30-00-04", "EQ-03-30-00-01"],
+            "03-30-00-04": ["MAT-03-30-00-01", "MAT-03-30-00-02", "MAT-03-30-00-03", "MAT-03-20-00-01", "MAT-03-30-00-04", "EQ-03-30-00-01"],
+            "03-30-00-05": ["MAT-03-30-00-01", "MAT-03-30-00-02", "MAT-03-30-00-03", "MAT-03-20-00-01", "MAT-03-30-00-04", "EQ-03-30-00-01"],
+            "03-30-00-06": ["MAT-03-30-00-01", "MAT-03-30-00-02", "MAT-03-30-00-03", "MAT-03-20-00-01", "MAT-03-30-00-04", "EQ-03-30-00-01"],
+            "03-30-00-07": ["MAT-03-30-00-01", "MAT-03-30-00-02", "MAT-03-30-00-03", "MAT-03-20-00-01", "MAT-03-20-00-02", "MAT-03-30-00-04", "EQ-03-30-00-01"]
+          };
+
+          // Respaldo por capítulo (DIV) para el resto de las partidas N4
+          const N4_CHAP_RES = {
+            "01": ["MAT-03-30-00-04"],
+            "03": ["MAT-03-30-00-01", "MAT-03-30-00-02", "MAT-03-30-00-03", "MAT-03-20-00-01", "MAT-03-30-00-04", "EQ-03-30-00-01"],
+            "04": ["MAT-04-22-00-01", "MAT-03-30-00-01", "MAT-03-30-00-02"],
+            "07": ["MAT-07-14-00-01", "MAT-07-14-00-02"],
+            "09": ["MAT-09-30-00-01", "MAT-09-30-00-02", "MAT-09-30-00-03", "MAT-09-91-00-01"],
+            "22": ["MAT-22-11-00-01"],
+            "26": ["MAT-26-05-00-01"],
+            "31": ["EQ-31-23-00-01"]
+          };
+
+          let hydrated = 0;
+          N4_ITEMS.forEach(function (it) {
+            if (Array.isArray(it.res) && it.res.length > 0) return;
+            const candidate = N4_CODE_RES[it.code] || N4_CHAP_RES[it.chap] || [];
+            // Solo asigna códigos que existan realmente en RESOURCES
+            it.res = candidate.filter(function (c) { return !!RESOURCES[c]; });
+            if (it.res.length > 0) hydrated++;
+          });
+
+          console.log("N4_ITEMS hidratados con recursos:", hydrated, "de", N4_ITEMS.length);
+          return hydrated;
+        }
+
+        hydrateN4Resources();
 
         if (typeof recalcAll === "function") recalcAll();
       })
