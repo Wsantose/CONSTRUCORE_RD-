@@ -1585,33 +1585,73 @@ function getItemCompDesp(it, rCode, rType) {
 }
 
 function getSystemPriceInfo(r) {
-  var suppliers = ['ferremix', 'ochoa', 'innova', 'max', 'tonos'];
   var vals = [], used = [];
-  suppliers.forEach(function(s) {
-    var v = Number(r[s]);
-    if (!isNaN(v) && v > 0) {
-      vals.push(v);
-      used.push(s);
-    }
-  });
-    if (vals.length > 0) {
+
+  // 1. Esquema unificado dinámico: r.prices (o r.precios_suplidores)
+  var priceMap = r.prices || r.precios_suplidores || null;
+  if (priceMap && typeof priceMap === 'object') {
+    Object.keys(priceMap).forEach(function(s) {
+      var entry = priceMap[s];
+      var v = (entry && typeof entry === 'object') ? Number(entry.price) : Number(entry);
+      if (!isNaN(v) && v > 0) {
+        vals.push(v);
+        used.push(s);
+      }
+    });
+  } else {
+    // 2. Respaldo para recursos locales antiguos aún sin objeto prices
+    var reserved = { type: 1, name: 1, unit: 1, norm: 1, source: 1, propia: 1, category: 1, currency: 1, prices: 1, precios_suplidores: 1 };
+    Object.keys(r).forEach(function(k) {
+      if (reserved[k]) return;
+      var v = Number(r[k]);
+      if (!isNaN(v) && v > 0) {
+        vals.push(v);
+        used.push(k);
+      }
+    });
+  }
+
+  if (vals.length > 0) {
     var avg = vals.reduce(function(a, b) { return a + b; }, 0) / vals.length;
     return {
       price: avg,
       label: 'Sistema (' + vals.length + ' supl.)',
-      detail: 'Promedio de: ' + used.join(', ')
+      detail: 'Promedio de: ' + used.join(', '),
+      pending: false
     };
   }
-  return { price: Number(r.norm) || 0, label: 'Sistema (norm)', detail: 'Sin precios en vivo; usando base normalizada' };
+
+  var normVal = Number(r.norm) || 0;
+  if (normVal > 0) {
+    return {
+      price: normVal,
+      label: 'Sistema (norm)',
+      detail: 'Sin precios en vivo; usando base normalizada',
+      pending: false
+    };
+  }
+
+  return {
+    price: 0,
+    label: 'PENDIENTE DE VALIDAR',
+    detail: 'Sin precio de cliente, web ni plantilla base',
+    pending: true
+  };
 }
 
 function getItemCompPrice(it, rCode, r) {
   if (it._customPrice && it._customPrice[rCode] != null) return it._customPrice[rCode];
-  if (r.source === 'propia' && r.propia > 0) return r.propia;
+  if (r.source === 'propia' && Number(r.propia) > 0) return Number(r.propia);
   if (r.source === 'sistema' || r.source === 'norm') return getSystemPriceInfo(r).price;
-  return r[r.source] || getSystemPriceInfo(r).price;
-}
 
+  var priceMap = r.prices || r.precios_suplidores || {};
+  var entry = priceMap[r.source];
+  if (entry != null) {
+    var p = (typeof entry === 'object') ? Number(entry.price) : Number(entry);
+    if (!isNaN(p) && p > 0) return p;
+  }
+  return Number(r[r.source]) || getSystemPriceInfo(r).price;
+}
 
 function isTaxableResource(r) {
   if (!r) return false;
@@ -1621,6 +1661,13 @@ function isTaxableResource(r) {
 function getItbisRate() {
   var rate = numVal('itbisRate', 18.0);
   return Math.max(0, rate) / 100;
+}
+function getItemPctHerr(it) {
+  if (it && it.pct_herr != null && !isNaN(Number(it.pct_herr))) {
+    return Math.max(0, Number(it.pct_herr));
+  }
+  if (it && it.res && it.res.indexOf('HERR-01-50-00-01') !== -1) return 3;
+  return 0;
 }
 
 function calcItemAPUBreakdown(it) {
@@ -1648,9 +1695,9 @@ function calcItemAPUBreakdown(it) {
       moSubtotal += part;
       moTaxableSubtotal += rend * p;
     }
-  });
-
-  var herrSubtotal = it.res.indexOf('HERR-01-50-00-01') !== -1 ? (moSubtotal * 0.03) : 0;
+  }); 
+  
+  var herrSubtotal = moSubtotal * (getItemPctHerr(it) / 100);
   var herrTax = herrSubtotal * getItbisRate();
   var netPU = nonHerrNet + herrSubtotal;
   var taxPU = nonHerrTax + herrTax;
@@ -1678,7 +1725,7 @@ function calcItemAPUTotal(it) {
     nonHerrSum += part;
     if (r.type === 'MO') moSubtotal += part;
   });
-  var herrSubtotal = it.res.indexOf('HERR-01-50-00-01') !== -1 ? (moSubtotal * 0.03) : 0;
+  var herrSubtotal = moSubtotal * (getItemPctHerr(it) / 100);
   return nonHerrSum + herrSubtotal;
 }
 
@@ -2843,16 +2890,18 @@ function resetIcdvIndexation() {
       })
       .then(function (data) {
         // 1. Actualizar dólar (US$) e ICDV ONE desde macro
-        if (data.macro) {
-          if (data.macro.usd_dop && data.macro.usd_dop.value) {
-            const usdEl = document.getElementById("usdRate");
-            if (usdEl) usdEl.value = Number(data.macro.usd_dop.value).toFixed(2);
-          }
-          if (data.macro.icdv_one && data.macro.icdv_one.value) {
-            const idcvEl = document.getElementById("idcvInput");
-            if (idcvEl) idcvEl.value = Number(data.macro.icdv_one.value).toFixed(4);
-          }
-        }
+             if (data.macro) {
+       window.MACRO_LIVE = data.macro;
+       var usdObj = data.macro.tasa_usd || data.macro.usd_dop;
+       if (usdObj && usdObj.value) {
+         const usdEl = document.getElementById("usdRate");
+         if (usdEl) usdEl.value = Number(usdObj.value).toFixed(2);
+       }
+       if (data.macro.icdv_one && data.macro.icdv_one.value) {
+         const idcvEl = document.getElementById("idcvInput");
+         if (idcvEl) idcvEl.value = Number(data.macro.icdv_one.value).toFixed(4);
+       }
+     }
 
         // 2. Actualizar materiales cuando existan en data.materials
         if (data.materials && window.RESOURCES) {
