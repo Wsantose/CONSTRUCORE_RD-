@@ -2940,7 +2940,7 @@ function resetIcdvIndexation() {
 
     window.CATALOGO_META = {
       added_resources: addedFromCat,
-      added_n4_2025: addedFromN4,
+      added_n4_2025: Object.keys(window.N4_RESOURCES_2025 || {}).length,
       total_resources: Object.keys(RESOURCES).length
     };
     console.log("Catálogo conectado:", window.CATALOGO_META);
