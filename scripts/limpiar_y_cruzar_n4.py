@@ -103,20 +103,42 @@ def normalizar_clave_busqueda(s: str) -> str:
 
 
 def extraer_var_resources(html_path: Path) -> dict:
-    """Extrae el bloque `var RESOURCES = {...};` de index_2.html."""
-    html = html_path.read_text(encoding="utf-8", errors="replace")
-    m = re.search(r"var\s+RESOURCES\s*=\s*(\{.*?\});", html, flags=re.DOTALL)
-    if not m:
-        raise ValueError("No se encontró `var RESOURCES = {...};` en index_2.html")
-    raw = m.group(1)
-    # Si el objeto JS ya es JSON válido:
-    try:
-        return json.loads(raw)
-    except json.JSONDecodeError:
-        # Limpieza básica de comas finales y claves sin comillas para JS -> JSON
-        cleaned = re.sub(r",\s*([}\]])", r"\1", raw)
-        cleaned = re.sub(r"([{,]\s*)([A-Za-z0-9_]+)\s*:", r'\1"\2":', cleaned)
-        return json.loads(cleaned)
+  """Extrae `var RESOURCES = {...};` de index.html usando Node.js (o limpieza JS->JSON de respaldo)."""
+  html = html_path.read_text(encoding="utf-8", errors="replace")
+  m = re.search(r"var\s+RESOURCES\s*=\s*(\{.*?\});", html, flags=re.DOTALL)
+  if not m:
+    raise ValueError("No se encontró `var RESOURCES = {...};` en index.html")
+  raw = m.group(1)
+
+  # Opción 1: Parseo exacto con Node.js (maneja comillas simples, comentarios y comas finales)
+  try:
+    proc = subprocess.run(
+        [
+            "node",
+            "-e",
+            (
+                "const fs = require('fs'); const code = fs.readFileSync(0,"
+                " 'utf8'); const obj = eval('(' + code + ')');"
+                " console.log(JSON.stringify(obj));"
+            ),
+        ],
+        input=raw,
+        text=True,
+        capture_output=True,
+        check=True,
+    )
+    return json.loads(proc.stdout)
+  except (FileNotFoundError, subprocess.CalledProcessError):
+    pass
+
+  # Opción 2: Respaldo en Python si no hay Node.js instalado
+  cleaned = re.sub(r"//.*?$", "", raw, flags=re.MULTILINE)
+  cleaned = re.sub(r"/\*.*?\*/", "", cleaned, flags=re.DOTALL)
+  cleaned = re.sub(r"'([^'\\]*(?:\\.[^'\\]*)*)'", r'"\1"', cleaned)
+  cleaned = re.sub(r",\s*([}\]])", r"\1", cleaned)
+  cleaned = re.sub(r"([{,]\s*)([A-Za-z0-9_\-]+)\s*:", r'\1"\2":', cleaned)
+  return json.loads(cleaned)
+
 
 
 def main():
