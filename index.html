@@ -2152,8 +2152,9 @@ function renderAPUDetail() {
 }
 
 function changeResourceSource(code, src) {
-  if (!RESOURCES[code]) return;
-  RESOURCES[code].source = src;
+  var activeRes = getActiveResources();
+if (!activeRes[code]) return;
+activeRes[code].source = src;
   state.items.forEach(function(it) {
     if (it.res && it.res.indexOf(code) !== -1) {
       if (it._customPrice && it._customPrice[code] != null) {
@@ -2189,7 +2190,7 @@ function getItemResourceQty(it, code, r) {
   if (r.type === 'HERR') {
     var moSub = 0;
     it.res.forEach(function(rc) {
-      var rr = RESOURCES[rc];
+      var rr = getActiveResources()[rc];
       if (rr && rr.type === 'MO') {
         var rendMo = getItemCompRend(it, rc, rr.type);
         var despMo = getItemCompDesp(it, rc, rr.type);
