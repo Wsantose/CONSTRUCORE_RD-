@@ -2910,30 +2910,31 @@ function resetIcdvIndexation() {
   .then(function (results) {
     const addedFromCat = mergeCatalogo(results[0]);
 
-    // Inyectar los 725 insumos de resources_n4_2025.json antes de applyPreciosLive
+    // 1. Primero se aplican los precios en vivo al catálogo general
+    applyPreciosLive(results[1]);
+
+    // 2. Luego se cargan los 725 insumos N4 2025 preservando sus precios históricos
     let addedFromN4 = 0;
+    let lockedN4 = 0;
     const n4Raw = results[2];
     if (n4Raw && typeof RESOURCES === "object") {
+      const applyN4 = function (code, item) {
+        if (!code || !item) return;
+        if (!RESOURCES[code]) addedFromN4++;
+        RESOURCES[code] = item; // Mantiene el precio exacto de junio 2025
+        lockedN4++;
+      };
+
       if (Array.isArray(n4Raw)) {
         n4Raw.forEach(function (item) {
-          const code = item && (item.code || item.id);
-          if (code && !RESOURCES[code]) {
-            RESOURCES[code] = item;
-            addedFromN4++;
-          }
+          applyN4(item && (item.code || item.id), item);
         });
       } else if (typeof n4Raw === "object") {
         Object.keys(n4Raw).forEach(function (code) {
-          if (!RESOURCES[code]) {
-            RESOURCES[code] = n4Raw[code];
-            addedFromN4++;
-          }
+          applyN4(code, n4Raw[code]);
         });
       }
     }
-
-    // Ahora sí, los precios en vivo pisan cualquier precio base (ej. Cemento Gris)
-    applyPreciosLive(results[1]);
 
     window.CATALOGO_META = {
       added_resources: addedFromCat,
