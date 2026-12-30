@@ -1,0 +1,59 @@
+﻿live_code,tipo,live_name,live_unit,estado_cruce,similitud,n4_code_sugerido,n4_name,n4_unit,alerta_unidad
+MAT-03-30-00-01,MAT,Cemento Gris Portland Tipo I (Funda 42.5 kg),funda,REVISAR_PARCIAL,0.667,MAT-03-30-00-01,"Cemento Gris ""Tipo I"". Argos o Titan. 42. Kg",Fdas,DIF_UNIDAD (funda vs Fdas)
+MAT-03-30-00-02,MAT,Arena lavada de río,m3,REVISAR_PARCIAL,0.632,MAT-03-30-00-10,Arena de Panete Rio,m3,OK
+MAT-03-30-00-03,MAT,"Grava triturada 3/4"" (concreto / llenado celdas)",m3,FALTANTE_CREAR_NUEVO_CSI,0.523,MAT-03-30-00-09,Arena Triturada Lavada,m3,OK
+MAT-03-30-00-04,MAT,"Madera, puntales y clavos para encofrado (pie²)",p²,FALTANTE_CREAR_NUEVO_CSI,0.485,MAT-01-50-00-17,"Clavos para Zinc 2-1/2"".",lb,DIF_UNIDAD (p² vs lb)
+MAT-03-20-00-01,MAT,"Acero corrugado Grado 60 (3/8"" y 1/2"")",qq,FALTANTE_CREAR_NUEVO_CSI,0.545,MAT-03-20-00-01,"Varilla Acero Grado 60 3/8"" x 20'. 296ud/atado",qq,OK
+MAT-03-20-00-02,MAT,Malla electrosoldada D2.3x2.3 (rollo/lámina),m2,FALTANTE_CREAR_NUEVO_CSI,0.462,MAT-22-11-00-205,"Varilla Roscada. 3/8"" x 6'",Ud,DIF_UNIDAD (m2 vs Ud)
+MAT-04-22-00-01,MAT,"Bloque de hormigón de 6"" (15x20x40 cm)",und,FALTANTE_CREAR_NUEVO_CSI,0.552,MAT-03-31-00-01,Hormigon F'c 180 Kg/cm2,m3,DIF_UNIDAD (und vs m3)
+MAT-07-14-00-01,MAT,Impermeabilizante Acrílico Elastomérico de Techo (Cubeta 5 gal),cub,FALTANTE_CREAR_NUEVO_CSI,0.552,MAT-09-91-00-23,Pintura Acrílica. Color Blanco. Cubeta 5.00gls,Cubeta,DIF_UNIDAD (cub vs Cubeta)
+MAT-07-14-00-02,MAT,Primer / Sellador Acrílico de Imprimación (Galón),gl,FALTANTE_CREAR_NUEVO_CSI,0.487,MAT-05-50-00-12,Roldana Sencilla Riel de 60. Nylon,Ud,DIF_UNIDAD (gl vs Ud)
+MAT-09-30-00-01,MAT,Cerámica de Pared 20x20 cm de Primera Calidad,m2,FALTANTE_CREAR_NUEVO_CSI,0.535,MAT-09-30-00-15,Ceramica. 20 x 10 cm. Cocina,m2,OK
+MAT-09-30-00-02,MAT,Pegamento / Mortero Adhesivo para Cerámica (Funda 20 kg),funda,FALTANTE_CREAR_NUEVO_CSI,0.486,MAT-03-30-00-05,Yeso Panamerican. 27 Kg,Fdas,DIF_UNIDAD (funda vs Fdas)
+MAT-09-30-00-03,MAT,Derretido / Lechada / Boquilla para Juntas (Funda 2 kg),fda,FALTANTE_CREAR_NUEVO_CSI,0.46,MAT-09-30-00-04,Derretido. Pegaforte 2301. Blanco. 25 Lbs,Fdas,DIF_UNIDAD (fda vs Fdas)
+MAT-09-91-00-01,MAT,Pintura Acrílica Superior (Cubeta 5 gal),cub,REVISAR_PARCIAL,0.756,MAT-09-91-00-23,Pintura Acrílica. Color Blanco. Cubeta 5.00gls,Cubeta,DIF_UNIDAD (cub vs Cubeta)
+MAT-22-11-00-01,MAT,Tubería y accesorios PVC SCH 40 / SDR 41,gl,FALTANTE_CREAR_NUEVO_CSI,0.59,MAT-22-11-00-053,"Tuber de PVC SCH-40.de 3/4""x19' c/Campana",Ud,DIF_UNIDAD (gl vs Ud)
+MAT-22-41-00-01,MAT,Inodoro Tanque Completo + Anillo Cera + Manguera Abasto + Llave Angular,jgo,FALTANTE_CREAR_NUEVO_CSI,0.483,MAT-22-11-00-138,Inodoro Rapid Jet Preimum. Color Blanco. Marca Trebol,Ud,DIF_UNIDAD (jgo vs Ud)
+MAT-22-41-00-02,MAT,Lavamanos con Pedestal + Mezcladora + Sifón + Mangueras y Llaves,jgo,FALTANTE_CREAR_NUEVO_CSI,0.561,MAT-22-11-00-128,Lavamanos de Pedestal Jazmin. 1 H. Color Blanco. Marca Cato,Ud,DIF_UNIDAD (jgo vs Ud)
+MAT-22-41-00-03,MAT,Fregadero Acero Inox. + Canasta + Sifón + Mangueras y Llaves Angular,jgo,FALTANTE_CREAR_NUEVO_CSI,0.422,MAT-22-11-00-185,"Manometro de 0-240 PSI. 2.5"" esfera Acera Inox con Glincerina. Genebre",Ud,DIF_UNIDAD (jgo vs Ud)
+MAT-22-41-00-04,MAT,Lavadero Prefabricado + Llave Chorro + Desagüe PVC y Accesorios,jgo,FALTANTE_CREAR_NUEVO_CSI,0.484,MAT-22-11-00-056,"Adaptador Macho de Rosca PVC. 3/4""",Ud,DIF_UNIDAD (jgo vs Ud)
+MAT-22-41-00-05,MAT,Mezcladora de Ducha Cromada + Brazo + Regadera y Roseta,jgo,FALTANTE_CREAR_NUEVO_CSI,0.574,MAT-22-11-00-149,Mezcladora Monomando de Ducha. Bari. Marca Ultra. Ref. RB79151-13A. Dorm. Secundario,Ud,DIF_UNIDAD (jgo vs Ud)
+MAT-22-41-00-06,MAT,"Colador de Piso Metálico/Bronce 4""x4"" con Trampa",und,FALTANTE_CREAR_NUEVO_CSI,0.545,MAT-26-05-00-094,"Registro Metálico de 6"" x 6"" x 3""",Ud,DIF_UNIDAD (und vs Ud)
+MAT-26-05-00-01,MAT,Conductores THHN #12/#10 y tubería EMT/PVC,m,FALTANTE_CREAR_NUEVO_CSI,0.444,MAT-22-11-00-025,"Codo 20mm x 1/2"". Rosca Hembra. PPR",Ud,DIF_UNIDAD (m vs Ud)
+MO-01-74-00-01,MO,Limpieza y terminación a destajo por m² (Resolución CNS +38%),m2,FALTANTE_CREAR_NUEVO_CSI,0.463,MO-01-54-00-03,Andamios Metalicos Panete Exterior. Instalación y desmantelamiento. OP + OT + 2 TNC. Rend. 41.65m2,m2,OK
+MO-03-00-00-01,MO,Brigada Albañil + Ayudante Jornal/Vaciado (Resolución CNS +38%),día,FALTANTE_CREAR_NUEVO_CSI,0.386,MO-01-20-00-09,Ayudante de Guarda Almacen,mes,DIF_UNIDAD (día vs mes)
+MO-03-30-00-03,MO,Encofrado y Desencofrado Madera a Destajo por m² (Resolución CNS +38%),m2,FALTANTE_CREAR_NUEVO_CSI,0.448,MO-03-11-00-17,"Confeccion,Instalación y desencofrado de guardera de Losas. Hasta 0.10 mt de altura. Rend. 47.00mt. Mano de Obra. 1 OS + 1Ay",m,DIF_UNIDAD (m2 vs m)
+MO-03-20-00-02,MO,Varillero Armador/Colocador Destajo (Resolución CNS +38%),m,FALTANTE_CREAR_NUEVO_CSI,0.424,MO-01-20-00-07,Maestro de cada una de las areas,dia,DIF_UNIDAD (m vs dia)
+MO-03-20-00-03,MO,Colocación de Malla Electrosoldada Destajo (Resolución CNS +38%),m2,FALTANTE_CREAR_NUEVO_CSI,0.559,MO-03-20-00-13,Labores de Mallas Electrosoldadas,m2,OK
+MO-03-52-00-01,MO,Fino de Techo / Mortero a Destajo por m² (Resolución Albañilería CNS +38%),m2,FALTANTE_CREAR_NUEVO_CSI,0.483,MO-07-14-00-01,Fino de Techo Plano. Terminacion Frotada. H=7.00cm,m2,OK
+MO-04-22-00-01,MO,Pegado de Bloques a Destajo por m² (Resolución Albañilería CNS +38%),m2,FALTANTE_CREAR_NUEVO_CSI,0.442,MO-09-91-00-11,Sellador de Superficie. 1ra Mano. Impermeabilizante,m2,OK
+MO-04-22-00-02,MO,Colocación Acero Vertical y Llenado de Hoyos/Celdas Destajo (CNS +38%),m,FALTANTE_CREAR_NUEVO_CSI,0.52,MO-03-20-00-08,Colocación de Acero en Muros de HA,qq,DIF_UNIDAD (m vs qq)
+MO-09-24-00-01,MO,Pañete Liso en Muros/Losa a Destajo por m² (Resolución Albañilería CNS +38%),m2,FALTANTE_CREAR_NUEVO_CSI,0.475,MO-09-24-00-09,Pa馿te en Vigas Colgantes desde 0.20 en adelante.,m2,OK
+MO-09-24-00-03,MO,Pañete en Columnas y Vigas a Destajo por m² (Resolución Albañilería CNS +38%),m2,FALTANTE_CREAR_NUEVO_CSI,0.521,MO-09-24-00-09,Pa馿te en Vigas Colgantes desde 0.20 en adelante.,m2,OK
+MO-09-24-00-04,MO,Pañete en Vuelos de Losa / Aleros a Destajo por m² (Resolución Albañilería CNS +38%),m2,FALTANTE_CREAR_NUEVO_CSI,0.468,MO-09-24-00-09,Pa馿te en Vigas Colgantes desde 0.20 en adelante.,m2,OK
+MO-09-24-00-02,MO,Cantos / Mochetas a Destajo por ml (Resolución Albañilería CNS +38%),m,FALTANTE_CREAR_NUEVO_CSI,0.44,MO-09-24-00-12,Pa馿te Techo Rampa de Escaleras,m2,DIF_UNIDAD (m vs m2)
+MO-09-30-00-01,MO,Colocación Revestimiento Cerámica Pared Destajo por m² (Resolución Albañilería CNS +38%),m2,FALTANTE_CREAR_NUEVO_CSI,0.507,MO-09-30-00-04,"Colocación de Piso. 30 x 60cm. Ceramica, Porcelanato. En Banos",m2,OK
+MO-09-00-00-03,MO,Pintor / Impermeabilizador Destajo por m² (Resolución CNS +38%),m2,FALTANTE_CREAR_NUEVO_CSI,0.431,MO-07-14-00-04,Aplicación de Impermeabilizante Cementicio. Terminacion Liso. 2 Capas con Llanas. 24 Hr entre capas,m2,OK
+MO-22-41-00-01,MO,Instalación de Inodoro Tanque (Resolución Plomería CNS +38%),und,FALTANTE_CREAR_NUEVO_CSI,0.564,MO-22-41-00-03,Instalación de Inodoro,Ud,DIF_UNIDAD (und vs Ud)
+MO-22-41-00-02,MO,Instalación de Lavamanos y Grifería (Resolución Plomería CNS +38%),und,REVISAR_PARCIAL,0.611,MO-22-41-00-02,Instalación de Lavamanos Pedestal,Ud,DIF_UNIDAD (und vs Ud)
+MO-22-41-00-03,MO,Instalación de Fregadero y Accesorios (Resolución Plomería CNS +38%),und,FALTANTE_CREAR_NUEVO_CSI,0.545,MO-22-41-00-05,Instalación de Fregadero,Ud,DIF_UNIDAD (und vs Ud)
+MO-22-41-00-04,MO,Instalación de Lavadero y Llave (Resolución Plomería CNS +38%),und,REVISAR_PARCIAL,0.622,MO-22-41-00-06,Instalación de Lavadero Plástico,Ud,DIF_UNIDAD (und vs Ud)
+MO-22-41-00-05,MO,Instalación de Mezcladora de Ducha y Regadera (Resolución Plomería CNS +38%),und,REVISAR_PARCIAL,0.673,MO-22-41-00-11,Instalación de Mezcladora de Fregadero,Ud,DIF_UNIDAD (und vs Ud)
+MO-22-41-00-06,MO,Instalación de Colador de Piso (Resolución Plomería CNS +38%),und,REVISAR_PARCIAL,0.615,MO-22-41-00-10,Instalación de Mezcladora de Ducha,Ud,DIF_UNIDAD (und vs Ud)
+EQ-03-30-00-01,EQ,Ligadora de concreto 1 saco (Alquiler/día),día,FALTANTE_CREAR_NUEVO_CSI,0.459,EQ-01-45-00-02,Brigada de Topografia,Dia,DIF_UNIDAD (día vs Dia)
+MAT-08-11-00-01,MAT,"Puerta Polimetal Lisa Blanca c/ Marco, Bisagras y Llavín",und,FALTANTE_CREAR_NUEVO_CSI,0.571,MAT-08-14-00-13,Puertas Polimetal. 80/90 x 21p. Incluye llavin,p2,DIF_UNIDAD (und vs p2)
+MO-08-11-00-01,MO,Instalación y Nivelación de Puerta Polimetal por Unidad (CNS +38%),und,FALTANTE_CREAR_NUEVO_CSI,0.51,MO-09-22-00-04,Instalación de Muros de Poliestireno,m2,DIF_UNIDAD (und vs m2)
+MAT-08-51-00-01,MAT,Ventana Celosía Aluminio AA Blanco c/ Operador Mariposa y Sellador,und,FALTANTE_CREAR_NUEVO_CSI,0.479,MAT-12-36-00-09,Mini Tapon Blanco. Para Parrilla,Ud,DIF_UNIDAD (und vs Ud)
+MO-08-51-00-01,MO,Colocación y Sellado de Ventana Celosía por Unidad (CNS +38%),und,FALTANTE_CREAR_NUEVO_CSI,0.54,MO-03-20-00-06,Colocación de Acero en Columnas en Porticos,qq,DIF_UNIDAD (und vs qq)
+MAT-12-35-00-01,MAT,"Madera Pino Tratado, Tablero, Bisagras y Herrajes p/ Gabinete Cocina",m,FALTANTE_CREAR_NUEVO_CSI,0.427,MAT-10-28-00-01,"Mamparas de Vidrio Templado Claro. 3/8"". 80 x 1.90mt. Marcos Negro y Brazo Tensor Negro. Sin Instalación",Ud,DIF_UNIDAD (m vs Ud)
+MO-12-35-00-01,MO,Armado e Instalación de Gabinete de Cocina por ml (CNS +38%),m,FALTANTE_CREAR_NUEVO_CSI,0.547,MO-05-50-00-04,Confección e Instalación. Cierre Aire Acondicionado,p2,DIF_UNIDAD (m vs p2)
+MAT-12-36-00-01,MAT,"Granito Natural Pulido Gris e=2cm, A=60cm + Adhesivo/Sellador",m,FALTANTE_CREAR_NUEVO_CSI,0.397,MAT-12-36-00-13,"Topes de Granito. Blanco Dallas 20 mm Grosor, Cantos Pulidos. Zocalos 10 cm. Hueco Fregadero",m2,DIF_UNIDAD (m vs m2)
+MO-12-36-00-01,MO,"Corte, Pulido de Borde y Colocación de Tope Granito por ml (CNS +38%)",m,FALTANTE_CREAR_NUEVO_CSI,0.495,MO-09-24-00-18,Piso de hormigó. Colocación y Nivelado,m2,DIF_UNIDAD (m vs m2)
+MAT-26-24-00-01,MAT,Panel de Distribución Principal + Breakers Termomagnéticos,und,FALTANTE_CREAR_NUEVO_CSI,0.424,MAT-22-11-00-161,Junta de Cera para Inodoro. Con Guia. Eastman,Ud,DIF_UNIDAD (und vs Ud)
+MO-26-24-00-01,MO,Montaje y Conexionado de Panel y Breakers por Unidad (CNS +38%),und,FALTANTE_CREAR_NUEVO_CSI,0.506,MO-26-05-00-12,Instalación Panel de Breaker,Ud,DIF_UNIDAD (und vs Ud)
+MAT-26-27-00-01,MAT,"Accesorios Eléctricos (Cajetín, Placa, Interruptor/Tomacorriente, Cinta)",pto,FALTANTE_CREAR_NUEVO_CSI,0.446,MAT-22-11-00-137,Inodoro Elongado de Tanque. Modelo Jazmin. Marca Trebol. Color Blanco. Dorm. Principal,Ud,DIF_UNIDAD (pto vs Ud)
+MO-26-27-00-01,MO,Salida Eléctrica Terminada a Destajo por Punto (CNS +38%),pto,FALTANTE_CREAR_NUEVO_CSI,0.434,MO-09-91-00-13,Aplicación de Sellador. 2 Manos,m2,DIF_UNIDAD (pto vs m2)
+EQ-31-23-00-01,EQ,Equipo Movimiento de Tierras / Compactación (Prorrateo/m³),m3,FALTANTE_CREAR_NUEVO_CSI,0.444,EQ-31-23-00-02,Bote de Material de Excavacion. A Mano. Camiones 5.00 m3,Viajes,DIF_UNIDAD (m3 vs Viajes)
+EQ-31-23-00-02,EQ,"Camión Volteo 4 m³ (Bote y Acarreo, RD$ 4,500/viaje equiv. / m³)",m3,FALTANTE_CREAR_NUEVO_CSI,0.323,EQ-31-23-00-04,"Retropala Volvo , Caterpillar o Similar. 420. Con Cubo. Combustible y Operador",Hr,DIF_UNIDAD (m3 vs Hr)
+MO-32-16-00-01,MO,Vaciado y Terminación de Acera a Destajo por m² (CNS +38%),m2,FALTANTE_CREAR_NUEVO_CSI,0.505,MO-03-11-00-18,Colocación de Guardera de Piso. H=10cm,m,DIF_UNIDAD (m2 vs m)
+HERR-01-50-00-01,HERR,Herramientas menores (3% s/ Mano de Obra de la partida),gl,FALTANTE_CREAR_NUEVO_CSI,0.0,,,,OK
