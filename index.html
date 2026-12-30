@@ -2908,30 +2908,22 @@ function resetIcdvIndexation() {
   fetch("./resources_n4_2025.json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
 ])
   .then(function (results) {
+    // 1. Catálogo y precios en vivo exclusivos para Vivienda 38 m² / proyectos nuevos (NO se pisan)
     const addedFromCat = mergeCatalogo(results[0]);
-
-    // 1. Primero se aplican los precios en vivo al catálogo general
     applyPreciosLive(results[1]);
 
-    // 2. Luego se cargan los 725 insumos N4 2025 preservando sus precios históricos
-    let addedFromN4 = 0;
-    let lockedN4 = 0;
+    // 2. Aislar los 725 insumos N4 2025 en su propio diccionario sin tocar RESOURCES
+    window.N4_RESOURCES_2025 = {};
     const n4Raw = results[2];
-    if (n4Raw && typeof RESOURCES === "object") {
-      const applyN4 = function (code, item) {
-        if (!code || !item) return;
-        if (!RESOURCES[code]) addedFromN4++;
-        RESOURCES[code] = item; // Mantiene el precio exacto de junio 2025
-        lockedN4++;
-      };
-
+    if (n4Raw) {
       if (Array.isArray(n4Raw)) {
         n4Raw.forEach(function (item) {
-          applyN4(item && (item.code || item.id), item);
+          const code = item && (item.code || item.id);
+          if (code) window.N4_RESOURCES_2025[code] = item;
         });
       } else if (typeof n4Raw === "object") {
         Object.keys(n4Raw).forEach(function (code) {
-          applyN4(code, n4Raw[code]);
+          window.N4_RESOURCES_2025[code] = n4Raw[code];
         });
       }
     }
