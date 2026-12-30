@@ -1409,6 +1409,12 @@ function initializeRealAPUPrices() {
     if (it.certQty == null) it.certQty = 0;
   });
 }
+function getActiveResources() {
+  if (state.template === 'n4' && window.N4_RESOURCES_2025 && Object.keys(window.N4_RESOURCES_2025).length > 0) {
+    return window.N4_RESOURCES_2025;
+  }
+  return RESOURCES;
+}
 
 function switchTemplate() {
   var selEl = byId('templateSelect');
