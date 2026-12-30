@@ -1616,7 +1616,7 @@ function calcItemAPUBreakdown(it) {
   var nonHerrTax = 0;
 
   it.res.forEach(function(rCode) {
-    var r = RESOURCES[rCode];
+    var r = getActiveResources()[rCode];
     if (!r || r.type === 'HERR') return;
     var p = getItemCompPrice(it, rCode, r);
     var rend = getItemCompRend(it, rCode, r.type);
@@ -1650,7 +1650,7 @@ function calcItemAPUTotal(it) {
   var moSubtotal = 0;
   var nonHerrSum = 0;
   it.res.forEach(function(rCode) {
-    var r = RESOURCES[rCode];
+    var r = getActiveResources()[rCode];
     if (!r) return;
     if (r.type === 'HERR') return;
     var p = getItemCompPrice(it, rCode, r);
