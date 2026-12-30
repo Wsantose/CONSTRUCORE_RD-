@@ -2947,7 +2947,8 @@ function resetIcdvIndexation() {
     console.log("Precios en vivo mapeados:", window.PRECIOS_LIVE_META);
 
         function hydrateN4Resources() {
-          if (typeof N4_ITEMS === "undefined" || typeof RESOURCES !== "object") return 0;
+          const n4Dict = (typeof window.N4_RESOURCES_2025 === "object" && window.N4_RESOURCES_2025) ? window.N4_RESOURCES_2025 : RESOURCES;
+          if (typeof N4_ITEMS === "undefined" || typeof n4Dict !== "object") return 0;
 
           // Mapeo específico por código de partida (DIV 31 y DIV 03 visibles)
           const N4_CODE_RES = {
@@ -2989,7 +2990,7 @@ function resetIcdvIndexation() {
             if (Array.isArray(it.res) && it.res.length > 0) return;
             const candidate = N4_CODE_RES[it.code] || N4_CHAP_RES[it.chap] || [];
             // Solo asigna códigos que existan realmente en RESOURCES
-            it.res = candidate.filter(function (c) { return !!RESOURCES[c]; });
+            it.res = candidate.filter(function (c) { return !!n4Dict[c]; });
             if (it.res.length > 0) hydrated++;
           });
 
