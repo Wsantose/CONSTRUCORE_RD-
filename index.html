@@ -1466,18 +1466,20 @@ function applyListaPropia() {
   var txtEl = byId('listaPropiaText');
   var lines = (txtEl ? txtEl.value : '').split(/\r?\n/);
   var count = 0;
+  var activeRes = getActiveResources();
   lines.forEach(function(line) {
     var parts = line.split(',');
     if (parts.length >= 2) {
       var code = parts[0].trim().toUpperCase();
       var price = parseFloat(parts[1].trim());
-      if (RESOURCES[code] && !isNaN(price)) {
-        RESOURCES[code].propia = price;
-        RESOURCES[code].source = 'propia';
+      if (activeRes[code] && !isNaN(price)) {
+        activeRes[code].propia = price;
+        activeRes[code].source = 'propia';
         count++;
       }
     }
   });
+      
   state.listaPropiaLoaded = true;
   state.items.forEach(function(it) {
     var hasProp = it.res.some(function(r) { return RESOURCES[r] && RESOURCES[r].source === 'propia'; });
