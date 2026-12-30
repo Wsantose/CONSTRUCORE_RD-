@@ -2915,7 +2915,7 @@ function resetIcdvIndexation() {
     Promise.all([
   fetch(URL_CATALOGO).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
   fetch(URL_PRECIOS).then(function (r) { if (!r.ok) throw new Error("No se pudo cargar precios_live.json"); return r.json(); }),
-  fetch("./resources_n4_2025.json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+  fetch("./resources_n4_2025_clean.json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
 ])
   .then(function (results) {
     // 1. Catálogo y precios en vivo exclusivos para Vivienda 38 m² / proyectos nuevos (NO se pisan)
