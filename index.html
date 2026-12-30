@@ -1114,16 +1114,20 @@ var N4_ITEMS = [
   { chap:'31', code:'31-23-00-07', desc:'Relleno material granular/caliche compactado (h=1.50 m)', unit:'m3s', qty:1105.01, pu:1380 },
   { chap:'31', code:'31-23-00-08', desc:'Carguío y bote de material sobrante (coef. 1.30)', unit:'m3s', qty:2599.59, pu:520 },
 
-  // DIV 03 - HORMIGON ARMADO
-  { chap:'03', code:'03-30-00-01', desc:'Plantilla de fundación f\'c=140 kg/cm² (e=5 cm)', unit:'m3', qty:10.23, pu:7800 },
-  { chap:'03', code:'03-30-00-02', desc:'Platea de fundación e=25 cm f\'c=210 kg/cm²', unit:'m3', qty:82.00, pu:14500 },
-  { chap:'03', code:'03-30-00-03', desc:'Zapatas corridas, aisladas y muro cisterna f\'c=210 kg/cm²', unit:'m3', qty:15.23, pu:15200 },
-  { chap:'03', code:'03-30-00-04', desc:'Columnas CF1 15x40 cm f\'c=210 kg/cm² (4 niveles)', unit:'m3', qty:23.37, pu:21500 },
-  { chap:'03', code:'03-30-00-05', desc:'Dinteles 15x20 cm f\'c=210 kg/cm² (4 niveles + techo)', unit:'m3', qty:10.10, pu:19800 },
-  { chap:'03', code:'03-30-00-06', desc:'Vigas de amarre y entrepiso 15x28 cm f\'c=210 kg/cm² (4 niveles)', unit:'m3', qty:53.88, pu:21200 },
-  { chap:'03', code:'03-30-00-07', desc:'Losas planas h=12/15 cm y vuelos (4 niveles + techo)', unit:'m3', qty:141.26, pu:17800 },
-  { chap:'03', code:'03-30-00-08', desc:'Rampa y escalones de escalera h=15 cm (4 tramos)', unit:'m3', qty:15.68, pu:20500 },
-  { chap:'03', code:'03-30-00-09', desc:'Losa piso parqueos e=10 cm c/ malla electrosoldada', unit:'m3', qty:31.87, pu:11800 },
+    // DIV 03 - HORMIGON ARMADO
+  { chap:'03', code:'03-30-00-01', desc:'Plantilla de fundación. f\'c=140 kg/cm², espesor promedio e=5 cm.', unit:'m3', qty:10.23, pu:7800 },
+  { chap:'03', code:'03-30-00-02', desc:'Platea de fundación e=25 cm. Acero 3/8"@20 cm AD, 2 camadas. Hormigón industrial f\'c=210 kg/cm².', unit:'m3', qty:82.00, pu:14500 },
+  { chap:'03', code:'03-30-00-03', desc:'Zapata de muro blocks de 15 cm. a=0.60 m, e=0.10 m. Acero longitudinal 4#3 + acero transversal #3@0.15 m, 1 camada. Hormigón f\'c=210 kg/cm².', unit:'m3', qty:12.21, pu:15200 },
+  { chap:'03', code:'03-30-00-04', desc:'Zapata de muro escalera 15 cm. a=0.60 m, e=0.10 m. Acero longitudinal #4@20 cm + acero transversal #4@0.20 m, 1 camada. Hormigón f\'c=210 kg/cm².', unit:'m3', qty:0.28, pu:15200 },
+  { chap:'03', code:'03-30-00-05', desc:'Zapata muro cisterna. 68x15 cm. Acero longitudinal 5#4 + acero transversal #3@15 cm.', unit:'m3', qty:1.76, pu:15200 },
+  { chap:'03', code:'03-30-00-06', desc:'Zapata Z1. 1.00x1.00 m, e=0.10 m. Acero inferior #4@10.00 cm AD, 2 camadas. Hormigón industrial f\'c=210 kg/cm² (6.00 ud).', unit:'m3', qty:0.97, pu:15200 },
+  { chap:'03', code:'03-30-00-07', desc:'Muro rampa escalera. e=15.00 cm. Hormigón industrial f\'c=210 kg/cm². Acero vertical Av 1/2"@20.00 cm + AH 3/8"@20.00 cm, 2 caras.', unit:'m3', qty:0.01, pu:15200 },
+  { chap:'03', code:'03-30-00-08', desc:'Columnas CF1 15x40 cm (4 niveles). Hormigón industrial f\'c=210 kg/cm². Acero 8#4 + 2x3/8"@15 cm. Long.=2.65 m.', unit:'m3', qty:23.37, pu:21500 },
+  { chap:'03', code:'03-30-00-09', desc:'Dinteles 0.15x0.20 m (4 niveles + techo). Hormigón 1:3:5, f\'c=210 kg/cm². Acero inf. 3 de 3/8", sup. 2 de 3/8" + estribos Ø3/8"@0.20 m.', unit:'m3', qty:10.10, pu:19800 },
+  { chap:'03', code:'03-30-00-10', desc:'Vigas de amarre a nivel losa: a=0.15 m, h=0.28 m; acero inf. 2#2 + sup. 2#4 + estribos #3@0.20 m; hormigón in situ f\'c=210 kg/cm². Vigas entrepiso V1/V2 (4 niveles): 0.15x0.28 m; hormigón industrial f\'c=210 kg/cm² bombeado.', unit:'m3', qty:53.88, pu:21200 },
+  { chap:'03', code:'03-30-00-11', desc:'Losas planas (4 niveles + techo): h=12 cm; acero 3/8"@20.00 cm + acero temp. 3/8"@20.00 cm en L.L.; hormigón ind. f\'c=210 kg/cm². Vuelo losas planas: h=15 cm; acero 1/2"@20 cm L.C. + acero temp. 3/8"@20.00 cm en L.L.; hormigón f\'c=210 kg/cm².', unit:'m3', qty:141.26, pu:17800 },
+  { chap:'03', code:'03-30-00-12', desc:'Rampa y escalones de escalera h=15 cm (4 tramos). Acero 1/2"@20.00 cm en L.L. + acero 3/8"@20.00 cm en L.C. Hormigón f\'c=210 kg/cm².', unit:'m3', qty:15.68, pu:20500 },
+  { chap:'03', code:'03-30-00-13', desc:'Losa piso parqueos aptos. h=10 cm. Malla electrosoldada D2.3x2.3 (10x10 cm). Hormigón industrial f\'c=210 kg/cm².', unit:'m3', qty:31.87, pu:11800 },
 
   // DIV 04 - MAMPOSTERIA
   { chap:'04', code:'04-22-00-01', desc:'Muros de bloques 6" armados (soterrado + 4 niveles + antepecho)', unit:'m2', qty:2016.87, pu:2450 },
