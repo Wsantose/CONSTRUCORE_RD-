@@ -1,0 +1,25 @@
+name: Fusionar N4 con V38m2
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  merge-n4:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Fusionar 46 códigos y corregir unidad nan
+        run: python fusionar_n4_v38m2.py
+      - name: Guardar resources_n4_2025_clean.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add resources_n4_2025_clean.json
+          git diff --cached --quiet || git commit -m "Fusionar 46 codigos V38m2 en N4 (771 items) y corregir MAT-26-05-00-085"
+          git push
