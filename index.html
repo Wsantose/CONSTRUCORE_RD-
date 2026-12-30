@@ -2082,7 +2082,7 @@ function renderAPUDetail() {
   var taxRate = getItbisRate();
 
   var rowsHtml = it.res.map(function(rCode) {
-    var r = RESOURCES[rCode];
+    var r = getActiveResources()[rCode];
     if (!r) return '';
     var price = getItemCompPrice(it, rCode, r);
     var rend = 1.00;
@@ -2215,9 +2215,10 @@ function renderExplosion() {
   var sumNet = 0;
   var sumTax = 0;
   var sumTot = 0;
-    var dataRows = Object.keys(RESOURCES).map(function(code) {
-    var r = RESOURCES[code];
-    var qtyTeo = state.items.reduce(function(acc, it) {
+  var activeRes = getActiveResources();
+  var dataRows = Object.keys(activeRes).map(function(code) {
+    var r = activeRes[code];
+  var qtyTeo = state.items.reduce(function(acc, it) {
       return acc + getItemResourceQty(it, code, r);
     }, 0);
     if (qtyTeo <= 0) return null;
