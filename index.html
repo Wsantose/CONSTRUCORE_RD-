@@ -2903,19 +2903,46 @@ function resetIcdvIndexation() {
     }
 
     Promise.all([
-      fetch(URL_CATALOGO).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
-      fetch(URL_PRECIOS).then(function (r) { if (!r.ok) throw new Error("No se pudo cargar precios_live.json"); return r.json(); })
-    ])
-      .then(function (results) {
-        const addedFromCat = mergeCatalogo(results[0]);
-        applyPreciosLive(results[1]);
+  fetch(URL_CATALOGO).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
+  fetch(URL_PRECIOS).then(function (r) { if (!r.ok) throw new Error("No se pudo cargar precios_live.json"); return r.json(); }),
+  fetch("./resources_n4_2025.json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+])
+  .then(function (results) {
+    const addedFromCat = mergeCatalogo(results[0]);
 
-        window.CATALOGO_META = {
-          added_resources: addedFromCat,
-          total_resources: Object.keys(RESOURCES).length
-        };
-        console.log("Catálogo conectado:", window.CATALOGO_META);
-        console.log("Precios en vivo mapeados:", window.PRECIOS_LIVE_META);
+    // Inyectar los 725 insumos de resources_n4_2025.json antes de applyPreciosLive
+    let addedFromN4 = 0;
+    const n4Raw = results[2];
+    if (n4Raw && typeof RESOURCES === "object") {
+      if (Array.isArray(n4Raw)) {
+        n4Raw.forEach(function (item) {
+          const code = item && (item.code || item.id);
+          if (code && !RESOURCES[code]) {
+            RESOURCES[code] = item;
+            addedFromN4++;
+          }
+        });
+      } else if (typeof n4Raw === "object") {
+        Object.keys(n4Raw).forEach(function (code) {
+          if (!RESOURCES[code]) {
+            RESOURCES[code] = n4Raw[code];
+            addedFromN4++;
+          }
+        });
+      }
+    }
+
+    // Ahora sí, los precios en vivo pisan cualquier precio base (ej. Cemento Gris)
+    applyPreciosLive(results[1]);
+
+    window.CATALOGO_META = {
+      added_resources: addedFromCat,
+      added_n4_2025: addedFromN4,
+      total_resources: Object.keys(RESOURCES).length
+    };
+    console.log("Catálogo conectado:", window.CATALOGO_META);
+    console.log("Precios en vivo mapeados:", window.PRECIOS_LIVE_META);
+
         function hydrateN4Resources() {
           if (typeof N4_ITEMS === "undefined" || typeof RESOURCES !== "object") return 0;
 
