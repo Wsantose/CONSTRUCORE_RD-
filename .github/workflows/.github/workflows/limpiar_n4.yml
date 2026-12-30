@@ -1,0 +1,24 @@
+name: Limpiar y cruzar N4
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-script:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Ejecutar limpieza y cruce
+        run: python scripts/limpiar_y_cruzar_n4.py
+      - name: Guardar resultados en el repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add resources_n4_2025_clean.json reporte_auditoria_n4.csv cruce_v38m2_vs_n4.csv live_to_csi_borrador.json
+          git diff --cached --quiet || git commit -m "Generar limpieza N4 y cruce V38m2"
+          git push
