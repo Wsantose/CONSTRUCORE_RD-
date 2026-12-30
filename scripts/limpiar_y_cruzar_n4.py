@@ -7,8 +7,8 @@ from pathlib import Path
 from collections import defaultdict
 
 # --- RUTAS DE ARCHIVOS (ajusta si están en otra carpeta) ---
-N4_INPUT = Path("resources_n4_2025_2.json")
-INDEX_HTML = Path("index_2.html")
+N4_INPUT = Path("resources_n4_2025.json")
+INDEX_HTML = Path("index.html")
 
 N4_OUTPUT = Path("resources_n4_2025_clean.json")
 REPORTE_DUPLICADOS = Path("reporte_auditoria_n4.csv")
