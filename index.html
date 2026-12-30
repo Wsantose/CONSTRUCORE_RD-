@@ -1482,7 +1482,7 @@ function applyListaPropia() {
       
   state.listaPropiaLoaded = true;
   state.items.forEach(function(it) {
-    var hasProp = it.res.some(function(r) { return RESOURCES[r] && RESOURCES[r].source === 'propia'; });
+    var hasProp = it.res.some(function(r) { return activeRes[r] && activeRes[r].source === 'propia'; });
     if (hasProp) {
       it.source = 'propia';
       it._dirtyApu = true;
