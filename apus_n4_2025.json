@@ -5077,147 +5077,275 @@
     ],
     "direct_cost": 425.0
   },
-  "APU-32-13-00-01": {
-    "code": "APU-32-13-00-01",
-    "name": "Pavimento concreto parqueos y entrada peatonal e=20 cm",
-    "unit": "m²",
-    "csi_div": "Div. 32",
-    "csi_section": "32 13 00",
-    "items": [
-      {
-        "code": "MAT-03-31-00-02",
-        "name": "Hormigón f'c 210 kg/cm² (0.20 m³ + 5% desp.)",
-        "unit": "m3",
-        "qty": 0.21,
-        "price": 7312.93,
-        "subtotal": 1535.72
-      },
-      {
-        "code": "MAT-03-20-00-08",
-        "name": "Malla electrosoldada D2.3x2.3 (solape 10%)",
-        "unit": "m²",
-        "qty": 1.1,
-        "price": 195.0,
-        "subtotal": 214.5
-      },
-      {
-        "code": "MAT-03-31-00-03",
-        "name": "Cargo por servicio bombeo < 21 m³",
-        "unit": "m3",
-        "qty": 0.21,
-        "price": 550.85,
-        "subtotal": 115.68
-      },
-      {
-        "code": "MAT-03-31-00-05",
-        "name": "Servicio de colocación hormigón",
-        "unit": "m3",
-        "qty": 0.2,
-        "price": 135.0,
-        "subtotal": 27.0
-      },
-      {
-        "code": "MAT-01-50-00-44",
-        "name": "Corte de juntas de construcción y contracción @ 4.00 m",
-        "unit": "m",
-        "qty": 0.5,
-        "price": 50.0,
-        "subtotal": 25.0
-      },
-      {
-        "code": "MO-03-20-00-13",
-        "name": "Labores de mallas electrosoldadas",
-        "unit": "m2",
-        "qty": 1.0,
-        "price": 55.0,
-        "subtotal": 55.0
-      },
-      {
-        "code": "MO-09-24-00-18",
-        "name": "Piso de hormigón colocación y nivelado",
-        "unit": "m2",
-        "qty": 1.0,
-        "price": 55.0,
-        "subtotal": 55.0
-      },
-      {
-        "code": "MO-09-24-00-19",
-        "name": "Terminación piso de hormigón frotado",
-        "unit": "m2",
-        "qty": 1.0,
-        "price": 100.0,
-        "subtotal": 100.0
-      }
-    ],
-    "direct_cost": 2127.9
-  },
-  "APU-32-16-00-01": {
-    "code": "APU-32-16-00-01",
-    "name": "Aceras concreto e=10 cm c/ malla, bordillos y labios",
-    "unit": "m²",
-    "csi_div": "Div. 32",
-    "csi_section": "32 16 00",
-    "items": [
-      {
-        "code": "MAT-03-31-00-01",
-        "name": "Hormigón f'c 180 kg/cm² (0.10 m³ + 5% desp.)",
-        "unit": "m3",
-        "qty": 0.105,
-        "price": 7209.39,
-        "subtotal": 756.99
-      },
-      {
-        "code": "MAT-03-20-00-08",
-        "name": "Malla electrosoldada D2.3x2.3 (solape 10%)",
-        "unit": "m²",
-        "qty": 1.1,
-        "price": 195.0,
-        "subtotal": 214.5
-      },
-      {
-        "code": "MO-03-20-00-13",
-        "name": "Labores de mallas electrosoldadas",
-        "unit": "m2",
-        "qty": 1.0,
-        "price": 55.0,
-        "subtotal": 55.0
-      },
-      {
-        "code": "MO-32-16-00-01",
-        "name": "Vaciado y terminación de acera a destajo por m²",
-        "unit": "m²",
-        "qty": 1.0,
-        "price": 295.0,
-        "subtotal": 295.0
-      }
-    ],
-    "direct_cost": 1321.49
-  },
-  "APU-32-17-00-01": {
-    "code": "APU-32-17-00-01",
-    "name": "Paragomas, líneas de división y señalización parqueos",
-    "unit": "PA",
-    "csi_div": "Div. 32",
-    "csi_section": "32 17 00",
-    "items": [
-      {
-        "code": "MAT-32-17-00-01",
-        "name": "Paragomas 6'x5\"x4.5\" en caucho c/ tornillería e instalación (2 por parqueo x 12)",
-        "unit": "Ud",
-        "qty": 24.0,
-        "price": 2000.0,
-        "subtotal": 48000.0
-      },
-      {
-        "code": "MAT-32-17-00-02",
-        "name": "Señalización y líneas de división de parqueos (10 cm)",
-        "unit": "m",
-        "qty": 180.0,
-        "price": 80.0,
-        "subtotal": 14400.0
-      }
-    ],
-    "direct_cost": 62400.0
+{
+"APU-32-13-00-01": {
+"code": "APU-32-13-00-01",
+"name": "Terminación piso de concreto en área de parqueo, e=20.00 cm, pulida con sellador (281.67 m2)",
+"unit": "m2",
+"csi_div": "Div. 32",
+"csi_section": "32 13 00",
+"items": [
+{
+"code": "MAT-03-31-00-02",
+"name": "Hormigón f'c 210 kg/cm² (e=0.20 m = 0.20 m3/m2)",
+"unit": "m3",
+"qty": 0.2,
+"desp": 5,
+"price": 7312.93,
+"subtotal": 1535.72
+},
+{
+"code": "MAT-32-13-00-01",
+"name": "Sellador / endurecedor superficial de concreto",
+"unit": "m2",
+"qty": 1.0,
+"desp": 5,
+"price": 145.0,
+"subtotal": 152.25
+},
+{
+"code": "MO-32-13-00-01",
+"name": "Vaciado, pulido mecánico y sellado de piso (CNS +38%)",
+"unit": "m2",
+"qty": 1.0,
+"desp": 0,
+"price": 320.0,
+"subtotal": 320.0
+}
+],
+"direct_cost": 2007.97
+},
+"APU-32-13-00-02": {
+"code": "APU-32-13-00-02",
+"name": "Terminación piso de concreto en entrada peatonal parqueos, e=20.00 cm, rayado profundo y sellador (9.36 m2)",
+"unit": "m2",
+"csi_div": "Div. 32",
+"csi_section": "32 13 00",
+"items": [
+{
+"code": "MAT-03-31-00-02",
+"name": "Hormigón f'c 210 kg/cm² (e=0.20 m = 0.20 m3/m2)",
+"unit": "m3",
+"qty": 0.2,
+"desp": 5,
+"price": 7312.93,
+"subtotal": 1535.72
+},
+{
+"code": "MAT-32-13-00-01",
+"name": "Sellador superficial de concreto",
+"unit": "m2",
+"qty": 1.0,
+"desp": 5,
+"price": 145.0,
+"subtotal": 152.25
+},
+{
+"code": "MO-32-13-00-02",
+"name": "Vaciado, rayado profundo y sellado de piso (CNS +38%)",
+"unit": "m2",
+"qty": 1.0,
+"desp": 0,
+"price": 350.0,
+"subtotal": 350.0
+}
+],
+"direct_cost": 2037.97
+},
+"APU-32-16-00-01": {
+"code": "APU-32-16-00-01",
+"name": "Bordillo de concreto en área de acera, terminación pulida (34.35 ml)",
+"unit": "ml",
+"csi_div": "Div. 32",
+"csi_section": "32 16 00",
+"items": [
+{
+"code": "MAT-03-31-00-02",
+"name": "Hormigón f'c 210 kg/cm² (0.06 m3/ml)",
+"unit": "m3",
+"qty": 0.06,
+"desp": 5,
+"price": 7312.93,
+"subtotal": 460.71
+},
+{
+"code": "MAT-03-30-00-17",
+"name": "Madera, puntales y clavos p/ encofrado de bordillo",
+"unit": "p2",
+"qty": 2.5,
+"desp": 0,
+"price": 88.0,
+"subtotal": 220.0
+},
+{
+"code": "MO-32-16-00-01",
+"name": "Encofrado, vaciado y pulido de bordillo (CNS +38%)",
+"unit": "ml",
+"qty": 1.0,
+"desp": 0,
+"price": 420.0,
+"subtotal": 420.0
+}
+],
+"direct_cost": 1100.71
+},
+"APU-32-16-00-02": {
+"code": "APU-32-16-00-02",
+"name": "Acera de concreto e=10 cm, malla electrosoldada 2.3x2.3 (20x20 cm), terminación frotada (111.44 m2)",
+"unit": "m2",
+"csi_div": "Div. 32",
+"csi_section": "32 16 00",
+"items": [
+{
+"code": "MAT-03-31-00-02",
+"name": "Hormigón f'c 210 kg/cm² (e=0.10 m = 0.10 m3/m2)",
+"unit": "m3",
+"qty": 0.1,
+"desp": 5,
+"price": 7312.93,
+"subtotal": 767.86
+},
+{
+"code": "MAT-03-20-00-10",
+"name": "Malla electrosoldada 2.3x2.3, 20x20 cm",
+"unit": "m2",
+"qty": 1.0,
+"desp": 10,
+"price": 185.0,
+"subtotal": 203.5
+},
+{
+"code": "MO-32-16-00-02",
+"name": "Colocación de malla, vaciado y terminación frotada (CNS +38%)",
+"unit": "m2",
+"qty": 1.0,
+"desp": 0,
+"price": 260.0,
+"subtotal": 260.0
+}
+],
+"direct_cost": 1231.36
+},
+"APU-32-16-00-03": {
+"code": "APU-32-16-00-03",
+"name": "Labios de concreto en acceso de parqueos, terminación frotado (38.65 ml)",
+"unit": "ml",
+"csi_div": "Div. 32",
+"csi_section": "32 16 00",
+"items": [
+{
+"code": "MAT-03-31-00-02",
+"name": "Hormigón f'c 210 kg/cm² (0.045 m3/ml)",
+"unit": "m3",
+"qty": 0.045,
+"desp": 5,
+"price": 7312.93,
+"subtotal": 345.54
+},
+{
+"code": "MAT-03-30-00-17",
+"name": "Madera y clavos p/ encofrado de labio",
+"unit": "p2",
+"qty": 1.8,
+"desp": 0,
+"price": 88.0,
+"subtotal": 158.4
+},
+{
+"code": "MO-32-16-00-03",
+"name": "Encofrado, vaciado y frotado de labios de concreto (CNS +38%)",
+"unit": "ml",
+"qty": 1.0,
+"desp": 0,
+"price": 320.0,
+"subtotal": 320.0
+}
+],
+"direct_cost": 823.94
+},
+"APU-32-17-00-01": {
+"code": "APU-32-17-00-01",
+"name": "Paragomas de concreto 6.00 pies x 5.00 pulg x 4.5 pulg, incluye instalación y pintura (16.00 ud)",
+"unit": "ud",
+"csi_div": "Div. 32",
+"csi_section": "32 17 00",
+"items": [
+{
+"code": "MAT-32-17-00-01",
+"name": "Paragomas de concreto 6' x 5" x 4.5" prefabricado + anclajes + pintura",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 950.0,
+"subtotal": 950.0
+},
+{
+"code": "MO-32-17-00-01",
+"name": "Instalación, fijación y pintado de paragomas (CNS +38%)",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 350.0,
+"subtotal": 350.0
+}
+],
+"direct_cost": 1300.0
+},
+"APU-32-17-00-02": {
+"code": "APU-32-17-00-02",
+"name": "Señalización de parqueos, líneas división parqueos, ancho 10 cm (90.20 ml)",
+"unit": "ml",
+"csi_div": "Div. 32",
+"csi_section": "32 17 00",
+"items": [
+{
+"code": "MAT-32-17-00-02",
+"name": "Pintura de tráfico reflectiva amarilla/blanca + microesferas",
+"unit": "ml",
+"qty": 1.0,
+"desp": 5,
+"price": 65.0,
+"subtotal": 68.25
+},
+{
+"code": "MO-32-17-00-02",
+"name": "Trazado y aplicación de pintura de líneas de parqueo (CNS +38%)",
+"unit": "ml",
+"qty": 1.0,
+"desp": 0,
+"price": 55.0,
+"subtotal": 55.0
+}
+],
+"direct_cost": 123.25
+},
+"APU-32-17-00-03": {
+"code": "APU-32-17-00-03",
+"name": "Letreros para señalización de parqueos en PVC, pintados, 3" x 4" (16.00 ud)",
+"unit": "ud",
+"csi_div": "Div. 32",
+"csi_section": "32 17 00",
+"items": [
+{
+"code": "MAT-32-17-00-03",
+"name": "Letrero PVC rotulado/pintado 3" x 4" con fijación",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 320.0,
+"subtotal": 320.0
+},
+{
+"code": "MO-32-17-00-03",
+"name": "Colocación y nivelación de letrero de parqueo (CNS +38%)",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 150.0,
+"subtotal": 150.0
+}
+],
+"direct_cost": 470.0
   }, 
   "APU-03-30-00-02": {
     "code": "APU-03-30-00-02",
