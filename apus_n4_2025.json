@@ -1452,7 +1452,8 @@
         "code": "MAT-04-22-00-02",
         "name": "Bloque de hormigón de 6\" (12.5 ud/m² + 8% desp.)",
         "unit": "Ud",
-        "qty": 13.5,
+        "qty": 12.5,
+        "desp": 8,
         "price": 42.0,
         "subtotal": 567.0
       },
@@ -4709,10 +4710,10 @@
       {
         "code": "MO-03-20-00-02",
         "name": "Armado y colocación de acero en zapata de muro",
-        "unit": "qq",
-        "qty": 1.4,
+        "unit": "m",
+        "qty": 16.67,
         "desp": 0,
-        "price": 500,
+        "price": 177.50,
         "subtotal": 700
       },
       {
@@ -4730,7 +4731,7 @@
   "APU-03-30-00-04": {
     "code": "APU-03-30-00-04",
     "name": "Zapata de muro escalera 15 cm. a=0.60 m, e=0.10 m. Acero #4@20 cm AD. Hormigón f'c=210 kg/cm².",
-    "unit": "m3",
+    "unit": "m³",
     "csi_div": "Div. 03",
     "csi_section": "03 30 00",
     "items": [
@@ -4819,10 +4820,10 @@
       {
         "code": "MAT-03-20-00-01",
         "name": "Varilla Grado 60 3/8\"",
-        "unit": "qq",
-        "qty": 0.65,
+        "unit": "m",
+        "qty": 9.80,
         "desp": 0,
-        "price": 2637.76,
+        "price": 177.50,
         "subtotal": 1714.54
       },
       {
@@ -5074,10 +5075,10 @@
       {
         "code": "MO-03-20-00-02",
         "name": "Armado y colocación de acero en columnas",
-        "unit": "qq",
-        "qty": 4.05,
+        "unit": "m",
+        "qty": 16.67,
         "desp": 0,
-        "price": 500,
+        "price": 403.33,
         "subtotal": 2025
       },
       {
@@ -5147,10 +5148,10 @@
       {
         "code": "MO-03-20-00-02",
         "name": "Armado y colocación de acero en dinteles",
-        "unit": "qq",
-        "qty": 2.4,
+        "unit": "m",
+        "qty": 33.30,
         "desp": 0,
-        "price": 500,
+        "price": 185,
         "subtotal": 1200
       },
       {
@@ -5238,10 +5239,10 @@
       {
         "code": "MO-03-20-00-02",
         "name": "Armado y colocación de acero en vigas",
-        "unit": "qq",
-        "qty": 2.4,
+        "unit": "m",
+        "qty": 23.81,
         "desp": 0,
-        "price": 500,
+        "price": 185,
         "subtotal": 1200
       },
       {
