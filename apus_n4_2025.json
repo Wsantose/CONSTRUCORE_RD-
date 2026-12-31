@@ -3954,153 +3954,788 @@
     ],
     "direct_cost": 16457.95
   },
-  "APU-26-27-00-01": {
-    "code": "APU-26-27-00-01",
-    "name": "Salidas cenitales e interruptores (sencillo, doble, 3W, 4W)",
-    "unit": "ud",
-    "csi_div": "Div. 26",
-    "csi_section": "26 27 00",
-    "items": [
-      {
-        "code": "MAT-26-05-00-040",
-        "name": "Alambre #12 THHN (35 pi/pto prom.)",
-        "unit": "Pl",
-        "qty": 35.0,
-        "price": 12.35,
-        "subtotal": 432.25
-      },
-      {
-        "code": "MAT-26-05-00-048",
-        "name": "Tubería PVC SDR-26 1/2\" x 19'",
-        "unit": "Ud",
-        "qty": 0.7,
-        "price": 75.54,
-        "subtotal": 52.88
-      },
-      {
-        "code": "MAT-26-05-00-085",
-        "name": "Caja octagonal 1/2\"",
-        "unit": "Ud",
-        "qty": 0.6,
-        "price": 42.0,
-        "subtotal": 25.2
-      },
-      {
-        "code": "MAT-26-05-00-087",
-        "name": "Caja rectangular 2\"x4\" 1/2\"",
-        "unit": "Ud",
-        "qty": 0.5,
-        "price": 37.24,
-        "subtotal": 18.62
-      },
-      {
-        "code": "MAT-26-05-00-072",
-        "name": "Interruptor sencillo (prorrateo)",
-        "unit": "Ud",
-        "qty": 0.5,
-        "price": 111.68,
-        "subtotal": 55.84
-      },
-      {
-        "code": "MAT-26-05-00-073",
-        "name": "Interruptor doble (prorrateo)",
-        "unit": "Ud",
-        "qty": 0.25,
-        "price": 158.71,
-        "subtotal": 39.68
-      },
-      {
-        "code": "MAT-26-05-00-074",
-        "name": "Interruptor 3 vías (prorrateo)",
-        "unit": "Ud",
-        "qty": 0.25,
-        "price": 95.47,
-        "subtotal": 23.87
-      },
-      {
-        "code": "MO-26-05-00-01",
-        "name": "Salida luces de techos/interruptor en PVC",
-        "unit": "Ud",
-        "qty": 1.0,
-        "price": 700.0,
-        "subtotal": 700.0
-      }
-    ],
-    "direct_cost": 1348.34
-  },
-  "APU-26-27-00-02": {
-    "code": "APU-26-27-00-02",
-    "name": "Salidas tomacorrientes 120V, GFCI, 220V A/A, tel/cable",
-    "unit": "ud",
-    "csi_div": "Div. 26",
-    "csi_section": "26 27 00",
-    "items": [
-      {
-        "code": "MAT-26-05-00-040",
-        "name": "Alambre #12 THHN (38 pi/pto prom.)",
-        "unit": "Pl",
-        "qty": 38.0,
-        "price": 12.35,
-        "subtotal": 469.3
-      },
-      {
-        "code": "MAT-26-05-00-048",
-        "name": "Tubería PVC SDR-26 1/2\" x 19'",
-        "unit": "Ud",
-        "qty": 0.75,
-        "price": 75.54,
-        "subtotal": 56.66
-      },
-      {
-        "code": "MAT-26-05-00-087",
-        "name": "Caja rectangular 2\"x4\" 1/2\"",
-        "unit": "Ud",
-        "qty": 1.0,
-        "price": 37.24,
-        "subtotal": 37.24
-      },
-      {
-        "code": "MAT-26-05-00-078",
-        "name": "Tomacorriente doble 120V (prorrateo)",
-        "unit": "Ud",
-        "qty": 0.65,
-        "price": 136.28,
-        "subtotal": 88.58
-      },
-      {
-        "code": "MAT-26-05-00-079",
-        "name": "Tomacorriente doble GFCI (prorrateo)",
-        "unit": "Ud",
-        "qty": 0.15,
-        "price": 1304.41,
-        "subtotal": 195.66
-      },
-      {
-        "code": "MAT-26-05-00-080",
-        "name": "Tomacorriente 220V A/A (prorrateo)",
-        "unit": "Ud",
-        "qty": 0.1,
-        "price": 311.27,
-        "subtotal": 31.13
-      },
-      {
-        "code": "MAT-26-05-00-081",
-        "name": "Toma teléfono/cable (prorrateo)",
-        "unit": "Ud",
-        "qty": 0.1,
-        "price": 199.82,
-        "subtotal": 19.98
-      },
-      {
-        "code": "MO-26-05-00-09",
-        "name": "Salida tomacorriente en PVC",
-        "unit": "Ud",
-        "qty": 1.0,
-        "price": 800.0,
-        "subtotal": 800.0
-      }
-    ],
-    "direct_cost": 1698.55
+"APU-26-27-00-01": {
+"code": "APU-26-27-00-01",
+"name": "Salida cenital de iluminación (159.00 ud)",
+"unit": "ud",
+"csi_div": "Div. 26",
+"csi_section": "26 27 00",
+"items": [
+{
+"code": "MAT-26-05-00-01",
+"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"unit": "m",
+"qty": 3.5,
+"desp": 5,
+"price": 62.0,
+"subtotal": 227.85
+},
+{
+"code": "MAT-26-05-00-02",
+"name": "Alambre THHN #12 AWG cobre",
+"unit": "m",
+"qty": 10.5,
+"desp": 5,
+"price": 38.0,
+"subtotal": 418.95
+},
+{
+"code": "MAT-26-05-00-03",
+"name": "Caja octagonal PVC 4\" + conectores y cinta",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 95.0,
+"subtotal": 95.0
+},
+{
+"code": "MO-26-27-00-01",
+"name": "Instalación salida cenital (electricista + ayudante, CNS +38%)",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 450.0,
+"subtotal": 450.0
+}
+],
+"direct_cost": 1191.8
+},
+"APU-26-27-00-02": {
+"code": "APU-26-27-00-02",
+"name": "Salida pared de iluminación H=1.90 m (6.00 ud)",
+"unit": "ud",
+"csi_div": "Div. 26",
+"csi_section": "26 27 00",
+"items": [
+{
+"code": "MAT-26-05-00-01",
+"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"unit": "m",
+"qty": 3.0,
+"desp": 5,
+"price": 62.0,
+"subtotal": 195.3
+},
+{
+"code": "MAT-26-05-00-02",
+"name": "Alambre THHN #12 AWG cobre",
+"unit": "m",
+"qty": 9.0,
+"desp": 5,
+"price": 38.0,
+"subtotal": 359.1
+},
+{
+"code": "MAT-26-05-00-04",
+"name": "Caja rectangular 2\"x4\" PVC + conectores y accesorios",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 85.0,
+"subtotal": 85.0
+},
+{
+"code": "MO-26-27-00-02",
+"name": "Ranurado e instalación salida pared (CNS +38%)",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 500.0,
+"subtotal": 500.0
+}
+],
+"direct_cost": 1139.4
+},
+"APU-26-27-00-03": {
+"code": "APU-26-27-00-03",
+"name": "Salida para motor de portón eléctrico de parqueo (2.00 ud)",
+"unit": "ud",
+"csi_div": "Div. 26",
+"csi_section": "26 27 00",
+"items": [
+{
+"code": "MAT-26-05-00-01",
+"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"unit": "m",
+"qty": 8.0,
+"desp": 5,
+"price": 62.0,
+"subtotal": 520.8
+},
+{
+"code": "MAT-26-05-00-05",
+"name": "Alambre THHN #10 AWG cobre",
+"unit": "m",
+"qty": 24.0,
+"desp": 5,
+"price": 58.0,
+"subtotal": 1461.6
+},
+{
+"code": "MAT-26-05-00-06",
+"name": "Caja intemperie impermeable + conectores",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 240.0,
+"subtotal": 240.0
+},
+{
+"code": "MO-26-27-00-03",
+"name": "Instalación salida motor de portón (CNS +38%)",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 950.0,
+"subtotal": 950.0
+}
+],
+"direct_cost": 3172.4
+},
+"APU-26-27-00-04": {
+"code": "APU-26-27-00-04",
+"name": "Salida para bomba de agua 3HP, 220V (1.00 ud)",
+"unit": "ud",
+"csi_div": "Div. 26",
+"csi_section": "26 27 00",
+"items": [
+{
+"code": "MAT-26-05-00-07",
+"name": "Tubería PVC conduits 1\" SCH-40 eléctrica",
+"unit": "m",
+"qty": 10.0,
+"desp": 5,
+"price": 92.0,
+"subtotal": 966.0
+},
+{
+"code": "MAT-26-05-00-05",
+"name": "Alambre THHN #10 AWG cobre",
+"unit": "m",
+"qty": 30.0,
+"desp": 5,
+"price": 58.0,
+"subtotal": 1827.0
+},
+{
+"code": "MAT-26-05-00-08",
+"name": "Interruptor desconectador / caja hermética 220V 30A",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 1250.0,
+"subtotal": 1250.0
+},
+{
+"code": "MO-26-27-00-04",
+"name": "Instalación salida bomba 3HP 220V (CNS +38%)",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 1400.0,
+"subtotal": 1400.0
+}
+],
+"direct_cost": 5443.0
+},
+"APU-26-27-00-05": {
+"code": "APU-26-27-00-05",
+"name": "Salida interruptor sencillo (117.00 ud)",
+"unit": "ud",
+"csi_div": "Div. 26",
+"csi_section": "26 27 00",
+"items": [
+{
+"code": "MAT-26-05-00-01",
+"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"unit": "m",
+"qty": 2.5,
+"desp": 5,
+"price": 62.0,
+"subtotal": 162.75
+},
+{
+"code": "MAT-26-05-00-02",
+"name": "Alambre THHN #12 AWG cobre",
+"unit": "m",
+"qty": 7.5,
+"desp": 5,
+"price": 38.0,
+"subtotal": 299.25
+},
+{
+"code": "MAT-26-27-00-01",
+"name": "Interruptor sencillo 15A + caja 2\"x4\" + placa",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 245.0,
+"subtotal": 245.0
+},
+{
+"code": "MO-26-27-00-05",
+"name": "Instalación salida interruptor sencillo (CNS +38%)",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 400.0,
+"subtotal": 400.0
+}
+],
+"direct_cost": 1107.0
+},
+"APU-26-27-00-06": {
+"code": "APU-26-27-00-06",
+"name": "Salida interruptor doble (24.00 ud)",
+"unit": "ud",
+"csi_div": "Div. 26",
+"csi_section": "26 27 00",
+"items": [
+{
+"code": "MAT-26-05-00-01",
+"name": "Tubería PVC conduits 3/4" SCH-40 eléctrica",
+"unit": "m",
+"qty": 2.8,
+"desp": 5,
+"price": 62.0,
+"subtotal": 182.28
+},
+{
+"code": "MAT-26-05-00-02",
+"name": "Alambre THHN #12 AWG cobre",
+"unit": "m",
+"qty": 10.0,
+"desp": 5,
+"price": 38.0,
+"subtotal": 399.0
+},
+{
+"code": "MAT-26-27-00-02",
+"name": "Interruptor doble 15A + caja 2"x4" + placa",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 340.0,
+"subtotal": 340.0
+},
+{
+"code": "MO-26-27-00-06",
+"name": "Instalación salida interruptor doble (CNS +38%)",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 450.0,
+"subtotal": 450.0
+}
+],
+"direct_cost": 1371.28
+},
+"APU-26-27-00-07": {
+"code": "APU-26-27-00-07",
+"name": "Salida interruptor 3-Way (3W) (52.00 ud)",
+"unit": "ud",
+"csi_div": "Div. 26",
+"csi_section": "26 27 00",
+"items": [
+{
+"code": "MAT-26-05-00-01",
+"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"unit": "m",
+"qty": 3.5,
+"desp": 5,
+"price": 62.0,
+"subtotal": 227.85
+},
+{
+"code": "MAT-26-05-00-02",
+"name": "Alambre THHN #12 AWG cobre (retornos y viajeros)",
+"unit": "m",
+"qty": 12.0,
+"desp": 5,
+"price": 38.0,
+"subtotal": 478.8
+},
+{
+"code": "MAT-26-27-00-03",
+"name": "Interruptor 3-Way 15A + caja 2\"x4\" + placa",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 310.0,
+"subtotal": 310.0
+},
+{
+"code": "MO-26-27-00-07",
+"name": "Instalación salida interruptor 3W (CNS +38%)",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 500.0,
+"subtotal": 500.0
+}
+],
+"direct_cost": 1516.65
+},
+"APU-26-27-00-08": {
+"code": "APU-26-27-00-08",
+"name": "Salida interruptor 4-Way (4W) (6.00 ud)",
+"unit": "ud",
+"csi_div": "Div. 26",
+"csi_section": "26 27 00",
+"items": [
+{
+"code": "MAT-26-05-00-01",
+"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"unit": "m",
+"qty": 4.0,
+"desp": 5,
+"price": 62.0,
+"subtotal": 260.4
+},
+{
+"code": "MAT-26-05-00-02",
+"name": "Alambre THHN #12 AWG cobre (viajeros)",
+"unit": "m",
+"qty": 14.0,
+"desp": 5,
+"price": 38.0,
+"subtotal": 558.6
+},
+{
+"code": "MAT-26-27-00-04",
+"name": "Interruptor 4-Way 15A + caja 2\"x4\" + placa",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 465.0,
+"subtotal": 465.0
+},
+{
+"code": "MO-26-27-00-08",
+"name": "Instalación salida interruptor 4W (CNS +38%)",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 550.0,
+"subtotal": 550.0
+}
+],
+"direct_cost": 1834.0
+},
+"APU-26-27-00-09": {
+"code": "APU-26-27-00-09",
+"name": "Salida interruptor piloto para calentador eléctrico (12.00 ud)",
+"unit": "ud",
+"csi_div": "Div. 26",
+"csi_section": "26 27 00",
+"items": [
+{
+"code": "MAT-26-05-00-01",
+"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"unit": "m",
+"qty": 3.5,
+"desp": 5,
+"price": 62.0,
+"subtotal": 227.85
+},
+{
+"code": "MAT-26-05-00-05",
+"name": "Alambre THHN #10 AWG cobre",
+"unit": "m",
+"qty": 10.5,
+"desp": 5,
+"price": 58.0,
+"subtotal": 639.45
+},
+{
+"code": "MAT-26-27-00-05",
+"name": "Interruptor piloto 20A c/ luz + caja 2\"x4\" + placa",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 490.0,
+"subtotal": 490.0
+},
+{
+"code": "MO-26-27-00-09",
+"name": "Instalación salida interruptor piloto calentador (CNS +38%)",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 500.0,
+"subtotal": 500.0
+}
+],
+"direct_cost": 1857.3
+},
+"APU-26-27-00-10": {
+"code": "APU-26-27-00-10",
+"name": "Salida pulsador de timbre (16.00 ud)",
+"unit": "ud",
+"csi_div": "Div. 26",
+"csi_section": "26 27 00",
+"items": [
+{
+"code": "MAT-26-05-00-01",
+"name": "Tubería PVC conduits 1/2\" eléctrica",
+"unit": "m",
+"qty": 3.0,
+"desp": 5,
+"price": 48.0,
+"subtotal": 151.2
+},
+{
+"code": "MAT-26-05-00-09",
+"name": "Cable timbre / par trenzado #18 AWG",
+"unit": "m",
+"qty": 8.0,
+"desp": 5,
+"price": 22.0,
+"subtotal": 184.8
+},
+{
+"code": "MAT-26-27-00-06",
+"name": "Pulsador de timbre + caja 2\"x4\" + placa",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 230.0,
+"subtotal": 230.0
+},
+{
+"code": "MO-26-27-00-10",
+"name": "Instalación salida pulsador de timbre (CNS +38%)",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 350.0,
+"subtotal": 350.0
+}
+],
+"direct_cost": 916.0
+},
+"APU-26-27-00-11": {
+"code": "APU-26-27-00-11",
+"name": "Salida campana de timbre (16.00 ud)",
+"unit": "ud",
+"csi_div": "Div. 26",
+"csi_section": "26 27 00",
+"items": [
+{
+"code": "MAT-26-05-00-01",
+"name": "Tubería PVC conduits 1/2\"  S\" eléctrica",
+"unit": "m",
+"qty": 3.0,
+"desp": 5,
+"price": 48.0,
+"subtotal": 151.2
+},
+{
+"code": "MAT-26-05-00-09",
+"name": "Cable timbre / par trenzado #18 AWG",
+"unit": "m",
+"qty": 8.0,
+"desp": 5,
+"price": 22.0,
+"subtotal": 184.8
+},
+{
+"code": "MAT-26-27-00-07",
+"name": "Campana / chicharra de timbre + caja",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 395.0,
+"subtotal": 395.0
+},
+{
+"code": "MO-26-27-00-11",
+"name": "Instalación salida campana de timbre (CNS +38%)",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 350.0,
+"subtotal": 350.0
+}
+],
+"direct_cost": 1081.0
+},
+"APU-26-27-00-12": {
+"code": "APU-26-27-00-12",
+"name": "Salida de intercom (16.00 ud)",
+"unit": "ud",
+"csi_div": "Div. 26",
+"csi_section": "26 27 00",
+"items": [
+{
+"code": "MAT-26-05-00-01",
+"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"unit": "m",
+"qty": 4.0,
+"desp": 5,
+"price": 62.0,
+"subtotal": 260.4
+},
+{
+"code": "MAT-26-05-00-10",
+"name": "Cable UTP Cat 6 / multipar para intercom",
+"unit": "m",
+"qty": 10.0,
+"desp": 5,
+"price": 28.0,
+"subtotal": 294.0
+},
+{
+"code": "MAT-26-05-00-04",
+"name": "Caja rectangular 2\"x4\" PVC + conectores",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 85.0,
+"subtotal": 85.0
+},
+{
+"code": "MO-26-27-00-12",
+"name": "Instalación salida de intercom (CNS +38%)",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 450.0,
+"subtotal": 450.0
+}
+],
+"direct_cost": 1089.4
+},
+"APU-26-27-00-13": {
+"code": "APU-26-27-00-13",
+"name": "Salida de tomacorriente doble 120V (228.00 ud)",
+"unit": "ud",
+"csi_div": "Div. 26",
+"csi_section": "26 27 00",
+"items": [
+{
+"code": "MAT-26-05-00-01",
+"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"unit": "m",
+"qty": 3.5,
+"desp": 5,
+"price": 62.0,
+"subtotal": 227.85
+},
+{
+"code": "MAT-26-05-00-02",
+"name": "Alambre THHN #12 AWG cobre (fase, neutro y tierra)",
+"unit": "m",
+"qty": 11.0,
+"desp": 5,
+"price": 38.0,
+"subtotal": 438.9
+},
+{
+"code": "MAT-26-27-00-08",
+"name": "Tomacorriente doble polarizado 15A 120V + caja 2\"x4\" + placa",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 265.0,
+"subtotal": 265.0
+},
+{
+"code": "MO-26-27-00-13",
+"name": "Instalación salida tomacorriente 120V (CNS +38%)",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 450.0,
+"subtotal": 450.0
+}
+],
+"direct_cost": 1381.75
+},
+"APU-26-27-00-14": {
+"code": "APU-26-27-00-14",
+"name": "Salida de tomacorriente 120V GFCI (meseta y baños) (88.00 ud)",
+"unit": "ud",
+"csi_div": "Div. 26",
+"csi_section": "26 27 00",
+"items": [
+{
+"code": "MAT-26-05-00-01",
+"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"unit": "m",
+"qty": 3.5,
+"desp": 5,
+"price": 62.0,
+"subtotal": 227.85
+},
+{
+"code": "MAT-26-05-00-02",
+"name": "Alambre THHN #12 AWG cobre (fase, neutro y tierra)",
+"unit": "m",
+"qty": 11.0,
+"desp": 5,
+"price": 38.0,
+"subtotal": 438.9
+},
+{
+"code": "MAT-26-27-00-09",
+"name": "Tomacorriente GFCI 15A/20A 120V + caja 2\"x4\" + placa",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 985.0,
+"subtotal": 985.0
+},
+{
+"code": "MO-26-27-00-14",
+"name": "Instalación salida tomacorriente GFCI (CNS +38%)",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 500.0,
+"subtotal": 500.0
+}
+],
+"direct_cost": 2151.75
+},
+"APU-26-27-00-15": {
+"code": "APU-26-27-00-15",
+"name": "Salida de tomacorriente 220V para aire acondicionado (A/A) (52.00 ud)",
+"unit": "ud",
+"csi_div": "Div. 26",
+"csi_section": "26 27 00",
+"items": [
+{
+"code": "MAT-26-05-00-01",
+"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"unit": "m",
+"qty": 5.0,
+"desp": 5,
+"price": 62.0,
+"subtotal": 325.5
+},
+{
+"code": "MAT-26-05-00-05",
+"name": "Alambre THHN #10 AWG cobre",
+"unit": "m",
+"qty": 15.0,
+"desp": 5,
+"price": 58.0,
+"subtotal": 913.5
+},
+{
+"code": "MAT-26-27-00-10",
+"name": "Tomacorriente 220V 20A + caja 2\"x4\" + placa",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 460.0,
+"subtotal": 460.0
+},
+{
+"code": "MO-26-27-00-15",
+"name": "Instalación salida 220V A/A (CNS +38%)",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 650.0,
+"subtotal": 650.0
+}
+],
+"direct_cost": 2349.0
+},
+"APU-26-27-00-16": {
+"code": "APU-26-27-00-16",
+"name": "Salida de teléfono / voz-datos (52.00 ud)",
+"unit": "ud",
+"csi_div": "Div. 26",
+"csi_section": "26 27 00",
+"items": [
+{
+"code": "MAT-26-05-00-01",
+"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"unit": "m",
+"qty": 3.5,
+"desp": 5,
+"price": 62.0,
+"subtotal": 227.85
+},
+{
+"code": "MAT-26-05-00-10",
+"name": "Cable UTP Cat 6 (para voz/datos)",
+"unit": "m",
+"qty": 9.0,
+"desp": 5,
+"price": 28.0,
+"subtotal": 264.6
+},
+{
+"code": "MAT-26-27-00-11",
+"name": "Jack RJ11/RJ45 + caja 2\"x4\" + placa",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 285.0,
+"subtotal": 285.0
+},
+{
+"code": "MO-26-27-00-16",
+"name": "Instalación salida teléfono/datos (CNS +38%)",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 400.0,
+"subtotal": 400.0
+}
+],
+"direct_cost": 1177.45
+},
+"APU-26-27-00-17": {
+"code": "APU-26-27-00-17",
+"name": "Salida de telecable (TV coaxial) (52.00 ud)",
+"unit": "ud",
+"csi_div": "Div. 26",
+"csi_section": "26 27 00",
+"items": [
+{
+"code": "MAT-26-05-00-01",
+"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"unit": "m",
+"qty": 3.5,
+"desp": 5,
+"price": 62.0,
+"subtotal": 227.85
+},
+{
+"code": "MAT-26-05-00-11",
+"name": "Cable coaxial RG-6",
+"unit": "m",
+"qty": 9.0,
+"desp": 5,
+"price": 24.0,
+"subtotal": 226.8
+},
+{
+"code": "MAT-26-27-00-12",
+"name": "Toma coaxial F + caja 2\"x4\" + placa",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 245.0,
+"subtotal": 245.0
+},
+{
+"code": "MO-26-27-00-17",
+"name": "Instalación salida telecable (CNS +38%)",
+"unit": "ud",
+"qty": 1.0,
+"desp": 0,
+"price": 400.0,
+"subtotal": 400.0
+}
+],
+"direct_cost": 1099.65
+
   },
   "APU-26-51-00-01": {
     "code": "APU-26-51-00-01",
