@@ -3058,6 +3058,16 @@ function resetIcdvIndexation() {
           let hydrated = 0;
           N4_ITEMS.forEach(function (it) {
             if (Array.isArray(it.res) && it.res.length > 0) return;
+                    const realApu = (typeof window.getN4APU === "function") ? window.getN4APU(it.code) : null;
+        if (realApu && Array.isArray(realApu.items) && realApu.items.length > 0) {
+          it.apu = realApu;
+          it.res = realApu.items.map(function (r) { return r.code; });
+
+          if (realApu.direct_cost) it.pu = Number(realApu.direct_cost);
+          hydrated++;
+          return;
+        }
+            
             const candidate = N4_CODE_RES[it.code] || N4_CHAP_RES[it.chap] || [];
             // Solo asigna códigos que existan realmente en RESOURCES
             it.res = candidate.filter(function (c) { return !!n4Dict[c]; });
