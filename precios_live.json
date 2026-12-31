@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29T19:13:01.340808+00:00",
-    "macro": {
+  "updated_at": "2026-12-31T10:42:00.327212+00:00",
+  "macro": {
     "usd_dop": {
-      "value": 60.7925,
+      "value": 61.1135,
       "source": "open.er-api.com",
       "stale": false,
-      "updated_at": "2026-12-28T10:45:11.418323+00:00"
+      "updated_at": "2026-12-31T10:42:00.327245+00:00"
     },
     "tasa_usd": {
       "value": 60.7925,
@@ -100,42 +100,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 478.81,
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         },
         "ochoa": {
           "price": 535.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 545.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 500.0,
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         },
         "tonos": {
           "price": 538.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -149,42 +149,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 1500.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ochoa": {
           "price": 1480.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 1520.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 1440.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "tonos": {
           "price": 1460.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -198,42 +198,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 1700.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ochoa": {
           "price": 1680.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 1710.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 1640.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "tonos": {
           "price": 1660.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -247,42 +247,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 90.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ochoa": {
           "price": 88.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 92.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 86.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "tonos": {
           "price": 89.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -296,42 +296,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 1573.78,
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         },
         "ochoa": {
           "price": 3860.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 3910.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 3840.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "tonos": {
           "price": 3870.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -345,42 +345,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 200.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ochoa": {
           "price": 198.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 205.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 192.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "tonos": {
           "price": 196.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -394,42 +394,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 49.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ochoa": {
           "price": 48.5,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 50.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 47.5,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "tonos": {
           "price": 48.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -443,42 +443,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 944.92,
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         },
         "ochoa": {
           "price": 6890.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 7050.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 1139.83,
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         },
         "tonos": {
           "price": 6720.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -492,42 +492,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 511.02,
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         },
         "ochoa": {
           "price": 1190.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 1230.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 497.46,
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         },
         "tonos": {
           "price": 1150.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -541,42 +541,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 710.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ochoa": {
           "price": 695.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 720.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 245.76,
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         },
         "tonos": {
           "price": 690.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -590,42 +590,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 420.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ochoa": {
           "price": 415.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 430.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 405.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "tonos": {
           "price": 410.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -639,42 +639,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 156.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ochoa": {
           "price": 150.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 160.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 144.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "tonos": {
           "price": 150.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -688,42 +688,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 805.08,
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         },
         "ochoa": {
           "price": 4680.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 4750.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 4620.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "tonos": {
           "price": 4550.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -737,42 +737,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 660.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ochoa": {
           "price": 655.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 670.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 645.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "tonos": {
           "price": 650.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -786,42 +786,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 6350.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ochoa": {
           "price": 6280.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 6450.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 6190.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "tonos": {
           "price": 6250.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -835,42 +835,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 4220.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ochoa": {
           "price": 4180.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 4300.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 4100.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "tonos": {
           "price": 4150.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -884,42 +884,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 4620.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ochoa": {
           "price": 4580.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 4700.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 4490.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "tonos": {
           "price": 4550.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -933,42 +933,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 3500.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ochoa": {
           "price": 3480.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 3560.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 3400.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "tonos": {
           "price": 3450.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -982,42 +982,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 2920.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ochoa": {
           "price": 2880.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 2980.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 2800.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "tonos": {
           "price": 2850.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -1031,42 +1031,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 435.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ochoa": {
           "price": 425.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 445.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 410.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "tonos": {
           "price": 420.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -1080,42 +1080,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 190.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ochoa": {
           "price": 188.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 192.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 36.44,
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         },
         "tonos": {
           "price": 185.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -1129,42 +1129,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 6980.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ochoa": {
           "price": 6900.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 7100.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 6780.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "tonos": {
           "price": 6850.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -1178,42 +1178,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 3220.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ochoa": {
           "price": 3180.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 3280.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 3100.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "tonos": {
           "price": 3150.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -1227,42 +1227,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 5520.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ochoa": {
           "price": 5450.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 5600.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 5350.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "tonos": {
           "price": 5400.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -1276,42 +1276,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 5320.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ochoa": {
           "price": 5250.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 5400.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 5150.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "tonos": {
           "price": 5200.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -1325,42 +1325,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 6550.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ochoa": {
           "price": 6450.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 6680.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 6320.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "tonos": {
           "price": 6400.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -1374,42 +1374,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 117.8,
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         },
         "ochoa": {
           "price": 490.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 510.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 478.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "tonos": {
           "price": 485.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -1423,42 +1423,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 2250.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ochoa": {
           "price": 2200.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 2300.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 2150.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "tonos": {
           "price": 2200.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -1472,42 +1472,42 @@
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ferremix": {
           "price": 265.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "ochoa": {
           "price": 260.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "innova": {
           "price": 270.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "max": {
           "price": 255.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         },
         "tonos": {
           "price": 260.0,
           "origin": "csv",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.724385+00:00"
+          "updated_at": "2026-12-31T10:42:00.820110+00:00"
         }
       }
     },
@@ -1521,7 +1521,7 @@
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         }
       }
     },
@@ -1535,7 +1535,7 @@
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         }
       }
     },
@@ -1549,7 +1549,7 @@
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         }
       }
     },
@@ -1563,7 +1563,7 @@
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         }
       }
     },
@@ -1577,7 +1577,7 @@
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         }
       }
     },
@@ -1591,7 +1591,7 @@
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         }
       }
     },
@@ -1605,14 +1605,14 @@
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         },
         "ferremix": {
           "price": 20.34,
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         }
       }
     },
@@ -1626,7 +1626,7 @@
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         }
       }
     },
@@ -1640,14 +1640,14 @@
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         },
         "ferremix": {
           "price": 8.85,
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         }
       }
     },
@@ -1661,7 +1661,7 @@
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         }
       }
     },
@@ -1675,7 +1675,7 @@
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         }
       }
     },
@@ -1689,7 +1689,7 @@
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         }
       }
     },
@@ -1703,7 +1703,7 @@
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         }
       }
     },
@@ -1717,7 +1717,7 @@
           "origin": "web",
           "includes_itbis": false,
           "stale": false,
-          "updated_at": "2026-12-29T19:13:01.730353+00:00"
+          "updated_at": "2026-12-31T10:42:00.850014+00:00"
         }
       }
     }
