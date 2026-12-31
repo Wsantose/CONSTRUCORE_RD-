@@ -1,4 +1,562 @@
 {
+  "APU-01-01-01-01": {
+    "code": "APU-01-01-01-01",
+    "name": "Cierre frontal solar en madera y aluzinc natural (h=2.00 m)",
+    "unit": "m²",
+    "csi_div": "Div. 01",
+    "csi_section": "01 50 00",
+    "items": [
+      {
+        "code": "MAT-05-50-00-19",
+        "name": "Aluzinc Natural Cal. 26 (36\"), pies lineales por m²",
+        "unit": "Pie",
+        "qty": 3.6,
+        "price": 166.95,
+        "subtotal": 601.02
+      },
+      {
+        "code": "MAT-03-30-00-17",
+        "name": "Madera, puntales y clavos p/ bastidor de cierre",
+        "unit": "p2",
+        "qty": 4.5,
+        "price": 88.0,
+        "subtotal": 396.0
+      },
+      {
+        "code": "MAT-01-50-00-17",
+        "name": "Clavos para Zinc 2-1/2\"",
+        "unit": "lb",
+        "qty": 0.35,
+        "price": 37.07,
+        "subtotal": 12.97
+      },
+      {
+        "code": "MO-03-30-00-03",
+        "name": "Carpintería / montaje de cierre temporal",
+        "unit": "m²",
+        "qty": 1.0,
+        "price": 390.0,
+        "subtotal": 390.0
+      }
+    ],
+    "direct_cost": 1399.99
+  },
+  "APU-01-01-01-02": {
+    "code": "APU-01-01-01-02",
+    "name": "Letrero informativo de obra en HN y vinyl 6x10 pies",
+    "unit": "ud",
+    "csi_div": "Div. 01",
+    "csi_section": "01 58 00",
+    "items": [
+      {
+        "code": "MAT-01-31-00-01",
+        "name": "Confeccion e Instalación de Valla Full Color. 6' x 8'",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 6760.44,
+        "subtotal": 6760.44
+      },
+      {
+        "code": "MAT-05-50-00-03",
+        "name": "Perfil 2\"x2\"x20' HG (estructura soporte)",
+        "unit": "Ud",
+        "qty": 2.0,
+        "price": 1123.39,
+        "subtotal": 2246.78
+      },
+      {
+        "code": "MAT-03-30-00-01",
+        "name": "Cemento Gris Tipo I (anclaje base)",
+        "unit": "Fdas",
+        "qty": 2.0,
+        "price": 411.78,
+        "subtotal": 823.56
+      },
+      {
+        "code": "MO-01-20-00-06",
+        "name": "Operario de Primera (instalación)",
+        "unit": "dia",
+        "qty": 1.0,
+        "price": 2200.0,
+        "subtotal": 2200.0
+      },
+      {
+        "code": "MO-01-20-00-03",
+        "name": "Ayudante (instalación)",
+        "unit": "dia",
+        "qty": 1.0,
+        "price": 1200.0,
+        "subtotal": 1200.0
+      }
+    ],
+    "direct_cost": 13230.78
+  },
+  "APU-01-01-01-03": {
+    "code": "APU-01-01-01-03",
+    "name": "Confección de charracha y replanteo",
+    "unit": "ml",
+    "csi_div": "Div. 01",
+    "csi_section": "01 71 00",
+    "items": [
+      {
+        "code": "MAT-03-30-00-17",
+        "name": "Madera p/ estacas y tablillas de charrancha",
+        "unit": "p2",
+        "qty": 2.2,
+        "price": 88.0,
+        "subtotal": 193.6
+      },
+      {
+        "code": "MAT-01-50-00-22",
+        "name": "Clavo corriente 2-1/2\"",
+        "unit": "lb",
+        "qty": 0.25,
+        "price": 30.61,
+        "subtotal": 7.65
+      },
+      {
+        "code": "MO-01-20-00-06",
+        "name": "Operario de Primera (trazo y nivelación)",
+        "unit": "dia",
+        "qty": 0.04,
+        "price": 2200.0,
+        "subtotal": 88.0
+      },
+      {
+        "code": "MO-01-20-00-03",
+        "name": "Ayudante",
+        "unit": "dia",
+        "qty": 0.08,
+        "price": 1200.0,
+        "subtotal": 96.0
+      }
+    ],
+    "direct_cost": 385.25
+  },
+  "APU-01-01-01-04": {
+    "code": "APU-01-01-01-04",
+    "name": "Caseta de materiales 12x16 pies (p/200 f. cemento)",
+    "unit": "PA",
+    "csi_div": "Div. 01",
+    "csi_section": "01 52 00",
+    "items": [
+      {
+        "code": "MAT-03-11-00-11",
+        "name": "Plywood brasileño tratado 4'x8'x3/4\" (cerramiento y piso)",
+        "unit": "Ud",
+        "qty": 18.0,
+        "price": 1553.67,
+        "subtotal": 27966.06
+      },
+      {
+        "code": "MAT-03-30-00-17",
+        "name": "Madera para estructura, bastidor y cerchas",
+        "unit": "p2",
+        "qty": 350.0,
+        "price": 88.0,
+        "subtotal": 30800.0
+      },
+      {
+        "code": "MAT-01-50-00-15",
+        "name": "Zinc acanalado 3'x6' Cal. 29 (cubierta)",
+        "unit": "Ud",
+        "qty": 24.0,
+        "price": 287.0,
+        "subtotal": 6888.0
+      },
+      {
+        "code": "MAT-01-50-00-17",
+        "name": "Clavos para Zinc 2-1/2\"",
+        "unit": "lb",
+        "qty": 8.0,
+        "price": 37.07,
+        "subtotal": 296.56
+      },
+      {
+        "code": "MAT-01-50-00-23",
+        "name": "Clavos corrientes 3\"",
+        "unit": "lb",
+        "qty": 15.0,
+        "price": 30.61,
+        "subtotal": 459.15
+      },
+      {
+        "code": "MAT-01-50-00-25",
+        "name": "Bisagras de latón 3-1/2\"",
+        "unit": "Par",
+        "qty": 2.0,
+        "price": 235.0,
+        "subtotal": 470.0
+      },
+      {
+        "code": "MAT-01-50-00-33",
+        "name": "Portacandado",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 102.9,
+        "subtotal": 102.9
+      },
+      {
+        "code": "MAT-01-50-00-34",
+        "name": "Candado Yale",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 279.46,
+        "subtotal": 279.46
+      },
+      {
+        "code": "MO-01-20-00-06",
+        "name": "Operario de Primera (armado caseta)",
+        "unit": "dia",
+        "qty": 4.0,
+        "price": 2200.0,
+        "subtotal": 8800.0
+      },
+      {
+        "code": "MO-01-20-00-03",
+        "name": "Ayudante (armado caseta)",
+        "unit": "dia",
+        "qty": 6.0,
+        "price": 1200.0,
+        "subtotal": 7200.0
+      }
+    ],
+    "direct_cost": 83262.13
+  },
+  "APU-01-01-01-05": {
+    "code": "APU-01-01-01-05",
+    "name": "Colocación de tela de zarán sobre andamios",
+    "unit": "m²",
+    "csi_div": "Div. 01",
+    "csi_section": "01 50 00",
+    "items": [
+      {
+        "code": "MAT-01-50-00-14",
+        "name": "Malla Saram Negro 6'x164' Cal. 70% (~91.5 m²/rollo, inc. solape)",
+        "unit": "Rollo",
+        "qty": 0.012,
+        "price": 1660.0,
+        "subtotal": 19.92
+      },
+      {
+        "code": "MAT-01-50-00-16",
+        "name": "Grapas / fijación",
+        "unit": "lb",
+        "qty": 0.05,
+        "price": 50.34,
+        "subtotal": 2.52
+      },
+      {
+        "code": "MO-01-54-00-04",
+        "name": "Mano de obra montaje en andamios",
+        "unit": "m2",
+        "qty": 1.0,
+        "price": 40.0,
+        "subtotal": 40.0
+      }
+    ],
+    "direct_cost": 62.44
+  },
+  "APU-01-01-01-06": {
+    "code": "APU-01-01-01-06",
+    "name": "Facilidades sanitarias portátiles (1 ud)",
+    "unit": "mes",
+    "csi_div": "Div. 01",
+    "csi_section": "01 52 00",
+    "items": [
+      {
+        "code": "EQ-01-45-00-04",
+        "name": "Renta de Bañ Portatil",
+        "unit": "mes",
+        "qty": 1.0,
+        "price": 4000.0,
+        "subtotal": 4000.0
+      }
+    ],
+    "direct_cost": 4000.0
+  },
+  "APU-01-02-01-01": {
+    "code": "APU-01-02-01-01",
+    "name": "Protección laboral y accesorios de seguridad (EPP)",
+    "unit": "mes",
+    "csi_div": "Div. 01",
+    "csi_section": "01 35 00",
+    "items": [
+      {
+        "code": "MO-01-20-00-01",
+        "name": "Dotación y reposición mensual EPP (eq. jornales ref. sin SKU EPP en catálogo)",
+        "unit": "dia",
+        "qty": 10.0,
+        "price": 1000.0,
+        "subtotal": 10000.0
+      }
+    ],
+    "direct_cost": 10000.0
+  },
+  "APU-01-02-02-01": {
+    "code": "APU-01-02-02-01",
+    "name": "Personal por casa / labores varias (10H)",
+    "unit": "mes",
+    "csi_div": "Div. 01",
+    "csi_section": "01 20 00",
+    "items": [
+      {
+        "code": "MO-01-20-00-11",
+        "name": "Ayudante x Casa/Apto.",
+        "unit": "mes",
+        "qty": 10.0,
+        "price": 23830.0,
+        "subtotal": 238300.0
+      }
+    ],
+    "direct_cost": 238300.0
+  },
+  "APU-01-02-02-02": {
+    "code": "APU-01-02-02-02",
+    "name": "Sereno nocturno (1H)",
+    "unit": "mes",
+    "csi_div": "Div. 01",
+    "csi_section": "01 20 00",
+    "items": [
+      {
+        "code": "MO-01-20-00-08",
+        "name": "Sereno Nocturno",
+        "unit": "mes",
+        "qty": 1.0,
+        "price": 23830.0,
+        "subtotal": 23830.0
+      }
+    ],
+    "direct_cost": 23830.0
+  },
+  "APU-01-02-02-03": {
+    "code": "APU-01-02-02-03",
+    "name": "Guarda almacén (1H)",
+    "unit": "mes",
+    "csi_div": "Div. 01",
+    "csi_section": "01 20 00",
+    "items": [
+      {
+        "code": "MO-01-20-00-09",
+        "name": "Ayudante de Guarda Almacen",
+        "unit": "mes",
+        "qty": 1.0,
+        "price": 23830.0,
+        "subtotal": 23830.0
+      }
+    ],
+    "direct_cost": 23830.0
+  },
+  "APU-01-02-02-04": {
+    "code": "APU-01-02-02-04",
+    "name": "Maestro residente (1H)",
+    "unit": "mes",
+    "csi_div": "Div. 01",
+    "csi_section": "01 20 00",
+    "items": [
+      {
+        "code": "MO-01-20-00-07",
+        "name": "Maestro de área (22 días hábiles/mes)",
+        "unit": "dia",
+        "qty": 22.0,
+        "price": 2400.0,
+        "subtotal": 52800.0
+      }
+    ],
+    "direct_cost": 52800.0
+  },
+  "APU-01-02-02-05": {
+    "code": "APU-01-02-02-05",
+    "name": "Ingeniero residente (1H)",
+    "unit": "mes",
+    "csi_div": "Div. 01",
+    "csi_section": "01 20 00",
+    "items": [
+      {
+        "code": "MO-01-20-00-12",
+        "name": "Ingeniero Residente",
+        "unit": "mes",
+        "qty": 1.0,
+        "price": 65532.5,
+        "subtotal": 65532.5
+      }
+    ],
+    "direct_cost": 65532.5
+  },
+  "APU-01-02-03-01": {
+    "code": "APU-01-02-03-01",
+    "name": "Alquiler andamios metálicos (h=12.20 m)",
+    "unit": "mes",
+    "csi_div": "Div. 01",
+    "csi_section": "01 54 00",
+    "items": [
+      {
+        "code": "EQ-01-54-00-07",
+        "name": "Marcos 3.5'x6.5' (cuerpo completo)",
+        "unit": "mes",
+        "qty": 80.0,
+        "price": 275.97,
+        "subtotal": 22077.6
+      },
+      {
+        "code": "EQ-01-54-00-08",
+        "name": "Crucetas 1.80 m",
+        "unit": "mes",
+        "qty": 80.0,
+        "price": 82.77,
+        "subtotal": 6621.6
+      },
+      {
+        "code": "EQ-01-54-00-09",
+        "name": "Acoples AS-11",
+        "unit": "mes",
+        "qty": 160.0,
+        "price": 17.1,
+        "subtotal": 2736.0
+      },
+      {
+        "code": "EQ-01-54-00-10",
+        "name": "Bases ajustables",
+        "unit": "mes",
+        "qty": 40.0,
+        "price": 161.27,
+        "subtotal": 6450.8
+      },
+      {
+        "code": "EQ-01-54-00-11",
+        "name": "Plataformas metálicas 1.80 m",
+        "unit": "Ud",
+        "qty": 20.0,
+        "price": 213.64,
+        "subtotal": 4272.8
+      }
+    ],
+    "direct_cost": 42158.8
+  },
+  "APU-01-02-03-02": {
+    "code": "APU-01-02-03-02",
+    "name": "Grúa tipo pluma 300 kg c/ operador",
+    "unit": "mes",
+    "csi_div": "Div. 01",
+    "csi_section": "01 54 00",
+    "items": [
+      {
+        "code": "EQ-01-54-00-06",
+        "name": "Grúa tipo pluma 400 kg (amortización mensual 8 meses)",
+        "unit": "Ud",
+        "qty": 0.125,
+        "price": 103756.58,
+        "subtotal": 12969.57
+      },
+      {
+        "code": "MO-01-20-00-13",
+        "name": "Operador Grua Pluma",
+        "unit": "mes",
+        "qty": 1.0,
+        "price": 23830.0,
+        "subtotal": 23830.0
+      }
+    ],
+    "direct_cost": 36799.57
+  },
+  "APU-01-02-04-01": {
+    "code": "APU-01-02-04-01",
+    "name": "Limpieza continua y bote de escombros",
+    "unit": "mes",
+    "csi_div": "Div. 01",
+    "csi_section": "01 74 00",
+    "items": [
+      {
+        "code": "EQ-31-23-00-02",
+        "name": "Bote de escombros (4 viajes/mes, camión 5 m³)",
+        "unit": "Viajes",
+        "qty": 4.0,
+        "price": 4000.0,
+        "subtotal": 16000.0
+      },
+      {
+        "code": "MO-01-20-00-01",
+        "name": "Jornales limpieza continua/mes",
+        "unit": "dia",
+        "qty": 10.0,
+        "price": 1000.0,
+        "subtotal": 10000.0
+      }
+    ],
+    "direct_cost": 26000.0
+  },
+  "APU-01-02-04-02": {
+    "code": "APU-01-02-04-02",
+    "name": "Limpieza de entrega final (12 apartamentos + escalera)",
+    "unit": "PA",
+    "csi_div": "Div. 01",
+    "csi_section": "01 74 00",
+    "items": [
+      {
+        "code": "MO-01-74-00-01",
+        "name": "Limpieza profunda y terminación (~1,050 m² totales)",
+        "unit": "m²",
+        "qty": 1050.0,
+        "price": 85.0,
+        "subtotal": 89250.0
+      }
+    ],
+    "direct_cost": 89250.0
+  },
+  "APU-01-02-05-01": {
+    "code": "APU-01-02-05-01",
+    "name": "Replanteos topográficos (marcado de ejes)",
+    "unit": "vis",
+    "csi_div": "Div. 01",
+    "csi_section": "01 71 00",
+    "items": [
+      {
+        "code": "EQ-01-45-00-02",
+        "name": "Brigada de Topografia",
+        "unit": "Dia",
+        "qty": 1.0,
+        "price": 15000.0,
+        "subtotal": 15000.0
+      }
+    ],
+    "direct_cost": 15000.0
+  },
+  "APU-01-02-05-02": {
+    "code": "APU-01-02-05-02",
+    "name": "Estudio de suelo (sondeos estimados)",
+    "unit": "ud",
+    "csi_div": "Div. 01",
+    "csi_section": "01 45 00",
+    "items": [
+      {
+        "code": "EQ-01-45-00-01",
+        "name": "Estudio de Suelo. Realizados por Geoconsult. Sondeos Estimados",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 12512.86,
+        "subtotal": 12512.86
+      }
+    ],
+    "direct_cost": 12512.86
+  },
+  "APU-01-02-05-03": {
+    "code": "APU-01-02-05-03",
+    "name": "Fumigación de excavaciones",
+    "unit": "m²",
+    "csi_div": "Div. 01",
+    "csi_section": "01 45 00",
+    "items": [
+      {
+        "code": "EQ-01-45-00-05",
+        "name": "Fumigacion de Cimientos contra Termitas. Dragnet. 5 añs",
+        "unit": "m2",
+        "qty": 1.0,
+        "price": 78.98,
+        "subtotal": 78.98
+      }
+    ],
+    "direct_cost": 78.98
+  },
   "APU-03-30-00-01": {
     "code": "APU-03-30-00-01",
     "name": "Hormigón simple f'c = 180 kg/cm² preparado en obra (ligadora)",
@@ -940,5 +1498,3105 @@
       }
     ],
     "direct_cost": 1353.57
+  },
+  "APU-05-50-00-01": {
+    "code": "APU-05-50-00-01",
+    "name": "Portón vehicular y puerta peatonal en HG + basura",
+    "unit": "p²",
+    "csi_div": "Div. 05",
+    "csi_section": "05 50 00",
+    "items": [
+      {
+        "code": "MAT-05-50-00-04",
+        "name": "Perfil. 3\" x 3\" x 20'. HG",
+        "unit": "Ud",
+        "qty": 0.03,
+        "price": 1647.0,
+        "subtotal": 49.41
+      },
+      {
+        "code": "MAT-05-50-00-03",
+        "name": "Perfil. 2\" x 2\" x 20'. HG",
+        "unit": "Ud",
+        "qty": 0.06,
+        "price": 1123.39,
+        "subtotal": 67.4
+      },
+      {
+        "code": "MAT-05-50-00-02",
+        "name": "Perfil. 2\" x 1\" x 20'. HG",
+        "unit": "Ud",
+        "qty": 0.08,
+        "price": 764.2,
+        "subtotal": 61.14
+      },
+      {
+        "code": "MAT-05-50-00-01",
+        "name": "Perfil Cuad. 1\" x 1\" x 20'. HG",
+        "unit": "Ud",
+        "qty": 0.15,
+        "price": 600.0,
+        "subtotal": 90.0
+      },
+      {
+        "code": "MAT-05-50-00-09",
+        "name": "Bisagras de Herreria. Soldable. 5/8 Pulg",
+        "unit": "Ud",
+        "qty": 0.05,
+        "price": 52.33,
+        "subtotal": 2.62
+      },
+      {
+        "code": "MAT-05-50-00-10",
+        "name": "Pestillo",
+        "unit": "Ud",
+        "qty": 0.02,
+        "price": 150.0,
+        "subtotal": 3.0
+      },
+      {
+        "code": "MAT-05-50-00-18",
+        "name": "Electrodos 6013 -1/8\" (electrodo durawell)",
+        "unit": "lb",
+        "qty": 0.2,
+        "price": 101.61,
+        "subtotal": 20.32
+      },
+      {
+        "code": "MAT-05-50-00-15",
+        "name": "Disco de corte 1/8\" x 7\"",
+        "unit": "Ud",
+        "qty": 0.04,
+        "price": 150.0,
+        "subtotal": 6.0
+      },
+      {
+        "code": "MAT-05-50-00-16",
+        "name": "Disco de pulir 1/4\" x 7\"",
+        "unit": "Ud",
+        "qty": 0.02,
+        "price": 175.0,
+        "subtotal": 3.5
+      },
+      {
+        "code": "MAT-09-91-00-01",
+        "name": "Pintura Anticorrosiva. Óxido Negro. Tropical",
+        "unit": "Gls",
+        "qty": 0.03,
+        "price": 709.32,
+        "subtotal": 21.28
+      },
+      {
+        "code": "MAT-09-91-00-02",
+        "name": "Pintura Esmalte Metálico. Color Negro. Tropical",
+        "unit": "Gls",
+        "qty": 0.03,
+        "price": 1635.59,
+        "subtotal": 49.07
+      },
+      {
+        "code": "MO-05-50-00-02",
+        "name": "Confección e Instalación. Porton",
+        "unit": "p2",
+        "qty": 1.0,
+        "price": 130.0,
+        "subtotal": 130.0
+      }
+    ],
+    "direct_cost": 503.74
+  },
+  "APU-05-52-00-01": {
+    "code": "APU-05-52-00-01",
+    "name": "Barandas de escalera en hierro galvanizado (h=1.00 m)",
+    "unit": "p²",
+    "csi_div": "Div. 05",
+    "csi_section": "05 52 00",
+    "items": [
+      {
+        "code": "MAT-05-50-00-03",
+        "name": "Perfil. 2\" x 2\" x 20'. HG",
+        "unit": "Ud",
+        "qty": 0.06,
+        "price": 1123.39,
+        "subtotal": 67.4
+      },
+      {
+        "code": "MAT-05-50-00-02",
+        "name": "Perfil. 2\" x 1\" x 20'. HG",
+        "unit": "Ud",
+        "qty": 0.06,
+        "price": 764.2,
+        "subtotal": 45.85
+      },
+      {
+        "code": "MAT-05-50-00-01",
+        "name": "Perfil Cuad. 1\" x 1\" x 20'. HG",
+        "unit": "Ud",
+        "qty": 0.15,
+        "price": 600.0,
+        "subtotal": 90.0
+      },
+      {
+        "code": "MAT-05-50-00-18",
+        "name": "Electrodos 6013 -1/8\" (electrodo durawell)",
+        "unit": "lb",
+        "qty": 0.15,
+        "price": 101.61,
+        "subtotal": 15.24
+      },
+      {
+        "code": "MAT-05-50-00-15",
+        "name": "Disco de corte 1/8\" x 7\"",
+        "unit": "Ud",
+        "qty": 0.04,
+        "price": 150.0,
+        "subtotal": 6.0
+      },
+      {
+        "code": "MAT-05-50-00-16",
+        "name": "Disco de pulir 1/4\" x 7\"",
+        "unit": "Ud",
+        "qty": 0.02,
+        "price": 175.0,
+        "subtotal": 3.5
+      },
+      {
+        "code": "MAT-09-91-00-01",
+        "name": "Pintura Anticorrosiva. Óxido Negro. Tropical",
+        "unit": "Gls",
+        "qty": 0.03,
+        "price": 709.32,
+        "subtotal": 21.28
+      },
+      {
+        "code": "MAT-09-91-00-02",
+        "name": "Pintura Esmalte Metálico. Color Negro. Tropical",
+        "unit": "Gls",
+        "qty": 0.03,
+        "price": 1635.59,
+        "subtotal": 49.07
+      },
+      {
+        "code": "MO-05-50-00-01",
+        "name": "Confección e Instalación. Baranda Escalera",
+        "unit": "p2",
+        "qty": 1.0,
+        "price": 40.0,
+        "subtotal": 40.0
+      }
+    ],
+    "direct_cost": 338.34
+  },
+  "APU-05-52-00-02": {
+    "code": "APU-05-52-00-02",
+    "name": "Barandas balcones aluminio negro y vidrio laminado 3/16\"",
+    "unit": "p²",
+    "csi_div": "Div. 05",
+    "csi_section": "05 52 00",
+    "items": [
+      {
+        "code": "MAT-05-52-00-01",
+        "name": "Barranda en Aluminio Color Negroy Vidrio Claro 3/8. Liso. Laminado de Seguridad. H=1.00mt",
+        "unit": "p2",
+        "qty": 1.0,
+        "price": 1026.82,
+        "subtotal": 1026.82
+      },
+      {
+        "code": "MO-05-50-00-01",
+        "name": "Confección e Instalación. Baranda Escalera",
+        "unit": "p2",
+        "qty": 1.0,
+        "price": 40.0,
+        "subtotal": 40.0
+      }
+    ],
+    "direct_cost": 1066.82
+  },
+  "APU-07-14-00-01": {
+    "code": "APU-07-14-00-01",
+    "name": "Impermeabilizante cementicio en terrazas/balcones (N2-N4)",
+    "unit": "m²",
+    "csi_div": "Div. 07",
+    "csi_section": "07 14 00",
+    "items": [
+      {
+        "code": "MAT-07-14-00-01",
+        "name": "Mortero Impermeameabilizante Cementicio. Microtop Flex. Weco -8030. Cubeta. 5 Gls o 42 Lbs. Rend. 3.72m2. 1 capa",
+        "unit": "Cubeta",
+        "qty": 0.27,
+        "price": 2854.46,
+        "subtotal": 770.7
+      },
+      {
+        "code": "MO-07-14-00-04",
+        "name": "Aplicación de Impermeabilizante Cementicio. Terminacion Liso. 2 Capas con Llanas. 24 Hr entre capas",
+        "unit": "m2",
+        "qty": 1.0,
+        "price": 145.0,
+        "subtotal": 145.0
+      }
+    ],
+    "direct_cost": 915.7
+  },
+  "APU-07-14-00-02": {
+    "code": "APU-07-14-00-02",
+    "name": "Impermeabilizante cementicio pisos baños/lavado y duchas (N2-N4)",
+    "unit": "m²",
+    "csi_div": "Div. 07",
+    "csi_section": "07 14 00",
+    "items": [
+      {
+        "code": "MAT-07-14-00-01",
+        "name": "Mortero Impermeameabilizante Cementicio. Microtop Flex. Weco -8030. Cubeta. 5 Gls o 42 Lbs. Rend. 3.72m2. 1 capa",
+        "unit": "Cubeta",
+        "qty": 0.27,
+        "price": 2854.46,
+        "subtotal": 770.7
+      },
+      {
+        "code": "MO-07-14-00-05",
+        "name": "Aplicación de Impermeabilizante Cementicio. Terminacion Liso. 2 Capas con Brocha. 24 Hr entre capas",
+        "unit": "m2",
+        "qty": 1.0,
+        "price": 90.0,
+        "subtotal": 90.0
+      }
+    ],
+    "direct_cost": 860.7
+  },
+  "APU-07-14-00-03": {
+    "code": "APU-07-14-00-03",
+    "name": "Impermeabilizante lona asfáltica 3 mm en techo y antepecho",
+    "unit": "m²",
+    "csi_div": "Div. 07",
+    "csi_section": "07 14 00",
+    "items": [
+      {
+        "code": "MAT-07-14-00-18",
+        "name": "Impermeabilizante Lona de Membrana Asfáltica Mineral. 3mm. Refuerzo 240 Gravillado. Blanco. Todo Costo",
+        "unit": "m2",
+        "qty": 1.1,
+        "price": 750.0,
+        "subtotal": 825.0
+      },
+      {
+        "code": "MAT-07-14-00-20",
+        "name": "Primer / Sellador Acrílico de Imprimación (Galón)",
+        "unit": "gal",
+        "qty": 0.05,
+        "price": 1180.0,
+        "subtotal": 59.0
+      },
+      {
+        "code": "MO-07-14-00-03",
+        "name": "Lona Asfáltica. Acarreo, Instalación y Terminacion de Juntas",
+        "unit": "m2",
+        "qty": 1.0,
+        "price": 100.0,
+        "subtotal": 100.0
+      }
+    ],
+    "direct_cost": 984.0
+  },
+  "APU-08-11-00-01": {
+    "code": "APU-08-11-00-01",
+    "name": "Puertas polimetal lisas (cuarto bomba + 2 techo)",
+    "unit": "ud",
+    "csi_div": "Div. 08",
+    "csi_section": "08 11 00",
+    "items": [
+      {
+        "code": "MAT-08-11-00-01",
+        "name": "Puerta Polimetal Lisa Blanca c/ Marco, Bisagras y Llavín",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 6850.0,
+        "subtotal": 6850.0
+      },
+      {
+        "code": "MO-08-11-00-01",
+        "name": "Instalación y Nivelación de Puerta Polimetal por Unidad (CNS +38%)",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 1350.0,
+        "subtotal": 1350.0
+      }
+    ],
+    "direct_cost": 8200.0
+  },
+  "APU-08-11-00-02": {
+    "code": "APU-08-11-00-02",
+    "name": "Puertas aluminio/vidrio P40 y corredizas P92 balcones",
+    "unit": "ud",
+    "csi_div": "Div. 08",
+    "csi_section": "08 11 00",
+    "items": [
+      {
+        "code": "MAT-08-14-00-09",
+        "name": "Puerta Comercial Abisagrada Aluminio P40 y Vidrio 1/4\" (1.00x2.10 m ≈ 22.60 p²)",
+        "unit": "p2",
+        "qty": 22.6,
+        "price": 879.61,
+        "subtotal": 19879.19
+      },
+      {
+        "code": "MAT-08-14-00-12",
+        "name": "Cierr de Botella",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 3002.51,
+        "subtotal": 3002.51
+      },
+      {
+        "code": "MO-08-11-00-01",
+        "name": "Instalación y Nivelación de Puerta Polimetal por Unidad (CNS +38%)",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 1350.0,
+        "subtotal": 1350.0
+      }
+    ],
+    "direct_cost": 24231.7
+  },
+  "APU-08-11-00-03": {
+    "code": "APU-08-11-00-03",
+    "name": "Puerta aluminio tipo louver depósito basura",
+    "unit": "ud",
+    "csi_div": "Div. 08",
+    "csi_section": "08 11 00",
+    "items": [
+      {
+        "code": "MAT-08-14-00-14",
+        "name": "Puerta de Aluminio Tipo Louver (prorrateo unitario cat. p²)",
+        "unit": "p2",
+        "qty": 6.0,
+        "price": 1762.92,
+        "subtotal": 10577.52
+      },
+      {
+        "code": "MAT-08-71-00-01",
+        "name": "Cerradura Manivela con Llave. Marca Toledo",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 1067.52,
+        "subtotal": 1067.52
+      },
+      {
+        "code": "MO-08-11-00-01",
+        "name": "Instalación y Nivelación de Puerta Polimetal por Unidad (CNS +38%)",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 1350.0,
+        "subtotal": 1350.0
+      }
+    ],
+    "direct_cost": 12995.04
+  },
+  "APU-08-14-00-01": {
+    "code": "APU-08-14-00-01",
+    "name": "Puerta principal ingeniería jequitiba 1.00x2.10 m (12 aptos)",
+    "unit": "ud",
+    "csi_div": "Div. 08",
+    "csi_section": "08 14 00",
+    "items": [
+      {
+        "code": "MAT-08-14-00-01",
+        "name": "Puerta de Ingenieria. Principal en WPC 1.00 x 2.10 mt. e= 1-1/2 Plg. Incluye Marco Puerta, Jambas y Mochetas",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 16445.97,
+        "subtotal": 16445.97
+      },
+      {
+        "code": "MAT-08-71-00-01",
+        "name": "Cerradura Manivela con Llave. Marca Toledo",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 1067.52,
+        "subtotal": 1067.52
+      },
+      {
+        "code": "MO-08-11-00-01",
+        "name": "Instalación y Nivelación de Puerta Polimetal por Unidad (CNS +38%)",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 1350.0,
+        "subtotal": 1350.0
+      }
+    ],
+    "direct_cost": 18863.49
+  },
+  "APU-08-14-00-02": {
+    "code": "APU-08-14-00-02",
+    "name": "Puertas interiores en melamina 0.90/0.80/0.70x2.10 m",
+    "unit": "ud",
+    "csi_div": "Div. 08",
+    "csi_section": "08 14 00",
+    "items": [
+      {
+        "code": "MAT-08-14-00-02",
+        "name": "Puertas Interiores en Melamina. 0.90/0.80/0.70 x 2.10 mt. e= 1-1/2 Plg. Incluye Marco Puerta, Jambas. 2 Lados y Cubre mochetas",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 15668.25,
+        "subtotal": 15668.25
+      },
+      {
+        "code": "MAT-08-71-00-02",
+        "name": "Cerradura Manivela Sin Llave. Marca Toledo",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 926.52,
+        "subtotal": 926.52
+      },
+      {
+        "code": "MO-08-11-00-01",
+        "name": "Instalación y Nivelación de Puerta Polimetal por Unidad (CNS +38%)",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 1350.0,
+        "subtotal": 1350.0
+      }
+    ],
+    "direct_cost": 17944.77
+  },
+  "APU-08-14-00-03": {
+    "code": "APU-08-14-00-03",
+    "name": "Puertas corredizas y batientes de closet en melamina/roble",
+    "unit": "ud",
+    "csi_div": "Div. 08",
+    "csi_section": "08 14 00",
+    "items": [
+      {
+        "code": "MAT-08-14-00-06",
+        "name": "Puertas Corrediza Closet. En Melamina. Panel en 1/2\". Interior Aptos. 1.85x 2.10mt. Incluye Jambas, Instalación",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 19260.0,
+        "subtotal": 19260.0
+      }
+    ],
+    "direct_cost": 19260.0
+  },
+  "APU-08-51-00-01": {
+    "code": "APU-08-51-00-01",
+    "name": "Ventanas corredizas aluminio negro P65 vidrio 1/4\"",
+    "unit": "p²",
+    "csi_div": "Div. 08",
+    "csi_section": "08 51 00",
+    "items": [
+      {
+        "code": "MAT-08-51-00-02",
+        "name": "Ventana Corredera. Aluminio Negro y Vidrio Artic Claro Liso 3/16\". P65",
+        "unit": "p2",
+        "qty": 1.05,
+        "price": 321.53,
+        "subtotal": 337.61
+      },
+      {
+        "code": "MO-08-51-00-01",
+        "name": "Colocación y Sellado de Ventana (prorrateo por p²)",
+        "unit": "Ud",
+        "qty": 0.08,
+        "price": 780.0,
+        "subtotal": 62.4
+      }
+    ],
+    "direct_cost": 400.01
+  },
+  "APU-08-51-00-02": {
+    "code": "APU-08-51-00-02",
+    "name": "Vidrios fijos aluminio P40 vidrio 3/8\" cajas escalera",
+    "unit": "p²",
+    "csi_div": "Div. 08",
+    "csi_section": "08 51 00",
+    "items": [
+      {
+        "code": "MAT-08-51-00-01",
+        "name": "Vidrio Fijo 3/8\". P-40. Aluminio Negro",
+        "unit": "p2",
+        "qty": 1.05,
+        "price": 483.85,
+        "subtotal": 508.04
+      },
+      {
+        "code": "MO-08-51-00-01",
+        "name": "Colocación y Sellado de Vidrio Fijo (prorrateo por p²)",
+        "unit": "Ud",
+        "qty": 0.08,
+        "price": 780.0,
+        "subtotal": 62.4
+      }
+    ],
+    "direct_cost": 570.44
+  },
+  "APU-09-24-00-01": {
+    "code": "APU-09-24-00-01",
+    "name": "Fraguache en elementos de H.A. (4 niveles)",
+    "unit": "m²",
+    "csi_div": "Div. 09",
+    "csi_section": "09 24 00",
+    "items": [
+      {
+        "code": "MAT-03-30-00-01",
+        "name": "Cemento Gris \"Tipo I\". Argos o Titan. 42. Kg",
+        "unit": "Fdas",
+        "qty": 0.12,
+        "price": 411.78,
+        "subtotal": 49.41
+      },
+      {
+        "code": "MAT-03-30-00-10",
+        "name": "Arena de Panete Rio",
+        "unit": "m3",
+        "qty": 0.015,
+        "price": 1700.0,
+        "subtotal": 25.5
+      },
+      {
+        "code": "MO-09-24-00-02",
+        "name": "Careteo con llana.",
+        "unit": "m2",
+        "qty": 1.0,
+        "price": 45.0,
+        "subtotal": 45.0
+      }
+    ],
+    "direct_cost": 119.91
+  },
+  "APU-09-24-00-02": {
+    "code": "APU-09-24-00-02",
+    "name": "Pañete hidrófugo en muros exteriores + antepecho",
+    "unit": "m²",
+    "csi_div": "Div. 09",
+    "csi_section": "09 24 00",
+    "items": [
+      {
+        "code": "MAT-03-30-00-01",
+        "name": "Cemento Gris \"Tipo I\". Argos o Titan. 42. Kg",
+        "unit": "Fdas",
+        "qty": 0.25,
+        "price": 411.78,
+        "subtotal": 102.94
+      },
+      {
+        "code": "MAT-03-30-00-10",
+        "name": "Arena de Panete Rio",
+        "unit": "m3",
+        "qty": 0.035,
+        "price": 1700.0,
+        "subtotal": 59.5
+      },
+      {
+        "code": "MAT-07-14-00-11",
+        "name": "Hidropel. 16 onz o 500ml",
+        "unit": "gl",
+        "qty": 0.08,
+        "price": 407.16,
+        "subtotal": 32.57
+      },
+      {
+        "code": "MO-09-24-00-03",
+        "name": "Pa馿te en mezcla en Muros Exteriores",
+        "unit": "m2",
+        "qty": 1.0,
+        "price": 200.0,
+        "subtotal": 200.0
+      }
+    ],
+    "direct_cost": 395.01
+  },
+  "APU-09-24-00-03": {
+    "code": "APU-09-24-00-03",
+    "name": "Pañete en mezcla muros interiores, verja y rústico baños/cocina",
+    "unit": "m²",
+    "csi_div": "Div. 09",
+    "csi_section": "09 24 00",
+    "items": [
+      {
+        "code": "MAT-03-30-00-01",
+        "name": "Cemento Gris \"Tipo I\". Argos o Titan. 42. Kg",
+        "unit": "Fdas",
+        "qty": 0.22,
+        "price": 411.78,
+        "subtotal": 90.59
+      },
+      {
+        "code": "MAT-03-30-00-10",
+        "name": "Arena de Panete Rio",
+        "unit": "m3",
+        "qty": 0.032,
+        "price": 1700.0,
+        "subtotal": 54.4
+      },
+      {
+        "code": "MO-09-24-00-04",
+        "name": "Pa馿te en mezcla en Muros Interiores",
+        "unit": "m2",
+        "qty": 1.0,
+        "price": 200.0,
+        "subtotal": 200.0
+      }
+    ],
+    "direct_cost": 344.99
+  },
+  "APU-09-24-00-04": {
+    "code": "APU-09-24-00-04",
+    "name": "Pañete en yeso en techos (4 niveles)",
+    "unit": "m²",
+    "csi_div": "Div. 09",
+    "csi_section": "09 24 00",
+    "items": [
+      {
+        "code": "MAT-03-30-00-04",
+        "name": "Yeso La Paloma. 94 Lbs",
+        "unit": "Fdas",
+        "qty": 0.3,
+        "price": 300.85,
+        "subtotal": 90.26
+      },
+      {
+        "code": "MAT-03-30-00-06",
+        "name": "Cal ''Pomier'' o similar (50 lbs)",
+        "unit": "Fdas",
+        "qty": 0.08,
+        "price": 157.63,
+        "subtotal": 12.61
+      },
+      {
+        "code": "MO-09-24-00-10",
+        "name": "Pa馿te en Techo",
+        "unit": "m2",
+        "qty": 1.0,
+        "price": 250.0,
+        "subtotal": 250.0
+      }
+    ],
+    "direct_cost": 352.87
+  },
+  "APU-09-24-00-05": {
+    "code": "APU-09-24-00-05",
+    "name": "Fino de techo y pisos mezcla hidrófuga (techo, baños, balcones)",
+    "unit": "m²",
+    "csi_div": "Div. 09",
+    "csi_section": "09 24 00",
+    "items": [
+      {
+        "code": "MAT-03-30-00-01",
+        "name": "Cemento Gris \"Tipo I\". Argos o Titan. 42. Kg",
+        "unit": "Fdas",
+        "qty": 0.45,
+        "price": 411.78,
+        "subtotal": 185.3
+      },
+      {
+        "code": "MAT-03-30-00-09",
+        "name": "Arena Triturada Lavada",
+        "unit": "m3",
+        "qty": 0.055,
+        "price": 2250.0,
+        "subtotal": 123.75
+      },
+      {
+        "code": "MAT-07-14-00-11",
+        "name": "Hidropel. 16 onz o 500ml",
+        "unit": "gl",
+        "qty": 0.1,
+        "price": 407.16,
+        "subtotal": 40.72
+      },
+      {
+        "code": "MO-07-14-00-01",
+        "name": "Fino de Techo Plano. Terminacion Frotada. H=7.00cm",
+        "unit": "m2",
+        "qty": 1.0,
+        "price": 180.0,
+        "subtotal": 180.0
+      }
+    ],
+    "direct_cost": 529.77
+  },
+  "APU-09-24-00-06": {
+    "code": "APU-09-24-00-06",
+    "name": "Zabaletas, cantos plásticos y mochetas (4 niveles + techo)",
+    "unit": "ml",
+    "csi_div": "Div. 09",
+    "csi_section": "09 24 00",
+    "items": [
+      {
+        "code": "MAT-09-24-00-01",
+        "name": "Esquinero plástico p/ pañete 2-1/2\"x10' (prorrateo pqte 50 pzas/ml)",
+        "unit": "Paquete",
+        "qty": 0.007,
+        "price": 8926.0,
+        "subtotal": 62.48
+      },
+      {
+        "code": "MAT-03-30-00-01",
+        "name": "Cemento Gris \"Tipo I\". Argos o Titan. 42. Kg",
+        "unit": "Fdas",
+        "qty": 0.05,
+        "price": 411.78,
+        "subtotal": 20.59
+      },
+      {
+        "code": "MAT-03-30-00-10",
+        "name": "Arena de Panete Rio",
+        "unit": "m3",
+        "qty": 0.008,
+        "price": 1700.0,
+        "subtotal": 13.6
+      },
+      {
+        "code": "MO-09-24-00-13",
+        "name": "Cantos Generales",
+        "unit": "m",
+        "qty": 1.0,
+        "price": 80.0,
+        "subtotal": 80.0
+      }
+    ],
+    "direct_cost": 176.67
+  },
+  "APU-09-30-00-01": {
+    "code": "APU-09-30-00-01",
+    "name": "Porcelanato 60x60 cm (aptos + lobby)",
+    "unit": "m²",
+    "csi_div": "Div. 09",
+    "csi_section": "09 30 00",
+    "items": [
+      {
+        "code": "MAT-09-30-00-07",
+        "name": "Piso de Porcelanato.Espanol. 60 x 60 cm White Sand",
+        "unit": "m2",
+        "qty": 1.08,
+        "price": 612.5,
+        "subtotal": 661.5
+      },
+      {
+        "code": "MAT-09-30-00-01",
+        "name": "Pegamento Gris. Fdas. 22.70 kg o 50.00 lbs. Pega forte, Pegacol, Pegafull",
+        "unit": "Fdas",
+        "qty": 0.35,
+        "price": 207.91,
+        "subtotal": 72.77
+      },
+      {
+        "code": "MAT-09-30-00-03",
+        "name": "Derretido. Pegaforte 2305. Gris. 25 Lbs",
+        "unit": "Fdas",
+        "qty": 0.05,
+        "price": 389.83,
+        "subtotal": 19.49
+      },
+      {
+        "code": "MAT-09-30-00-10",
+        "name": "Separadores de Pisos. 2.00mm. 300ud/fda. Cortag",
+        "unit": "Fda",
+        "qty": 0.05,
+        "price": 146.61,
+        "subtotal": 7.33
+      },
+      {
+        "code": "MO-09-30-00-02",
+        "name": "Colocación de Piso. 60 x 60cm. Ceramica, Porcelanato",
+        "unit": "m2",
+        "qty": 1.0,
+        "price": 450.0,
+        "subtotal": 450.0
+      }
+    ],
+    "direct_cost": 1211.09
+  },
+  "APU-09-30-00-02": {
+    "code": "APU-09-30-00-02",
+    "name": "Porcelanato 30x60 cm baños",
+    "unit": "m²",
+    "csi_div": "Div. 09",
+    "csi_section": "09 30 00",
+    "items": [
+      {
+        "code": "MAT-09-30-00-09",
+        "name": "Piso de Porcelanato. 30 x 60 cm.",
+        "unit": "m2",
+        "qty": 1.08,
+        "price": 750.0,
+        "subtotal": 810.0
+      },
+      {
+        "code": "MAT-09-30-00-01",
+        "name": "Pegamento Gris. Fdas. 22.70 kg o 50.00 lbs. Pega forte, Pegacol, Pegafull",
+        "unit": "Fdas",
+        "qty": 0.35,
+        "price": 207.91,
+        "subtotal": 72.77
+      },
+      {
+        "code": "MAT-09-30-00-04",
+        "name": "Derretido. Pegaforte 2301. Blanco. 25 Lbs",
+        "unit": "Fdas",
+        "qty": 0.05,
+        "price": 421.61,
+        "subtotal": 21.08
+      },
+      {
+        "code": "MAT-09-30-00-10",
+        "name": "Separadores de Pisos. 2.00mm. 300ud/fda. Cortag",
+        "unit": "Fda",
+        "qty": 0.05,
+        "price": 146.61,
+        "subtotal": 7.33
+      },
+      {
+        "code": "MO-09-30-00-04",
+        "name": "Colocación de Piso. 30 x 60cm. Ceramica, Porcelanato. En Banos",
+        "unit": "m2",
+        "qty": 1.0,
+        "price": 550.0,
+        "subtotal": 550.0
+      }
+    ],
+    "direct_cost": 1461.18
+  },
+  "APU-09-30-00-03": {
+    "code": "APU-09-30-00-03",
+    "name": "Zócalos de porcelanato 10x60 cm (aptos y escalera)",
+    "unit": "ml",
+    "csi_div": "Div. 09",
+    "csi_section": "09 30 00",
+    "items": [
+      {
+        "code": "MAT-09-30-00-07",
+        "name": "Piso de Porcelanato.Espanol. 60 x 60 cm White Sand",
+        "unit": "m2",
+        "qty": 0.12,
+        "price": 612.5,
+        "subtotal": 73.5
+      },
+      {
+        "code": "MAT-09-30-00-01",
+        "name": "Pegamento Gris. Fdas. 22.70 kg o 50.00 lbs. Pega forte, Pegacol, Pegafull",
+        "unit": "Fdas",
+        "qty": 0.04,
+        "price": 207.91,
+        "subtotal": 8.32
+      },
+      {
+        "code": "MAT-09-30-00-03",
+        "name": "Derretido. Pegaforte 2305. Gris. 25 Lbs",
+        "unit": "Fdas",
+        "qty": 0.01,
+        "price": 389.83,
+        "subtotal": 3.9
+      },
+      {
+        "code": "MO-09-30-00-06",
+        "name": "Colocació de zóalos Ceramica 30x10 hasta 40 x10 cm",
+        "unit": "m",
+        "qty": 1.0,
+        "price": 110.0,
+        "subtotal": 110.0
+      }
+    ],
+    "direct_cost": 195.72
+  },
+  "APU-09-30-00-04": {
+    "code": "APU-09-30-00-04",
+    "name": "Huellas, contrahuellas y descansos escalera porcelanato",
+    "unit": "ml",
+    "csi_div": "Div. 09",
+    "csi_section": "09 30 00",
+    "items": [
+      {
+        "code": "MAT-09-30-00-11",
+        "name": "Huellas y Contrahuellas Escalera en Porcelanato. Super White. L=1.20mt.",
+        "unit": "Ud",
+        "qty": 0.85,
+        "price": 1645.47,
+        "subtotal": 1398.65
+      },
+      {
+        "code": "MAT-09-30-00-01",
+        "name": "Pegamento Gris. Fdas. 22.70 kg o 50.00 lbs. Pega forte, Pegacol, Pegafull",
+        "unit": "Fdas",
+        "qty": 0.25,
+        "price": 207.91,
+        "subtotal": 51.98
+      },
+      {
+        "code": "MAT-09-30-00-04",
+        "name": "Derretido. Pegaforte 2301. Blanco. 25 Lbs",
+        "unit": "Fdas",
+        "qty": 0.04,
+        "price": 421.61,
+        "subtotal": 16.86
+      },
+      {
+        "code": "MO-09-30-00-08",
+        "name": "Escalones revestidos de cer醡ica. incluyendo huella y contrahuella",
+        "unit": "m",
+        "qty": 1.0,
+        "price": 450.0,
+        "subtotal": 450.0
+      }
+    ],
+    "direct_cost": 1917.49
+  },
+  "APU-09-30-00-05": {
+    "code": "APU-09-30-00-05",
+    "name": "Revestimiento en cerámica (baños, cocinas, lavado y basura)",
+    "unit": "m²",
+    "csi_div": "Div. 09",
+    "csi_section": "09 30 00",
+    "items": [
+      {
+        "code": "MAT-09-30-00-12",
+        "name": "Ceramica. 30 x 60 cm.",
+        "unit": "m2",
+        "qty": 1.08,
+        "price": 750.0,
+        "subtotal": 810.0
+      },
+      {
+        "code": "MAT-09-30-00-01",
+        "name": "Pegamento Gris. Fdas. 22.70 kg o 50.00 lbs. Pega forte, Pegacol, Pegafull",
+        "unit": "Fdas",
+        "qty": 0.3,
+        "price": 207.91,
+        "subtotal": 62.37
+      },
+      {
+        "code": "MAT-09-30-00-04",
+        "name": "Derretido. Pegaforte 2301. Blanco. 25 Lbs",
+        "unit": "Fdas",
+        "qty": 0.05,
+        "price": 421.61,
+        "subtotal": 21.08
+      },
+      {
+        "code": "MAT-09-30-00-10",
+        "name": "Separadores de Pisos. 2.00mm. 300ud/fda. Cortag",
+        "unit": "Fda",
+        "qty": 0.05,
+        "price": 146.61,
+        "subtotal": 7.33
+      },
+      {
+        "code": "MO-09-30-00-10",
+        "name": "Colocació en paredes de losetas de cer醡ica de 30 x 60cms.",
+        "unit": "m2",
+        "qty": 1.0,
+        "price": 600.0,
+        "subtotal": 600.0
+      }
+    ],
+    "direct_cost": 1500.78
+  },
+  "APU-09-51-00-01": {
+    "code": "APU-09-51-00-01",
+    "name": "Plafón PVC machiembrado baños, lavado y servicio",
+    "unit": "m²",
+    "csi_div": "Div. 09",
+    "csi_section": "09 51 00",
+    "items": [
+      {
+        "code": "MAT-09-22-00-01",
+        "name": "Plafon PVC. 25cm x 19'. Machiembrado",
+        "unit": "Ud",
+        "qty": 0.78,
+        "price": 404.45,
+        "subtotal": 315.47
+      },
+      {
+        "code": "MAT-09-22-00-02",
+        "name": "Angular 10'. Top",
+        "unit": "Ud",
+        "qty": 0.45,
+        "price": 74.6,
+        "subtotal": 33.57
+      },
+      {
+        "code": "MAT-09-22-00-03",
+        "name": "Angular Tipo F. 10'",
+        "unit": "Ud",
+        "qty": 0.4,
+        "price": 157.66,
+        "subtotal": 63.06
+      },
+      {
+        "code": "MAT-09-22-00-04",
+        "name": "Pin tipo L 1-1/4\"",
+        "unit": "Ud",
+        "qty": 2.0,
+        "price": 10.07,
+        "subtotal": 20.14
+      },
+      {
+        "code": "MAT-09-22-00-05",
+        "name": "Fulminante Cal. 22",
+        "unit": "Ud",
+        "qty": 2.0,
+        "price": 5.28,
+        "subtotal": 10.56
+      },
+      {
+        "code": "MO-09-22-00-01",
+        "name": "Estructurado e Instalación de Plafon PVC. 25cm x 19'. Machiembrado",
+        "unit": "m2",
+        "qty": 1.0,
+        "price": 400.0,
+        "subtotal": 400.0
+      }
+    ],
+    "direct_cost": 842.8
+  },
+  "APU-09-91-00-01": {
+    "code": "APU-09-91-00-01",
+    "name": "Primer y pintura acrílica en muros exteriores",
+    "unit": "m²",
+    "csi_div": "Div. 09",
+    "csi_section": "09 91 00",
+    "items": [
+      {
+        "code": "MAT-09-91-00-22",
+        "name": "Primer Tropical Contractor. Cubeta. 5.00gls",
+        "unit": "Cubeta",
+        "qty": 0.015,
+        "price": 2747.3,
+        "subtotal": 41.21
+      },
+      {
+        "code": "MAT-09-91-00-25",
+        "name": "Pintura Acrílica. Plus. Cubeta 5.00gls. Para Exterior",
+        "unit": "Cubeta",
+        "qty": 0.028,
+        "price": 4882.55,
+        "subtotal": 136.71
+      },
+      {
+        "code": "MAT-09-91-00-08",
+        "name": "Piedra para Pintor. 2\" x 2\" x 4\". No. 36",
+        "unit": "Ud",
+        "qty": 0.05,
+        "price": 66.95,
+        "subtotal": 3.35
+      },
+      {
+        "code": "MAT-09-91-00-15",
+        "name": "Rolo o Mota Pelo Sintetico 9\" x 5/16\". Atlas o Roma. Antigota",
+        "unit": "Ud",
+        "qty": 0.05,
+        "price": 61.86,
+        "subtotal": 3.09
+      },
+      {
+        "code": "MO-09-91-00-04",
+        "name": "Pintura Exterior. (Piedra, 1 Mano (Base) y 2 Mano de Pintura)",
+        "unit": "m2",
+        "qty": 1.0,
+        "price": 145.0,
+        "subtotal": 145.0
+      }
+    ],
+    "direct_cost": 329.36
+  },
+  "APU-09-91-00-02": {
+    "code": "APU-09-91-00-02",
+    "name": "Pintura en muros interiores, vigas, vuelos y techos yeso",
+    "unit": "m²",
+    "csi_div": "Div. 09",
+    "csi_section": "09 91 00",
+    "items": [
+      {
+        "code": "MAT-09-91-00-22",
+        "name": "Primer Tropical Contractor. Cubeta. 5.00gls",
+        "unit": "Cubeta",
+        "qty": 0.012,
+        "price": 2747.3,
+        "subtotal": 32.97
+      },
+      {
+        "code": "MAT-09-91-00-24",
+        "name": "Pintura Acrílica. Plus. Cubeta 5.00gls. Para Interior",
+        "unit": "Cubeta",
+        "qty": 0.025,
+        "price": 2887.77,
+        "subtotal": 72.19
+      },
+      {
+        "code": "MAT-09-91-00-08",
+        "name": "Piedra para Pintor. 2\" x 2\" x 4\". No. 36",
+        "unit": "Ud",
+        "qty": 0.05,
+        "price": 66.95,
+        "subtotal": 3.35
+      },
+      {
+        "code": "MAT-09-91-00-15",
+        "name": "Rolo o Mota Pelo Sintetico 9\" x 5/16\". Atlas o Roma. Antigota",
+        "unit": "Ud",
+        "qty": 0.05,
+        "price": 61.86,
+        "subtotal": 3.09
+      },
+      {
+        "code": "MO-09-91-00-05",
+        "name": "Pintura interior. (Piedra, Masilla, Lijado , 1 mano (Base), y 2 Manos de Pintura)",
+        "unit": "m2",
+        "qty": 1.0,
+        "price": 87.0,
+        "subtotal": 87.0
+      }
+    ],
+    "direct_cost": 198.6
+  },
+  "APU-12-35-00-01": {
+    "code": "APU-12-35-00-01",
+    "name": "Gabinetes de piso y pared en melamina 5/8\" (12 aptos)",
+    "unit": "pi",
+    "csi_div": "Div. 12",
+    "csi_section": "12 35 00",
+    "items": [
+      {
+        "code": "MAT-12-36-00-10",
+        "name": "Gabinetes de Piso Modulares Melamina 5/8\" (prorrateo m → pi)",
+        "unit": "m",
+        "qty": 0.305,
+        "price": 10931.79,
+        "subtotal": 3334.2
+      },
+      {
+        "code": "MAT-12-36-00-11",
+        "name": "Gabinetes de Pared Modulares Melamina 5/8\" (prorrateo m → pi)",
+        "unit": "m",
+        "qty": 0.305,
+        "price": 10912.77,
+        "subtotal": 3328.39
+      },
+      {
+        "code": "MO-12-35-00-01",
+        "name": "Armado e Instalación de Gabinete de Cocina (prorrateo ml → pi)",
+        "unit": "ml",
+        "qty": 0.305,
+        "price": 1850.0,
+        "subtotal": 564.25
+      }
+    ],
+    "direct_cost": 7226.84
+  },
+  "APU-12-35-00-02": {
+    "code": "APU-12-35-00-02",
+    "name": "Meseta y zócalos de granito blanco cristal",
+    "unit": "m²",
+    "csi_div": "Div. 12",
+    "csi_section": "12 35 00",
+    "items": [
+      {
+        "code": "MAT-12-36-00-13",
+        "name": "Topes de Granito Blanco Dallas 20 mm (desp. y zócalos 10 cm)",
+        "unit": "m2",
+        "qty": 1.1,
+        "price": 5897.77,
+        "subtotal": 6487.55
+      },
+      {
+        "code": "MO-12-36-00-01",
+        "name": "Corte, Pulido de Borde y Colocación de Tope Granito (eq. A=0.60 m → ml/m²)",
+        "unit": "ml",
+        "qty": 1.67,
+        "price": 1450.0,
+        "subtotal": 2421.5
+      }
+    ],
+    "direct_cost": 8909.05
+  },
+  "APU-22-11-00-01": {
+    "code": "APU-22-11-00-01",
+    "name": "Red de agua potable fría PPR (50/32/25/20 mm)",
+    "unit": "m",
+    "csi_div": "Div. 22",
+    "csi_section": "22 11 00",
+    "items": [
+      {
+        "code": "MAT-22-11-00-002",
+        "name": "Tubería PPR PN20 50 mm x 4.00 m (prorrateo troncal)",
+        "unit": "Ud",
+        "qty": 0.06,
+        "price": 967.67,
+        "subtotal": 58.06
+      },
+      {
+        "code": "MAT-22-11-00-003",
+        "name": "Tubería PPR PN20 32 mm x 4.00 m (prorrateo montante)",
+        "unit": "Ud",
+        "qty": 0.08,
+        "price": 405.44,
+        "subtotal": 32.44
+      },
+      {
+        "code": "MAT-22-11-00-004",
+        "name": "Tubería PPR PN20 25 mm x 4.00 m (ramales)",
+        "unit": "Ud",
+        "qty": 0.12,
+        "price": 251.91,
+        "subtotal": 30.23
+      },
+      {
+        "code": "MAT-22-11-00-005",
+        "name": "Tubería PPR PN20 20 mm x 4.00 m (derivaciones)",
+        "unit": "Ud",
+        "qty": 0.1,
+        "price": 169.15,
+        "subtotal": 16.92
+      },
+      {
+        "code": "MAT-22-11-00-020",
+        "name": "Codo PPR 32 mm x 90° (misceláneo codos/tees)",
+        "unit": "Ud",
+        "qty": 0.4,
+        "price": 18.16,
+        "subtotal": 7.26
+      },
+      {
+        "code": "MAT-22-11-00-019",
+        "name": "Codo PPR 25 mm x 90° (misceláneo codos/tees)",
+        "unit": "Ud",
+        "qty": 0.6,
+        "price": 17.41,
+        "subtotal": 10.45
+      },
+      {
+        "code": "MAT-22-11-00-010",
+        "name": "Adaptador macho PPR 25 mm x 3/4\"",
+        "unit": "Ud",
+        "qty": 0.25,
+        "price": 65.21,
+        "subtotal": 16.3
+      },
+      {
+        "code": "MAT-22-11-00-043",
+        "name": "Tee PPR 25 mm",
+        "unit": "Ud",
+        "qty": 0.35,
+        "price": 10.39,
+        "subtotal": 3.64
+      },
+      {
+        "code": "MO-22-11-00-03",
+        "name": "Arrastre de tuberías 1/2\"-1\"",
+        "unit": "m",
+        "qty": 1.0,
+        "price": 75.0,
+        "subtotal": 75.0
+      },
+      {
+        "code": "MO-22-11-00-01",
+        "name": "Prorrateo salidas de agua potable por aparato",
+        "unit": "Ud",
+        "qty": 0.4,
+        "price": 750.0,
+        "subtotal": 300.0
+      }
+    ],
+    "direct_cost": 550.3
+  },
+  "APU-22-11-00-02": {
+    "code": "APU-22-11-00-02",
+    "name": "Red de agua caliente PPR (25/20 mm)",
+    "unit": "m",
+    "csi_div": "Div. 22",
+    "csi_section": "22 11 00",
+    "items": [
+      {
+        "code": "MAT-22-11-00-004",
+        "name": "Tubería PPR PN20 25 mm x 4.00 m (desp. 6%)",
+        "unit": "Ud",
+        "qty": 0.16,
+        "price": 251.91,
+        "subtotal": 40.31
+      },
+      {
+        "code": "MAT-22-11-00-005",
+        "name": "Tubería PPR PN20 20 mm x 4.00 m (desp. 6%)",
+        "unit": "Ud",
+        "qty": 0.14,
+        "price": 169.15,
+        "subtotal": 23.68
+      },
+      {
+        "code": "MAT-22-11-00-019",
+        "name": "Codo PPR 25 mm x 90°",
+        "unit": "Ud",
+        "qty": 0.7,
+        "price": 17.41,
+        "subtotal": 12.19
+      },
+      {
+        "code": "MAT-22-11-00-018",
+        "name": "Codo PPR 20 mm x 90°",
+        "unit": "Ud",
+        "qty": 0.8,
+        "price": 5.14,
+        "subtotal": 4.11
+      },
+      {
+        "code": "MAT-22-11-00-042",
+        "name": "Tee PPR 20 mm",
+        "unit": "Ud",
+        "qty": 0.4,
+        "price": 7.03,
+        "subtotal": 2.81
+      },
+      {
+        "code": "MAT-22-11-00-012",
+        "name": "Adaptador macho PPR 20 mm x 1/2\"",
+        "unit": "Ud",
+        "qty": 0.3,
+        "price": 54.26,
+        "subtotal": 16.28
+      },
+      {
+        "code": "MO-22-11-00-03",
+        "name": "Arrastre de tuberías 1/2\"-1\"",
+        "unit": "m",
+        "qty": 1.0,
+        "price": 75.0,
+        "subtotal": 75.0
+      },
+      {
+        "code": "MO-22-11-00-01",
+        "name": "Prorrateo salidas de agua caliente por aparato",
+        "unit": "Ud",
+        "qty": 0.5,
+        "price": 750.0,
+        "subtotal": 375.0
+      }
+    ],
+    "direct_cost": 549.38
+  },
+  "APU-22-11-00-03": {
+    "code": "APU-22-11-00-03",
+    "name": "Sistema de gas (tubería PVC camisa + manguera PE)",
+    "unit": "m",
+    "csi_div": "Div. 22",
+    "csi_section": "22 11 00",
+    "items": [
+      {
+        "code": "MAT-22-11-00-052",
+        "name": "Tubería PVC SCH-40 1\" x 19' (camisa protectora)",
+        "unit": "Ud",
+        "qty": 0.18,
+        "price": 304.84,
+        "subtotal": 54.87
+      },
+      {
+        "code": "MAT-22-11-00-117",
+        "name": "Manguera de polietileno 15 mm (3.28 pi/m + 5% desp.)",
+        "unit": "Pie",
+        "qty": 3.45,
+        "price": 12.9,
+        "subtotal": 44.51
+      },
+      {
+        "code": "MAT-22-11-00-065",
+        "name": "Codo PVC 1\" x 90° presión",
+        "unit": "Ud",
+        "qty": 0.5,
+        "price": 17.46,
+        "subtotal": 8.73
+      },
+      {
+        "code": "MAT-22-11-00-124",
+        "name": "Prorrateo central de bronce 2 salidas 15 mm c/ llave",
+        "unit": "Ud",
+        "qty": 0.08,
+        "price": 814.09,
+        "subtotal": 65.13
+      },
+      {
+        "code": "MO-22-11-00-03",
+        "name": "Tendido/arrastre de camisa y manguera gas",
+        "unit": "m",
+        "qty": 1.0,
+        "price": 75.0,
+        "subtotal": 75.0
+      },
+      {
+        "code": "MO-22-11-00-01",
+        "name": "Prorrateo salidas/conexiones gas",
+        "unit": "Ud",
+        "qty": 0.15,
+        "price": 750.0,
+        "subtotal": 112.5
+      }
+    ],
+    "direct_cost": 360.74
+  },
+  "APU-22-13-00-01": {
+    "code": "APU-22-13-00-01",
+    "name": "Red sanitaria y pluvial PVC SDR-41 (6\", 4\", 3\", 2\")",
+    "unit": "m",
+    "csi_div": "Div. 22",
+    "csi_section": "22 13 00",
+    "items": [
+      {
+        "code": "MAT-22-11-00-079",
+        "name": "Tubería PVC SDR-41 6\" x 19' (5.79 m) c/ campana",
+        "unit": "Ud",
+        "qty": 0.04,
+        "price": 2328.74,
+        "subtotal": 93.15
+      },
+      {
+        "code": "MAT-22-11-00-080",
+        "name": "Tubería PVC SDR-41 4\" x 19' c/ campana",
+        "unit": "Ud",
+        "qty": 0.08,
+        "price": 901.82,
+        "subtotal": 72.15
+      },
+      {
+        "code": "MAT-22-11-00-081",
+        "name": "Tubería PVC SDR-41 3\" x 19' c/ campana",
+        "unit": "Ud",
+        "qty": 0.06,
+        "price": 543.95,
+        "subtotal": 32.64
+      },
+      {
+        "code": "MAT-22-11-00-082",
+        "name": "Tubería PVC SDR-41 2\" x 19' c/ campana",
+        "unit": "Ud",
+        "qty": 0.06,
+        "price": 307.92,
+        "subtotal": 18.48
+      },
+      {
+        "code": "MAT-22-11-00-01",
+        "name": "Accesorios PVC (codos, tees, yees, pegamento y limpiador)",
+        "unit": "gl",
+        "qty": 0.35,
+        "price": 650.0,
+        "subtotal": 227.5
+      },
+      {
+        "code": "MO-22-13-00-07",
+        "name": "Arrastre de tuberías sanitarias 3\"-4\" PVC",
+        "unit": "m",
+        "qty": 1.0,
+        "price": 150.0,
+        "subtotal": 150.0
+      },
+      {
+        "code": "MO-22-13-00-01",
+        "name": "Prorrateo salidas de drenaje por aparato",
+        "unit": "Ud",
+        "qty": 0.4,
+        "price": 1000.0,
+        "subtotal": 400.0
+      }
+    ],
+    "direct_cost": 993.92
+  },
+  "APU-22-13-00-02": {
+    "code": "APU-22-13-00-02",
+    "name": "Cisterna 7.00x4.90x4.40 m, bomba 3HP y tanque 120 gls",
+    "unit": "ud",
+    "csi_div": "Div. 22",
+    "csi_section": "22 13 00",
+    "items": [
+      {
+        "code": "MAT-03-31-00-02",
+        "name": "Hormigón f'c 210 kg/cm² (losa fondo, muros y tapa cisterna)",
+        "unit": "m3",
+        "qty": 26.0,
+        "price": 7312.93,
+        "subtotal": 190136.18
+      },
+      {
+        "code": "MAT-03-20-00-02",
+        "name": "Varilla Grado 60 1/2\"",
+        "unit": "qq",
+        "qty": 38.0,
+        "price": 2601.25,
+        "subtotal": 98847.5
+      },
+      {
+        "code": "MAT-03-20-00-01",
+        "name": "Varilla Grado 60 3/8\"",
+        "unit": "qq",
+        "qty": 22.0,
+        "price": 2637.76,
+        "subtotal": 58030.72
+      },
+      {
+        "code": "MAT-03-20-00-07",
+        "name": "Alambre galvanizado cal. #16",
+        "unit": "lb",
+        "qty": 90.0,
+        "price": 43.94,
+        "subtotal": 3954.6
+      },
+      {
+        "code": "MAT-03-30-00-17",
+        "name": "Madera, puntales y clavos p/ encofrado",
+        "unit": "p2",
+        "qty": 450.0,
+        "price": 88.0,
+        "subtotal": 39600.0
+      },
+      {
+        "code": "MAT-07-14-00-01",
+        "name": "Mortero impermeabilizante cementicio interior",
+        "unit": "Cubeta",
+        "qty": 22.0,
+        "price": 2854.46,
+        "subtotal": 62798.12
+      },
+      {
+        "code": "MAT-22-11-00-180",
+        "name": "Electrobomba sumergible 3HP 230V 1F",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 37700.67,
+        "subtotal": 37700.67
+      },
+      {
+        "code": "MAT-22-11-00-181",
+        "name": "Casco para motor electrobomba 3HP",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 6158.5,
+        "subtotal": 6158.5
+      },
+      {
+        "code": "MAT-22-11-00-186",
+        "name": "Tanque metálico presurizado 120 gls 125 PSI",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 60042.05,
+        "subtotal": 60042.05
+      },
+      {
+        "code": "MO-03-30-00-03",
+        "name": "Encofrado y desencofrado madera",
+        "unit": "m²",
+        "qty": 120.0,
+        "price": 390.0,
+        "subtotal": 46800.0
+      },
+      {
+        "code": "MO-03-20-00-19",
+        "name": "Colocación de acero general",
+        "unit": "qq",
+        "qty": 60.0,
+        "price": 400.0,
+        "subtotal": 24000.0
+      },
+      {
+        "code": "MO-22-11-00-05",
+        "name": "Instalación bomba 3HP",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 6500.0,
+        "subtotal": 6500.0
+      },
+      {
+        "code": "MO-22-11-00-06",
+        "name": "Instalación tanque presurizado",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 5000.0,
+        "subtotal": 5000.0
+      }
+    ],
+    "direct_cost": 639568.34
+  },
+  "APU-22-13-00-03": {
+    "code": "APU-22-13-00-03",
+    "name": "Séptico 8.30x1.95x2.40 m, pozos, registros y trampas de grasa",
+    "unit": "ud",
+    "csi_div": "Div. 22",
+    "csi_section": "22 13 00",
+    "items": [
+      {
+        "code": "MAT-03-31-00-02",
+        "name": "Hormigón f'c 210 kg/cm² (losa, tapa y elementos séptico)",
+        "unit": "m3",
+        "qty": 14.0,
+        "price": 7312.93,
+        "subtotal": 102381.02
+      },
+      {
+        "code": "MAT-04-22-00-02",
+        "name": "Bloque de hormigón 6\" (muros cámara séptica y registros)",
+        "unit": "Ud",
+        "qty": 520.0,
+        "price": 38.22,
+        "subtotal": 19874.4
+      },
+      {
+        "code": "MAT-03-20-00-02",
+        "name": "Varilla Grado 60 1/2\"",
+        "unit": "qq",
+        "qty": 18.0,
+        "price": 2601.25,
+        "subtotal": 46822.5
+      },
+      {
+        "code": "MAT-03-20-00-01",
+        "name": "Varilla Grado 60 3/8\"",
+        "unit": "qq",
+        "qty": 12.0,
+        "price": 2637.76,
+        "subtotal": 31653.12
+      },
+      {
+        "code": "MAT-03-30-00-01",
+        "name": "Cemento Gris Tipo I (mortero y pañete)",
+        "unit": "Fdas",
+        "qty": 55.0,
+        "price": 411.78,
+        "subtotal": 22647.9
+      },
+      {
+        "code": "MAT-03-30-00-09",
+        "name": "Arena triturada lavada",
+        "unit": "m3",
+        "qty": 6.0,
+        "price": 2250.0,
+        "subtotal": 13500.0
+      },
+      {
+        "code": "MAT-22-11-00-187",
+        "name": "Perforación pozo filtrante D10\" encamisado D8\"",
+        "unit": "Pies",
+        "qty": 200.0,
+        "price": 294.74,
+        "subtotal": 58948.0
+      },
+      {
+        "code": "MAT-22-11-00-208",
+        "name": "Registro liviano parqueos y acera 24\"x19.50\"",
+        "unit": "Ud",
+        "qty": 4.0,
+        "price": 5650.0,
+        "subtotal": 22600.0
+      },
+      {
+        "code": "MAT-22-11-00-209",
+        "name": "Registro sencillo para pozo filtrante 12\"",
+        "unit": "Ud",
+        "qty": 4.0,
+        "price": 2500.0,
+        "subtotal": 10000.0
+      },
+      {
+        "code": "MO-04-22-00-03",
+        "name": "Pegado bloques 6\" séptico",
+        "unit": "Ud",
+        "qty": 520.0,
+        "price": 28.0,
+        "subtotal": 14560.0
+      },
+      {
+        "code": "MO-03-20-00-19",
+        "name": "Colocación acero general",
+        "unit": "qq",
+        "qty": 30.0,
+        "price": 400.0,
+        "subtotal": 12000.0
+      },
+      {
+        "code": "MO-03-30-00-03",
+        "name": "Encofrado y desencofrado tapa/muros",
+        "unit": "m²",
+        "qty": 65.0,
+        "price": 390.0,
+        "subtotal": 25350.0
+      }
+    ],
+    "direct_cost": 380336.94
+  },
+  "APU-22-42-00-01": {
+    "code": "APU-22-42-00-01",
+    "name": "Inodoros Corona (12 principal + 16 secundario)",
+    "unit": "ud",
+    "csi_div": "Div. 22",
+    "csi_section": "22 42 00",
+    "items": [
+      {
+        "code": "MAT-22-11-00-134",
+        "name": "Inodoro Corona Manantial Pro Push c/ tapa (12/28)",
+        "unit": "Ud",
+        "qty": 0.43,
+        "price": 4451.0,
+        "subtotal": 1913.93
+      },
+      {
+        "code": "MAT-22-11-00-135",
+        "name": "Inodoro Corona Laguna c/ tapa (16/28)",
+        "unit": "Ud",
+        "qty": 0.57,
+        "price": 4002.0,
+        "subtotal": 2281.14
+      },
+      {
+        "code": "MAT-22-11-00-159",
+        "name": "Llave angular 1/2\" x 3/8\"",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 233.05,
+        "subtotal": 233.05
+      },
+      {
+        "code": "MAT-22-11-00-164",
+        "name": "Manguera flexible nylon 3/8\" x 7/8\" x 20\"",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 144.07,
+        "subtotal": 144.07
+      },
+      {
+        "code": "MAT-22-11-00-161",
+        "name": "Junta de cera para inodoro c/ guía",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 100.85,
+        "subtotal": 100.85
+      },
+      {
+        "code": "MAT-22-11-00-162",
+        "name": "Tornillos p/ fijar inodoro a piso",
+        "unit": "Par",
+        "qty": 1.0,
+        "price": 29.66,
+        "subtotal": 29.66
+      },
+      {
+        "code": "MAT-22-11-00-163",
+        "name": "Arandela PVC 4\" x 3\"",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 59.8,
+        "subtotal": 59.8
+      },
+      {
+        "code": "MO-22-41-00-03",
+        "name": "Instalación de inodoro",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 1500.0,
+        "subtotal": 1500.0
+      }
+    ],
+    "direct_cost": 6262.5
+  },
+  "APU-22-42-00-02": {
+    "code": "APU-22-42-00-02",
+    "name": "Lavamanos c/ mueble melamina hidrófuga y espejo",
+    "unit": "ud",
+    "csi_div": "Div. 22",
+    "csi_section": "22 42 00",
+    "items": [
+      {
+        "code": "MAT-22-11-00-145",
+        "name": "Mueble lavamanos melamina hidrófuga 60x50 cm + espejo (12/28)",
+        "unit": "Ud",
+        "qty": 0.43,
+        "price": 7147.27,
+        "subtotal": 3073.33
+      },
+      {
+        "code": "MAT-22-11-00-146",
+        "name": "Mueble lavamanos melamina hidrófuga 50x40 cm + espejo (16/28)",
+        "unit": "Ud",
+        "qty": 0.57,
+        "price": 7075.46,
+        "subtotal": 4033.01
+      },
+      {
+        "code": "MAT-22-11-00-150",
+        "name": "Mezcladora monomando lavamanos",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 1331.23,
+        "subtotal": 1331.23
+      },
+      {
+        "code": "MAT-22-11-00-153",
+        "name": "Manguera flexible nylon 1/2\" x 3/8\" x 16\"",
+        "unit": "Ud",
+        "qty": 2.0,
+        "price": 152.54,
+        "subtotal": 305.08
+      },
+      {
+        "code": "MAT-22-11-00-159",
+        "name": "Llave angular 1/2\" x 3/8\"",
+        "unit": "Ud",
+        "qty": 2.0,
+        "price": 233.05,
+        "subtotal": 466.1
+      },
+      {
+        "code": "MAT-22-11-00-154",
+        "name": "Boquilla lavamanos 1-1/4\" x 5\" metal",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 275.42,
+        "subtotal": 275.42
+      },
+      {
+        "code": "MAT-22-11-00-157",
+        "name": "Sifón lavamanos sencillo 1-1/2\"",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 127.12,
+        "subtotal": 127.12
+      },
+      {
+        "code": "MO-22-41-00-08",
+        "name": "Instalación mueble melamina con lavamanos integrado",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 1500.0,
+        "subtotal": 1500.0
+      },
+      {
+        "code": "MO-22-41-00-09",
+        "name": "Instalación mezcladora lavamanos",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 500.0,
+        "subtotal": 500.0
+      }
+    ],
+    "direct_cost": 11611.29
+  },
+  "APU-22-42-00-03": {
+    "code": "APU-22-42-00-03",
+    "name": "Fregaderos inox 2 bocas + lavaderos plásticos",
+    "unit": "ud",
+    "csi_div": "Div. 22",
+    "csi_section": "22 42 00",
+    "items": [
+      {
+        "code": "MAT-22-11-00-139",
+        "name": "Fregadero inoxidable Ares 80x51 cm 2 bocas (12/24)",
+        "unit": "Ud",
+        "qty": 0.5,
+        "price": 4097.34,
+        "subtotal": 2048.67
+      },
+      {
+        "code": "MAT-22-11-00-140",
+        "name": "Lavadero plástico c/ pata metal 58x43x81 cm (12/24)",
+        "unit": "Ud",
+        "qty": 0.5,
+        "price": 3189.83,
+        "subtotal": 1594.91
+      },
+      {
+        "code": "MAT-22-11-00-152",
+        "name": "Mezcladora fregadero monomando (12/24)",
+        "unit": "Ud",
+        "qty": 0.5,
+        "price": 1382.76,
+        "subtotal": 691.38
+      },
+      {
+        "code": "MAT-22-11-00-165",
+        "name": "Boquilla y canasta p/ fregadero",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 95.0,
+        "subtotal": 95.0
+      },
+      {
+        "code": "MAT-22-11-00-166",
+        "name": "Sifón doble fregadero PVC 1-1/2\"",
+        "unit": "Ud",
+        "qty": 0.5,
+        "price": 182.2,
+        "subtotal": 91.1
+      },
+      {
+        "code": "MAT-22-11-00-160",
+        "name": "Boquilla lavadero 1-1/2\"",
+        "unit": "Ud",
+        "qty": 0.5,
+        "price": 72.03,
+        "subtotal": 36.02
+      },
+      {
+        "code": "MAT-22-11-00-159",
+        "name": "Llave angular 1/2\" x 3/8\"",
+        "unit": "Ud",
+        "qty": 1.5,
+        "price": 233.05,
+        "subtotal": 349.58
+      },
+      {
+        "code": "MAT-22-11-00-153",
+        "name": "Manguera flexible nylon 1/2\" x 3/8\" x 16\"",
+        "unit": "Ud",
+        "qty": 1.5,
+        "price": 152.54,
+        "subtotal": 228.81
+      },
+      {
+        "code": "MO-22-41-00-05",
+        "name": "Instalación de fregadero",
+        "unit": "Ud",
+        "qty": 0.5,
+        "price": 1000.0,
+        "subtotal": 500.0
+      },
+      {
+        "code": "MO-22-41-00-06",
+        "name": "Instalación de lavadero plástico",
+        "unit": "Ud",
+        "qty": 0.5,
+        "price": 800.0,
+        "subtotal": 400.0
+      },
+      {
+        "code": "MO-22-41-00-11",
+        "name": "Instalación mezcladora de fregadero",
+        "unit": "Ud",
+        "qty": 0.5,
+        "price": 500.0,
+        "subtotal": 250.0
+      }
+    ],
+    "direct_cost": 6285.47
+  },
+  "APU-22-42-00-04": {
+    "code": "APU-22-42-00-04",
+    "name": "Mamparas de vidrio templado 3/8\" (28 baños)",
+    "unit": "ud",
+    "csi_div": "Div. 22",
+    "csi_section": "22 42 00",
+    "items": [
+      {
+        "code": "MAT-22-11-00-179",
+        "name": "Mampara vidrio templado 0.80x1.90 m 3/8\" borde negro",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 6507.64,
+        "subtotal": 6507.64
+      },
+      {
+        "code": "MO-22-11-00-08",
+        "name": "Instalación de mampara",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 1500.0,
+        "subtotal": 1500.0
+      }
+    ],
+    "direct_cost": 8007.64
+  },
+  "APU-22-42-00-05": {
+    "code": "APU-22-42-00-05",
+    "name": "Calentadores eléctricos 8 gls 110V (12 aptos)",
+    "unit": "ud",
+    "csi_div": "Div. 22",
+    "csi_section": "22 42 00",
+    "items": [
+      {
+        "code": "MAT-22-11-00-193",
+        "name": "Calentador eléctrico 8 gls tanque fibra de vidrio 110V",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 4778.74,
+        "subtotal": 4778.74
+      },
+      {
+        "code": "MAT-22-11-00-194",
+        "name": "Válvula de calentador 1/2\" temperatura-presión",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 255.09,
+        "subtotal": 255.09
+      },
+      {
+        "code": "MAT-22-11-00-195",
+        "name": "Manguera Coflex inox 1/2\" x 1/2\"",
+        "unit": "Ud",
+        "qty": 2.0,
+        "price": 497.83,
+        "subtotal": 995.66
+      },
+      {
+        "code": "MO-22-11-00-07",
+        "name": "Instalación de calentador",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 1000.0,
+        "subtotal": 1000.0
+      }
+    ],
+    "direct_cost": 7029.49
+  },
+  "APU-22-42-00-06": {
+    "code": "APU-22-42-00-06",
+    "name": "Mezcladoras, llaves de chorro y accesorios de baño",
+    "unit": "ud",
+    "csi_div": "Div. 22",
+    "csi_section": "22 42 00",
+    "items": [
+      {
+        "code": "MAT-22-11-00-149",
+        "name": "Mezcladora monomando de ducha (prorrateo)",
+        "unit": "Ud",
+        "qty": 0.35,
+        "price": 1693.11,
+        "subtotal": 592.59
+      },
+      {
+        "code": "MAT-22-11-00-178",
+        "name": "Llave chorro 1/2\" bronce (prorrateo)",
+        "unit": "Ud",
+        "qty": 0.35,
+        "price": 242.58,
+        "subtotal": 84.9
+      },
+      {
+        "code": "MAT-22-11-00-144",
+        "name": "Kit accesorios baño (prorrateo)",
+        "unit": "Ud",
+        "qty": 0.3,
+        "price": 2045.29,
+        "subtotal": 613.59
+      },
+      {
+        "code": "MO-22-41-00-10",
+        "name": "Instalación mezcladora de ducha",
+        "unit": "Ud",
+        "qty": 0.35,
+        "price": 700.0,
+        "subtotal": 245.0
+      },
+      {
+        "code": "MO-22-41-00-12",
+        "name": "Colocación llave de chorro",
+        "unit": "Ud",
+        "qty": 0.35,
+        "price": 100.0,
+        "subtotal": 35.0
+      },
+      {
+        "code": "MO-22-11-00-09",
+        "name": "Colocación kit accesorios baños",
+        "unit": "Ud",
+        "qty": 0.3,
+        "price": 700.0,
+        "subtotal": 210.0
+      }
+    ],
+    "direct_cost": 1781.08
+  },
+  "APU-26-05-00-01": {
+    "code": "APU-26-05-00-01",
+    "name": "Acometida baja tensión, poste pretensado 35 pies y zanja",
+    "unit": "PA",
+    "csi_div": "Div. 26",
+    "csi_section": "26 05 00",
+    "items": [
+      {
+        "code": "MAT-26-05-00-001",
+        "name": "Poste pretensado de 35' 800 DAN",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 23350.0,
+        "subtotal": 23350.0
+      },
+      {
+        "code": "MAT-26-05-00-002",
+        "name": "Cruceta galvanizada 2\"x2\"x6'",
+        "unit": "Ud",
+        "qty": 2.0,
+        "price": 3444.44,
+        "subtotal": 6888.88
+      },
+      {
+        "code": "MAT-26-05-00-003",
+        "name": "Soporte cutout doble unidad",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 638.89,
+        "subtotal": 638.89
+      },
+      {
+        "code": "MAT-26-05-00-004",
+        "name": "Fleje galvanizado 28\"",
+        "unit": "Ud",
+        "qty": 4.0,
+        "price": 370.37,
+        "subtotal": 1481.48
+      },
+      {
+        "code": "MAT-26-05-00-005",
+        "name": "Pararrayos de 9 kV",
+        "unit": "Ud",
+        "qty": 2.0,
+        "price": 3580.24,
+        "subtotal": 7160.48
+      },
+      {
+        "code": "MAT-26-05-00-006",
+        "name": "Cut out de 200 A",
+        "unit": "Ud",
+        "qty": 2.0,
+        "price": 10022.22,
+        "subtotal": 20044.44
+      },
+      {
+        "code": "MAT-26-05-00-008",
+        "name": "Varilla de aterrizaje 5/8\" x 6'",
+        "unit": "Ud",
+        "qty": 2.0,
+        "price": 425.0,
+        "subtotal": 850.0
+      },
+      {
+        "code": "MAT-26-05-00-009",
+        "name": "Conector varilla aterrizaje",
+        "unit": "Ud",
+        "qty": 2.0,
+        "price": 108.25,
+        "subtotal": 216.5
+      },
+      {
+        "code": "MAT-26-05-00-010",
+        "name": "Alambre THW #2 desnudo",
+        "unit": "Pl",
+        "qty": 120.0,
+        "price": 123.45,
+        "subtotal": 14814.0
+      },
+      {
+        "code": "MAT-26-05-00-011",
+        "name": "Alambre AAAC #2/0",
+        "unit": "Pl",
+        "qty": 180.0,
+        "price": 246.68,
+        "subtotal": 44402.4
+      },
+      {
+        "code": "MAT-26-05-00-012",
+        "name": "Tubería IMC 3\" x 10'",
+        "unit": "Ud",
+        "qty": 2.0,
+        "price": 4982.25,
+        "subtotal": 9964.5
+      },
+      {
+        "code": "MAT-26-05-00-013",
+        "name": "Tubería PVC 3\" x 19' (zanja subterránea)",
+        "unit": "Ud",
+        "qty": 6.0,
+        "price": 1354.5,
+        "subtotal": 8127.0
+      },
+      {
+        "code": "MAT-26-05-00-014",
+        "name": "Codo PVC 3\"",
+        "unit": "Ud",
+        "qty": 4.0,
+        "price": 225.78,
+        "subtotal": 903.12
+      },
+      {
+        "code": "MAT-26-05-00-015",
+        "name": "Condulet IMC 3\"",
+        "unit": "Ud",
+        "qty": 2.0,
+        "price": 949.4,
+        "subtotal": 1898.8
+      },
+      {
+        "code": "MAT-26-05-00-016",
+        "name": "Cinta aviso de peligro",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 180.0,
+        "subtotal": 180.0
+      },
+      {
+        "code": "MO-01-20-00-06",
+        "name": "Operario electricista de primera (montaje acometida)",
+        "unit": "dia",
+        "qty": 8.0,
+        "price": 2200.0,
+        "subtotal": 17600.0
+      },
+      {
+        "code": "MO-01-20-00-03",
+        "name": "Ayudante (zanja, hincado y apoyo)",
+        "unit": "dia",
+        "qty": 12.0,
+        "price": 1200.0,
+        "subtotal": 14400.0
+      }
+    ],
+    "direct_cost": 172920.49
+  },
+  "APU-26-05-00-02": {
+    "code": "APU-26-05-00-02",
+    "name": "Alimentadores principales THHN desde portacontador",
+    "unit": "pi",
+    "csi_div": "Div. 26",
+    "csi_section": "26 05 00",
+    "items": [
+      {
+        "code": "MAT-26-05-00-035",
+        "name": "Alambre #2 THHN (prorrateo fase/neutro + 5% desp.)",
+        "unit": "Pl",
+        "qty": 1.05,
+        "price": 131.33,
+        "subtotal": 137.9
+      },
+      {
+        "code": "MAT-26-05-00-037",
+        "name": "Alambre #6 THHN (tierra física)",
+        "unit": "Pl",
+        "qty": 0.5,
+        "price": 51.53,
+        "subtotal": 25.77
+      },
+      {
+        "code": "MAT-26-05-00-044",
+        "name": "Tubería PVC SDR-26 2\" x 19' (5.79 m)",
+        "unit": "Ud",
+        "qty": 0.06,
+        "price": 533.66,
+        "subtotal": 32.02
+      },
+      {
+        "code": "MO-26-05-00-04",
+        "name": "Prorrateo canalización y tendido alimentador",
+        "unit": "Ud",
+        "qty": 0.08,
+        "price": 1100.0,
+        "subtotal": 88.0
+      }
+    ],
+    "direct_cost": 283.69
+  },
+  "APU-26-05-00-03": {
+    "code": "APU-26-05-00-03",
+    "name": "Automatización portón Motorline 800 kg y registros",
+    "unit": "PA",
+    "csi_div": "Div. 26",
+    "csi_section": "26 05 00",
+    "items": [
+      {
+        "code": "MAT-26-05-00-023",
+        "name": "Kit Motorline 800 kg (cremallera, control, fotocelda e inst.)",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 52752.28,
+        "subtotal": 52752.28
+      },
+      {
+        "code": "MAT-26-05-00-089",
+        "name": "Registro galvanizado 12\"x12\"x4\" NEMA 1",
+        "unit": "Ud",
+        "qty": 2.0,
+        "price": 227.96,
+        "subtotal": 455.92
+      },
+      {
+        "code": "MAT-26-05-00-090",
+        "name": "Registro galvanizado 10\"x10\"x4\" NEMA 1",
+        "unit": "Ud",
+        "qty": 4.0,
+        "price": 506.28,
+        "subtotal": 2025.12
+      },
+      {
+        "code": "MAT-26-05-00-046",
+        "name": "Tubería PVC SDR-26 1\" x 19'",
+        "unit": "Ud",
+        "qty": 4.0,
+        "price": 182.28,
+        "subtotal": 729.12
+      },
+      {
+        "code": "MAT-26-05-00-040",
+        "name": "Alambre #12 THHN",
+        "unit": "Pl",
+        "qty": 120.0,
+        "price": 12.35,
+        "subtotal": 1482.0
+      },
+      {
+        "code": "MO-26-05-00-13",
+        "name": "Instalación registros galvanizados",
+        "unit": "Ud",
+        "qty": 6.0,
+        "price": 180.0,
+        "subtotal": 1080.0
+      },
+      {
+        "code": "MO-01-20-00-06",
+        "name": "Operario electricista de primera (canalización y prueba)",
+        "unit": "dia",
+        "qty": 2.0,
+        "price": 2200.0,
+        "subtotal": 4400.0
+      }
+    ],
+    "direct_cost": 62924.44
+  },
+  "APU-26-12-00-01": {
+    "code": "APU-26-12-00-01",
+    "name": "Transformador poste 100 kVA + módulo portacontador 400A",
+    "unit": "ud",
+    "csi_div": "Div. 26",
+    "csi_section": "26 12 00",
+    "items": [
+      {
+        "code": "MAT-26-05-00-020",
+        "name": "Transformador tipo poste 100 kVA 7.2kV/120-240V EMTECA",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 149083.26,
+        "subtotal": 149083.26
+      },
+      {
+        "code": "MAT-26-05-00-021",
+        "name": "Módulo portacontador barra 400A 13 zócalos NEMA 3R",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 131604.66,
+        "subtotal": 131604.66
+      },
+      {
+        "code": "MAT-26-05-00-034",
+        "name": "Alambre 4/0 THHN (conexión secundaria)",
+        "unit": "Pl",
+        "qty": 45.0,
+        "price": 361.62,
+        "subtotal": 16272.9
+      },
+      {
+        "code": "MO-01-20-00-06",
+        "name": "Operario electricista de primera (montaje)",
+        "unit": "dia",
+        "qty": 5.0,
+        "price": 2200.0,
+        "subtotal": 11000.0
+      },
+      {
+        "code": "MO-01-20-00-03",
+        "name": "Ayudante (apoyo montaje y puesta a tierra)",
+        "unit": "dia",
+        "qty": 5.0,
+        "price": 1200.0,
+        "subtotal": 6000.0
+      }
+    ],
+    "direct_cost": 313960.82
+  },
+  "APU-26-24-00-01": {
+    "code": "APU-26-24-00-01",
+    "name": "Paneles de distribución 12/24 ctos (12 aptos + 1 PSG)",
+    "unit": "ud",
+    "csi_div": "Div. 26",
+    "csi_section": "26 24 00",
+    "items": [
+      {
+        "code": "MAT-26-05-00-024",
+        "name": "Panelboard 12/24 ctos 125A monofásico GE TLM1212",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 5251.31,
+        "subtotal": 5251.31
+      },
+      {
+        "code": "MAT-26-05-00-026",
+        "name": "Breaker 50A / 2 polos (principal/estufa)",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 1191.92,
+        "subtotal": 1191.92
+      },
+      {
+        "code": "MAT-26-05-00-027",
+        "name": "Breaker 40A / 2 polos",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 1236.5,
+        "subtotal": 1236.5
+      },
+      {
+        "code": "MAT-26-05-00-028",
+        "name": "Breaker 20A / 1 polo (tomas/cocina/lavado)",
+        "unit": "Ud",
+        "qty": 6.0,
+        "price": 437.16,
+        "subtotal": 2622.96
+      },
+      {
+        "code": "MAT-26-05-00-029",
+        "name": "Breaker 15A / 2 polos (A/A)",
+        "unit": "Ud",
+        "qty": 2.0,
+        "price": 1179.03,
+        "subtotal": 2358.06
+      },
+      {
+        "code": "MAT-26-05-00-030",
+        "name": "Breaker 15A / 1 polo (iluminación)",
+        "unit": "Ud",
+        "qty": 4.0,
+        "price": 449.3,
+        "subtotal": 1797.2
+      },
+      {
+        "code": "MO-26-05-00-12",
+        "name": "Instalación panel de breaker",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 2000.0,
+        "subtotal": 2000.0
+      }
+    ],
+    "direct_cost": 16457.95
+  },
+  "APU-26-27-00-01": {
+    "code": "APU-26-27-00-01",
+    "name": "Salidas cenitales e interruptores (sencillo, doble, 3W, 4W)",
+    "unit": "ud",
+    "csi_div": "Div. 26",
+    "csi_section": "26 27 00",
+    "items": [
+      {
+        "code": "MAT-26-05-00-040",
+        "name": "Alambre #12 THHN (35 pi/pto prom.)",
+        "unit": "Pl",
+        "qty": 35.0,
+        "price": 12.35,
+        "subtotal": 432.25
+      },
+      {
+        "code": "MAT-26-05-00-048",
+        "name": "Tubería PVC SDR-26 1/2\" x 19'",
+        "unit": "Ud",
+        "qty": 0.7,
+        "price": 75.54,
+        "subtotal": 52.88
+      },
+      {
+        "code": "MAT-26-05-00-085",
+        "name": "Caja octagonal 1/2\"",
+        "unit": "Ud",
+        "qty": 0.6,
+        "price": 42.0,
+        "subtotal": 25.2
+      },
+      {
+        "code": "MAT-26-05-00-087",
+        "name": "Caja rectangular 2\"x4\" 1/2\"",
+        "unit": "Ud",
+        "qty": 0.5,
+        "price": 37.24,
+        "subtotal": 18.62
+      },
+      {
+        "code": "MAT-26-05-00-072",
+        "name": "Interruptor sencillo (prorrateo)",
+        "unit": "Ud",
+        "qty": 0.5,
+        "price": 111.68,
+        "subtotal": 55.84
+      },
+      {
+        "code": "MAT-26-05-00-073",
+        "name": "Interruptor doble (prorrateo)",
+        "unit": "Ud",
+        "qty": 0.25,
+        "price": 158.71,
+        "subtotal": 39.68
+      },
+      {
+        "code": "MAT-26-05-00-074",
+        "name": "Interruptor 3 vías (prorrateo)",
+        "unit": "Ud",
+        "qty": 0.25,
+        "price": 95.47,
+        "subtotal": 23.87
+      },
+      {
+        "code": "MO-26-05-00-01",
+        "name": "Salida luces de techos/interruptor en PVC",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 700.0,
+        "subtotal": 700.0
+      }
+    ],
+    "direct_cost": 1348.34
+  },
+  "APU-26-27-00-02": {
+    "code": "APU-26-27-00-02",
+    "name": "Salidas tomacorrientes 120V, GFCI, 220V A/A, tel/cable",
+    "unit": "ud",
+    "csi_div": "Div. 26",
+    "csi_section": "26 27 00",
+    "items": [
+      {
+        "code": "MAT-26-05-00-040",
+        "name": "Alambre #12 THHN (38 pi/pto prom.)",
+        "unit": "Pl",
+        "qty": 38.0,
+        "price": 12.35,
+        "subtotal": 469.3
+      },
+      {
+        "code": "MAT-26-05-00-048",
+        "name": "Tubería PVC SDR-26 1/2\" x 19'",
+        "unit": "Ud",
+        "qty": 0.75,
+        "price": 75.54,
+        "subtotal": 56.66
+      },
+      {
+        "code": "MAT-26-05-00-087",
+        "name": "Caja rectangular 2\"x4\" 1/2\"",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 37.24,
+        "subtotal": 37.24
+      },
+      {
+        "code": "MAT-26-05-00-078",
+        "name": "Tomacorriente doble 120V (prorrateo)",
+        "unit": "Ud",
+        "qty": 0.65,
+        "price": 136.28,
+        "subtotal": 88.58
+      },
+      {
+        "code": "MAT-26-05-00-079",
+        "name": "Tomacorriente doble GFCI (prorrateo)",
+        "unit": "Ud",
+        "qty": 0.15,
+        "price": 1304.41,
+        "subtotal": 195.66
+      },
+      {
+        "code": "MAT-26-05-00-080",
+        "name": "Tomacorriente 220V A/A (prorrateo)",
+        "unit": "Ud",
+        "qty": 0.1,
+        "price": 311.27,
+        "subtotal": 31.13
+      },
+      {
+        "code": "MAT-26-05-00-081",
+        "name": "Toma teléfono/cable (prorrateo)",
+        "unit": "Ud",
+        "qty": 0.1,
+        "price": 199.82,
+        "subtotal": 19.98
+      },
+      {
+        "code": "MO-26-05-00-09",
+        "name": "Salida tomacorriente en PVC",
+        "unit": "Ud",
+        "qty": 1.0,
+        "price": 800.0,
+        "subtotal": 800.0
+      }
+    ],
+    "direct_cost": 1698.55
+  },
+  "APU-26-51-00-01": {
+    "code": "APU-26-51-00-01",
+    "name": "Luminarias LED (plafón 12W, exteriores, poste cobra 50W)",
+    "unit": "ud",
+    "csi_div": "Div. 26",
+    "csi_section": "26 51 00",
+    "items": [
+      {
+        "code": "MAT-26-05-00-096",
+        "name": "Luminaria redonda plafón 12W LED (prorrateo)",
+        "unit": "Ud",
+        "qty": 0.7,
+        "price": 246.02,
+        "subtotal": 172.21
+      },
+      {
+        "code": "MAT-26-05-00-098",
+        "name": "Luminaria exterior ovalada 8W LED (prorrateo)",
+        "unit": "Ud",
+        "qty": 0.22,
+        "price": 551.17,
+        "subtotal": 121.26
+      },
+      {
+        "code": "MAT-26-05-00-100",
+        "name": "Lámpara LED calle tipo cobra 50W c/ fotocelda (prorrateo)",
+        "unit": "Ud",
+        "qty": 0.08,
+        "price": 1690.67,
+        "subtotal": 135.25
+      },
+      {
+        "code": "MO-26-05-00-19",
+        "name": "Instalación plafón 12W LED",
+        "unit": "Ud",
+        "qty": 0.7,
+        "price": 150.0,
+        "subtotal": 105.0
+      },
+      {
+        "code": "MO-26-05-00-21",
+        "name": "Instalación luminaria exterior",
+        "unit": "Ud",
+        "qty": 0.22,
+        "price": 150.0,
+        "subtotal": 33.0
+      },
+      {
+        "code": "MO-26-05-00-17",
+        "name": "Instalación lámpara tipo cobra",
+        "unit": "Ud",
+        "qty": 0.08,
+        "price": 1000.0,
+        "subtotal": 80.0
+      }
+    ],
+    "direct_cost": 646.72
+  },
+  "APU-31-10-00-01": {
+    "code": "APU-31-10-00-01",
+    "name": "Desmonte y desbroce de terreno natural (h=0.50 m)",
+    "unit": "m³",
+    "csi_div": "Div. 31",
+    "csi_section": "31 10 00",
+    "items": [
+      {
+        "code": "EQ-31-23-00-03",
+        "name": "Excavadora 20 Ton c/ operador y combustible (rend. 25 m³/hr)",
+        "unit": "Hr",
+        "qty": 0.04,
+        "price": 4000.0,
+        "subtotal": 160.0
+      },
+      {
+        "code": "MO-01-20-00-01",
+        "name": "Trabajador no calificado (apoyo y limpieza)",
+        "unit": "dia",
+        "qty": 0.08,
+        "price": 1000.0,
+        "subtotal": 80.0
+      }
+    ],
+    "direct_cost": 240.0
+  },
+  "APU-31-23-00-01": {
+    "code": "APU-31-23-00-01",
+    "name": "Excavación de corte general (h=2.00 m)",
+    "unit": "m³",
+    "csi_div": "Div. 31",
+    "csi_section": "31 23 00",
+    "items": [
+      {
+        "code": "EQ-31-23-00-03",
+        "name": "Excavadora 20 Ton c/ operador y combustible (rend. 20 m³/hr)",
+        "unit": "Hr",
+        "qty": 0.05,
+        "price": 4000.0,
+        "subtotal": 200.0
+      },
+      {
+        "code": "MO-01-20-00-01",
+        "name": "Trabajador no calificado (perfilado y nivelación)",
+        "unit": "dia",
+        "qty": 0.1,
+        "price": 1000.0,
+        "subtotal": 100.0
+      }
+    ],
+    "direct_cost": 300.0
+  },
+  "APU-31-23-00-02": {
+    "code": "APU-31-23-00-02",
+    "name": "Excavación de zapatas aisladas, columnas y MH",
+    "unit": "m³",
+    "csi_div": "Div. 31",
+    "csi_section": "31 23 00",
+    "items": [
+      {
+        "code": "EQ-31-23-00-04",
+        "name": "Retropala 420 c/ operador y combustible (rend. 10 m³/hr)",
+        "unit": "Hr",
+        "qty": 0.1,
+        "price": 2500.0,
+        "subtotal": 250.0
+      },
+      {
+        "code": "MO-31-23-00-04",
+        "name": "Excavación manual y perfilado de fondo",
+        "unit": "m3",
+        "qty": 0.65,
+        "price": 666.67,
+        "subtotal": 433.34
+      }
+    ],
+    "direct_cost": 683.34
+  },
+  "APU-31-23-00-03": {
+    "code": "APU-31-23-00-03",
+    "name": "Excavación de zapatas de muros de bloques",
+    "unit": "m³",
+    "csi_div": "Div. 31",
+    "csi_section": "31 23 00",
+    "items": [
+      {
+        "code": "EQ-31-23-00-04",
+        "name": "Retropala 420 c/ operador y combustible (rend. 12.5 m³/hr)",
+        "unit": "Hr",
+        "qty": 0.08,
+        "price": 2500.0,
+        "subtotal": 200.0
+      },
+      {
+        "code": "MO-31-23-00-04",
+        "name": "Excavación manual y perfilado de zanja",
+        "unit": "m3",
+        "qty": 0.55,
+        "price": 666.67,
+        "subtotal": 366.67
+      }
+    ],
+    "direct_cost": 566.67
+  },
+  "APU-31-23-00-04": {
+    "code": "APU-31-23-00-04",
+    "name": "Excavación de cisterna y séptico",
+    "unit": "m³",
+    "csi_div": "Div. 31",
+    "csi_section": "31 23 00",
+    "items": [
+      {
+        "code": "EQ-31-23-00-03",
+        "name": "Excavadora 20 Ton c/ operador y combustible (rend. ~8.3 m³/hr)",
+        "unit": "Hr",
+        "qty": 0.12,
+        "price": 4000.0,
+        "subtotal": 480.0
+      },
+      {
+        "code": "MO-01-20-00-01",
+        "name": "Trabajador no calificado (perfilado vertical)",
+        "unit": "dia",
+        "qty": 0.2,
+        "price": 1000.0,
+        "subtotal": 200.0
+      }
+    ],
+    "direct_cost": 680.0
+  },
+  "APU-31-23-00-05": {
+    "code": "APU-31-23-00-05",
+    "name": "Relleno piedras (terreno inservible h=0.50 m)",
+    "unit": "m3s",
+    "csi_div": "Div. 31",
+    "csi_section": "31 23 00",
+    "items": [
+      {
+        "code": "MAT-03-30-00-15",
+        "name": "Material de Relleno Piedra de Excavación (abundamiento/compactación)",
+        "unit": "m3",
+        "qty": 1.25,
+        "price": 450.0,
+        "subtotal": 562.5
+      },
+      {
+        "code": "EQ-31-23-00-04",
+        "name": "Retropala 420 c/ operador (extendido)",
+        "unit": "Hr",
+        "qty": 0.08,
+        "price": 2500.0,
+        "subtotal": 200.0
+      },
+      {
+        "code": "EQ-31-23-00-06",
+        "name": "Rodillo compactador 2 tambores SD100",
+        "unit": "Hr",
+        "qty": 0.06,
+        "price": 3500.0,
+        "subtotal": 210.0
+      },
+      {
+        "code": "MO-01-20-00-01",
+        "name": "Trabajador no calificado (acomodo)",
+        "unit": "dia",
+        "qty": 0.12,
+        "price": 1000.0,
+        "subtotal": 120.0
+      }
+    ],
+    "direct_cost": 1092.5
+  },
+  "APU-31-23-00-06": {
+    "code": "APU-31-23-00-06",
+    "name": "Relleno de reposición suelto",
+    "unit": "m3s",
+    "csi_div": "Div. 31",
+    "csi_section": "31 23 00",
+    "items": [
+      {
+        "code": "EQ-31-23-00-04",
+        "name": "Retropala 420 c/ operador (reposición)",
+        "unit": "Hr",
+        "qty": 0.06,
+        "price": 2500.0,
+        "subtotal": 150.0
+      },
+      {
+        "code": "EQ-31-23-00-08",
+        "name": "Equipo Movimiento de Tierras / Compactación (prorrateo)",
+        "unit": "m³",
+        "qty": 0.4,
+        "price": 260.0,
+        "subtotal": 104.0
+      },
+      {
+        "code": "MO-31-23-00-05",
+        "name": "Relleno de reposición a mano material granular suelto",
+        "unit": "m3",
+        "qty": 1.0,
+        "price": 166.67,
+        "subtotal": 166.67
+      }
+    ],
+    "direct_cost": 420.67
+  },
+  "APU-31-23-00-07": {
+    "code": "APU-31-23-00-07",
+    "name": "Relleno material granular/caliche compactado (h=1.50 m)",
+    "unit": "m3s",
+    "csi_div": "Div. 31",
+    "csi_section": "31 23 00",
+    "items": [
+      {
+        "code": "MAT-03-30-00-14",
+        "name": "Material de Relleno Caliche de Mina (coef. 1.30 compactado)",
+        "unit": "m3",
+        "qty": 1.3,
+        "price": 500.0,
+        "subtotal": 650.0
+      },
+      {
+        "code": "EQ-31-23-00-04",
+        "name": "Retropala 420 c/ operador (tendido por capas)",
+        "unit": "Hr",
+        "qty": 0.08,
+        "price": 2500.0,
+        "subtotal": 200.0
+      },
+      {
+        "code": "EQ-31-23-00-06",
+        "name": "Rodillo compactador 2 tambores SD100",
+        "unit": "Hr",
+        "qty": 0.07,
+        "price": 3500.0,
+        "subtotal": 245.0
+      },
+      {
+        "code": "MO-01-20-00-01",
+        "name": "Trabajador no calificado (riego y apoyo)",
+        "unit": "dia",
+        "qty": 0.12,
+        "price": 1000.0,
+        "subtotal": 120.0
+      }
+    ],
+    "direct_cost": 1215.0
+  },
+  "APU-31-23-00-08": {
+    "code": "APU-31-23-00-08",
+    "name": "Carguío y bote de material sobrante (coef. 1.30)",
+    "unit": "m3s",
+    "csi_div": "Div. 31",
+    "csi_section": "31 23 00",
+    "items": [
+      {
+        "code": "EQ-31-23-00-01",
+        "name": "Bote de material general camiones >16 m³",
+        "unit": "m3",
+        "qty": 1.0,
+        "price": 225.0,
+        "subtotal": 225.0
+      },
+      {
+        "code": "EQ-31-23-00-04",
+        "name": "Retropala 420 c/ operador (carguío)",
+        "unit": "Hr",
+        "qty": 0.06,
+        "price": 2500.0,
+        "subtotal": 150.0
+      },
+      {
+        "code": "MO-01-20-00-01",
+        "name": "Trabajador no calificado (banderero/limpieza)",
+        "unit": "dia",
+        "qty": 0.05,
+        "price": 1000.0,
+        "subtotal": 50.0
+      }
+    ],
+    "direct_cost": 425.0
+  },
+  "APU-32-13-00-01": {
+    "code": "APU-32-13-00-01",
+    "name": "Pavimento concreto parqueos y entrada peatonal e=20 cm",
+    "unit": "m²",
+    "csi_div": "Div. 32",
+    "csi_section": "32 13 00",
+    "items": [
+      {
+        "code": "MAT-03-31-00-02",
+        "name": "Hormigón f'c 210 kg/cm² (0.20 m³ + 5% desp.)",
+        "unit": "m3",
+        "qty": 0.21,
+        "price": 7312.93,
+        "subtotal": 1535.72
+      },
+      {
+        "code": "MAT-03-20-00-08",
+        "name": "Malla electrosoldada D2.3x2.3 (solape 10%)",
+        "unit": "m²",
+        "qty": 1.1,
+        "price": 195.0,
+        "subtotal": 214.5
+      },
+      {
+        "code": "MAT-03-31-00-03",
+        "name": "Cargo por servicio bombeo < 21 m³",
+        "unit": "m3",
+        "qty": 0.21,
+        "price": 550.85,
+        "subtotal": 115.68
+      },
+      {
+        "code": "MAT-03-31-00-05",
+        "name": "Servicio de colocación hormigón",
+        "unit": "m3",
+        "qty": 0.2,
+        "price": 135.0,
+        "subtotal": 27.0
+      },
+      {
+        "code": "MAT-01-50-00-44",
+        "name": "Corte de juntas de construcción y contracción @ 4.00 m",
+        "unit": "m",
+        "qty": 0.5,
+        "price": 50.0,
+        "subtotal": 25.0
+      },
+      {
+        "code": "MO-03-20-00-13",
+        "name": "Labores de mallas electrosoldadas",
+        "unit": "m2",
+        "qty": 1.0,
+        "price": 55.0,
+        "subtotal": 55.0
+      },
+      {
+        "code": "MO-09-24-00-18",
+        "name": "Piso de hormigón colocación y nivelado",
+        "unit": "m2",
+        "qty": 1.0,
+        "price": 55.0,
+        "subtotal": 55.0
+      },
+      {
+        "code": "MO-09-24-00-19",
+        "name": "Terminación piso de hormigón frotado",
+        "unit": "m2",
+        "qty": 1.0,
+        "price": 100.0,
+        "subtotal": 100.0
+      }
+    ],
+    "direct_cost": 2127.9
+  },
+  "APU-32-16-00-01": {
+    "code": "APU-32-16-00-01",
+    "name": "Aceras concreto e=10 cm c/ malla, bordillos y labios",
+    "unit": "m²",
+    "csi_div": "Div. 32",
+    "csi_section": "32 16 00",
+    "items": [
+      {
+        "code": "MAT-03-31-00-01",
+        "name": "Hormigón f'c 180 kg/cm² (0.10 m³ + 5% desp.)",
+        "unit": "m3",
+        "qty": 0.105,
+        "price": 7209.39,
+        "subtotal": 756.99
+      },
+      {
+        "code": "MAT-03-20-00-08",
+        "name": "Malla electrosoldada D2.3x2.3 (solape 10%)",
+        "unit": "m²",
+        "qty": 1.1,
+        "price": 195.0,
+        "subtotal": 214.5
+      },
+      {
+        "code": "MO-03-20-00-13",
+        "name": "Labores de mallas electrosoldadas",
+        "unit": "m2",
+        "qty": 1.0,
+        "price": 55.0,
+        "subtotal": 55.0
+      },
+      {
+        "code": "MO-32-16-00-01",
+        "name": "Vaciado y terminación de acera a destajo por m²",
+        "unit": "m²",
+        "qty": 1.0,
+        "price": 295.0,
+        "subtotal": 295.0
+      }
+    ],
+    "direct_cost": 1321.49
+  },
+  "APU-32-17-00-01": {
+    "code": "APU-32-17-00-01",
+    "name": "Paragomas, líneas de división y señalización parqueos",
+    "unit": "PA",
+    "csi_div": "Div. 32",
+    "csi_section": "32 17 00",
+    "items": [
+      {
+        "code": "MAT-32-17-00-01",
+        "name": "Paragomas 6'x5\"x4.5\" en caucho c/ tornillería e instalación (2 por parqueo x 12)",
+        "unit": "Ud",
+        "qty": 24.0,
+        "price": 2000.0,
+        "subtotal": 48000.0
+      },
+      {
+        "code": "MAT-32-17-00-02",
+        "name": "Señalización y líneas de división de parqueos (10 cm)",
+        "unit": "m",
+        "qty": 180.0,
+        "price": 80.0,
+        "subtotal": 14400.0
+      }
+    ],
+    "direct_cost": 62400.0
   }
 }
