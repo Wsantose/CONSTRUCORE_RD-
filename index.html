@@ -1651,6 +1651,22 @@ function calcItemAPUBreakdown(it) {
 
 function calcItemAPUTotal(it) {
   if (!it || !it.res || !it.res.length) return (it && it.pu) ? it.pu : 0;
+    var realApu = (typeof window.getN4APU === 'function') ? window.getN4APU(it.code) : null;
+  if (realApu && Array.isArray(realApu.items) && realApu.items.length > 0) {
+    var taxRateR = getItbisRate();
+    var totalR = 0;
+    realApu.items.forEach(function (r) {
+      var rType = r.type || (String(r.code || '').indexOf('MO-') === 0 ? 'MO' : (String(r.code || '').indexOf('EQ-') === 0 ? 'EQ' : 'MAT'));
+      var qty = Number(r.qty) || 0;
+      var desp = Number(r.waste || r.desp || r.desperdicio || 0);
+      var price = Number(r.price) || 0;
+      var sub = qty * (1 + desp / 100) * price;
+      var tax = (rType === 'MAT' || rType === 'EQ') ? sub * taxRateR : 0;
+      totalR += sub + tax;
+    });
+    return totalR;
+  }
+
   var moSubtotal = 0;
   var nonHerrSum = 0;
   it.res.forEach(function(rCode) {
