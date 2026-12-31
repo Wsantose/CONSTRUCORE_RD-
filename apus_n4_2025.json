@@ -1777,9 +1777,9 @@
         "code": "MAT-07-14-00-18",
         "name": "Impermeabilizante Lona de Membrana Asfáltica Mineral. 3mm. Refuerzo 240 Gravillado. Blanco. Todo Costo",
         "unit": "m2",
-        "qty": 1.1,
+        "qty": 1.00,
         "price": 750.0,
-        "subtotal": 825.0
+        "subtotal": 750.0
       },
       {
         "code": "MAT-07-14-00-20",
