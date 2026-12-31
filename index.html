@@ -2077,6 +2077,46 @@ function renderAPUDetail() {
   var idx = parseInt(sel ? sel.value : '0', 10) || 0;
   var it = state.items[idx];
   if (!it) return;
+    var realApu = (typeof window.getN4APU === 'function') ? window.getN4APU(it.code) : null;
+    if (realApu && Array.isArray(realApu.items) && realApu.items.length > 0) {
+      var taxRateR = getItbisRate();
+      var netSum = 0, taxSum = 0;
+      var realRows = realApu.items.map(function (r) {
+        var rType = r.type || (String(r.code || '').indexOf('MO-') === 0 ? 'MO' : (String(r.code || '').indexOf('EQ-') === 0 ? 'EQ' : 'MAT'));
+        var qty = Number(r.qty) || 0;
+        var price = Number(r.price) || 0;
+        var sub = qty * price;
+        var tax = (rType === 'MAT' || rType === 'EQ') ? sub * taxRateR : 0;
+        netSum += sub;
+        taxSum += tax;
+        return '<tr>' +
+          '<td><code>' + (r.code || '') + '</code></td>' +
+          '<td>' + rType + '</td>' +
+          '<td>' + (r.desc || r.name || '') + '</td>' +
+          '<td>' + (r.unit || '') + '</td>' +
+          '<td class="num">' + qty.toFixed(3) + '</td>' +
+          '<td class="num">0%</td>' +
+          '<td class="num">RD$ ' + fmt(price) + '</td>' +
+          '<td class="num" style="color:#0369a1;">RD$ ' + fmt(tax) + '</td>' +
+          '<td class="num"><strong>RD$ ' + fmt(sub + tax) + '</strong></td>' +
+          '<td>APU N4 2025</td>' +
+        '</tr>';
+      }).join('');
+      realRows += '<tr style="background:#f1f5f9; font-weight:800;">' +
+        '<td colspan="7" class="num">Total Calculado del APU (Neto: RD$ ' + fmt(netSum) + ' · ITBIS: RD$ ' + fmt(taxSum) + '):</td>' +
+        '<td class="num" style="color:#0369a1;">RD$ ' + fmt(taxSum) + '</td>' +
+        '<td class="num">RD$ ' + fmt(netSum + taxSum) + '</td>' +
+        '<td></td></tr>';
+      setHtml('apuMeta',
+        '<strong>' + it.code + '</strong> · ' + it.desc +
+        ' | Unidad: <strong>' + (realApu.unit || it.unit || '') + '</strong>' +
+        ' | P.U. Neto: <strong>RD$ ' + fmt(netSum) + '</strong>' +
+        ' | ITBIS: <strong>RD$ ' + fmt(taxSum) + '</strong>' +
+        ' | P.U. Total: <strong>RD$ ' + fmt(netSum + taxSum) + '</strong>'
+      );
+      setHtml('apuComponentsBody', realRows);
+      return;
+    }
 
   var br = calcItemAPUBreakdown(it);
   var moSubtotal = br.moSubtotal;
