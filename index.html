@@ -1614,6 +1614,32 @@ function calcItemAPUBreakdown(it) {
     var basePU = (it && it.pu) ? it.pu : 0;
     return { netPU: basePU, taxPU: 0, totalPU: basePU, moSubtotal: 0, herrSubtotal: 0 };
   }
+  var realApu = (typeof window.getN4APU === 'function') ? window.getN4APU(it.code) : null;
+  if (realApu && Array.isArray(realApu.items) && realApu.items.length > 0) {
+    var taxRateR = getItbisRate();
+    var netR = 0, taxR = 0, moR = 0;
+    realApu.items.forEach(function (r) {
+      var rType = r.type || (String(r.code || '').indexOf('MO-') === 0 ? 'MO' : (String(r.code || '').indexOf('EQ-') === 0 ? 'EQ' : 'MAT'));
+      var qty = Number(r.qty) || 0;
+      var desp = Number(r.waste || r.desp || r.desperdicio || 0);
+      var price = Number(r.price) || 0;
+      var sub = qty * (1 + desp / 100) * price;
+      netR += sub;
+      if (rType === 'MAT' || rType === 'EQ') {
+        taxR += sub * taxRateR;
+      }
+      if (rType === 'MO') {
+        moR += sub;
+      }
+    });
+    return {
+      netPU: netR,
+      taxPU: taxR,
+      totalPU: netR + taxR,
+      moSubtotal: moR,
+      herrSubtotal: 0
+    };
+  }
   var moSubtotal = 0;
   var moTaxableSubtotal = 0;
   var nonHerrNet = 0;
