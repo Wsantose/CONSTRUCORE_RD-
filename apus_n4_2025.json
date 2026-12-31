@@ -1780,9 +1780,9 @@
         "qty": 1.00,
         "price": 750.0,
         "subtotal": 750.0
-      },
+      }
     ],
-    "direct_cost": 984.0
+    "direct_cost": 750.0
   },
   "APU-08-11-00-01": {
     "code": "APU-08-11-00-01",
