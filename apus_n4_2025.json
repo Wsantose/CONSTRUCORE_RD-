@@ -4598,5 +4598,890 @@
       }
     ],
     "direct_cost": 62400.0
-  }
+  }, 
+  "APU-03-30-00-02": {
+    "code": "APU-03-30-00-02",
+    "name": "Platea de fundación e=25 cm. Acero 3/8\"@20 cm AD, 2 camadas. Hormigón industrial f'c=210 kg/cm².",
+    "unit": "m3",
+    "csi_div": "Div. 03",
+    "csi_section": "03 30 00",
+    "items": [
+      {
+        "code": "MAT-03-31-00-02",
+        "name": "Hormigón f'c 210 kg/cm²",
+        "unit": "m³",
+        "qty": 1,
+        "desp": 5,
+        "price": 7312.93,
+        "subtotal": 7678.58
+      },
+      {
+        "code": "MAT-03-20-00-01",
+        "name": "Varilla Grado 60 3/8\"",
+        "unit": "qq",
+        "qty": 1.1,
+        "desp": 0,
+        "price": 2637.76,
+        "subtotal": 2901.54
+      },
+      {
+        "code": "MAT-03-20-00-07",
+        "name": "Alambre galvanizado cal. #16",
+        "unit": "lb",
+        "qty": 2.2,
+        "desp": 0,
+        "price": 43.94,
+        "subtotal": 96.67
+      },
+      {
+        "code": "MAT-03-31-00-05",
+        "name": "Servicio de colocación hormigón",
+        "unit": "m³",
+        "qty": 1,
+        "desp": 0,
+        "price": 135,
+        "subtotal": 135
+      },
+      {
+        "code": "MO-03-20-00-02",
+        "name": "Armado y colocación de acero en platea",
+        "unit": "qq",
+        "qty": 1.1,
+        "desp": 0,
+        "price": 500,
+        "subtotal": 550
+      },
+      {
+        "code": "MO-03-00-00-01",
+        "name": "Brigada albañil + ayudante (vaciado)",
+        "unit": "Día",
+        "qty": 0.15,
+        "desp": 0,
+        "price": 5150,
+        "subtotal": 772.5
+      }
+    ],
+    "direct_cost": 12134.29
+  },
+  "APU-03-30-00-03": {
+    "code": "APU-03-30-00-03",
+    "name": "Zapata de muro blocks de 15 cm. a=0.60 m, e=0.10 m. Acero long. 4#3 + transv. #3@0.15 m. Hormigón f'c=210 kg/cm².",
+    "unit": "m3",
+    "csi_div": "Div. 03",
+    "csi_section": "03 30 00",
+    "items": [
+      {
+        "code": "MAT-03-31-00-02",
+        "name": "Hormigón f'c 210 kg/cm²",
+        "unit": "m³",
+        "qty": 1,
+        "desp": 5,
+        "price": 7312.93,
+        "subtotal": 7678.58
+      },
+      {
+        "code": "MAT-03-20-00-01",
+        "name": "Varilla Grado 60 3/8\"",
+        "unit": "qq",
+        "qty": 1.4,
+        "desp": 0,
+        "price": 2637.76,
+        "subtotal": 3692.86
+      },
+      {
+        "code": "MAT-03-20-00-07",
+        "name": "Alambre galvanizado cal. #16",
+        "unit": "lb",
+        "qty": 2.5,
+        "desp": 0,
+        "price": 43.94,
+        "subtotal": 109.85
+      },
+      {
+        "code": "MAT-03-31-00-05",
+        "name": "Servicio de colocación hormigón",
+        "unit": "m³",
+        "qty": 1,
+        "desp": 0,
+        "price": 135,
+        "subtotal": 135
+      },
+      {
+        "code": "MO-03-20-00-02",
+        "name": "Armado y colocación de acero en zapata de muro",
+        "unit": "qq",
+        "qty": 1.4,
+        "desp": 0,
+        "price": 500,
+        "subtotal": 700
+      },
+      {
+        "code": "MO-03-00-00-01",
+        "name": "Brigada albañil + ayudante (vaciado)",
+        "unit": "Día",
+        "qty": 0.2,
+        "desp": 0,
+        "price": 5150,
+        "subtotal": 1030
+      }
+    ],
+    "direct_cost": 13346.29
+  },
+  "APU-03-30-00-04": {
+    "code": "APU-03-30-00-04",
+    "name": "Zapata de muro escalera 15 cm. a=0.60 m, e=0.10 m. Acero #4@20 cm AD. Hormigón f'c=210 kg/cm².",
+    "unit": "m3",
+    "csi_div": "Div. 03",
+    "csi_section": "03 30 00",
+    "items": [
+      {
+        "code": "MAT-03-31-00-02",
+        "name": "Hormigón f'c 210 kg/cm²",
+        "unit": "m³",
+        "qty": 1,
+        "desp": 5,
+        "price": 7312.93,
+        "subtotal": 7678.58
+      },
+      {
+        "code": "MAT-03-20-00-02",
+        "name": "Varilla Grado 60 1/2\"",
+        "unit": "qq",
+        "qty": 1.85,
+        "desp": 0,
+        "price": 2601.25,
+        "subtotal": 4812.31
+      },
+      {
+        "code": "MAT-03-20-00-07",
+        "name": "Alambre galvanizado cal. #16",
+        "unit": "lb",
+        "qty": 3.5,
+        "desp": 0,
+        "price": 43.94,
+        "subtotal": 153.79
+      },
+      {
+        "code": "MAT-03-31-00-05",
+        "name": "Servicio de colocación hormigón",
+        "unit": "m³",
+        "qty": 1,
+        "desp": 0,
+        "price": 135,
+        "subtotal": 135
+      },
+      {
+        "code": "MO-03-20-00-02",
+        "name": "Armado y colocación de acero en zapata escalera",
+        "unit": "qq",
+        "qty": 1.85,
+        "desp": 0,
+        "price": 500,
+        "subtotal": 925
+      },
+      {
+        "code": "MO-03-00-00-01",
+        "name": "Brigada albañil + ayudante (vaciado)",
+        "unit": "Día",
+        "qty": 0.2,
+        "desp": 0,
+        "price": 5150,
+        "subtotal": 1030
+      }
+    ],
+    "direct_cost": 14734.68
+  },
+  "APU-03-30-00-05": {
+    "code": "APU-03-30-00-05",
+    "name": "Zapata muro cisterna 68x15 cm. Acero longitudinal 5#4 + transversal #3@15 cm.",
+    "unit": "m3",
+    "csi_div": "Div. 03",
+    "csi_section": "03 30 00",
+    "items": [
+      {
+        "code": "MAT-03-31-00-02",
+        "name": "Hormigón f'c 210 kg/cm²",
+        "unit": "m³",
+        "qty": 1,
+        "desp": 5,
+        "price": 7312.93,
+        "subtotal": 7678.58
+      },
+      {
+        "code": "MAT-03-20-00-02",
+        "name": "Varilla Grado 60 1/2\"",
+        "unit": "qq",
+        "qty": 1.1,
+        "desp": 0,
+        "price": 2601.25,
+        "subtotal": 2861.38
+      },
+      {
+        "code": "MAT-03-20-00-01",
+        "name": "Varilla Grado 60 3/8\"",
+        "unit": "qq",
+        "qty": 0.65,
+        "desp": 0,
+        "price": 2637.76,
+        "subtotal": 1714.54
+      },
+      {
+        "code": "MAT-03-20-00-07",
+        "name": "Alambre galvanizado cal. #16",
+        "unit": "lb",
+        "qty": 3.2,
+        "desp": 0,
+        "price": 43.94,
+        "subtotal": 140.61
+      },
+      {
+        "code": "MAT-03-31-00-05",
+        "name": "Servicio de colocación hormigón",
+        "unit": "m³",
+        "qty": 1,
+        "desp": 0,
+        "price": 135,
+        "subtotal": 135
+      },
+      {
+        "code": "MO-03-20-00-02",
+        "name": "Armado y colocación de acero en zapata cisterna",
+        "unit": "qq",
+        "qty": 1.75,
+        "desp": 0,
+        "price": 500,
+        "subtotal": 875
+      },
+      {
+        "code": "MO-03-00-00-01",
+        "name": "Brigada albañil + ayudante (vaciado)",
+        "unit": "Día",
+        "qty": 0.2,
+        "desp": 0,
+        "price": 5150,
+        "subtotal": 1030
+      }
+    ],
+    "direct_cost": 14435.11
+  },
+  "APU-03-30-00-06": {
+    "code": "APU-03-30-00-06",
+    "name": "Zapata Z1. 1.00x1.00 m, e=0.10 m. Acero #4@10 cm AD, 2 camadas. Hormigón f'c=210 kg/cm².",
+    "unit": "m3",
+    "csi_div": "Div. 03",
+    "csi_section": "03 30 00",
+    "items": [
+      {
+        "code": "MAT-03-31-00-02",
+        "name": "Hormigón f'c 210 kg/cm²",
+        "unit": "m³",
+        "qty": 1,
+        "desp": 5,
+        "price": 7312.93,
+        "subtotal": 7678.58
+      },
+      {
+        "code": "MAT-03-20-00-02",
+        "name": "Varilla Grado 60 1/2\"",
+        "unit": "qq",
+        "qty": 1.85,
+        "desp": 0,
+        "price": 2601.25,
+        "subtotal": 4812.31
+      },
+      {
+        "code": "MAT-03-20-00-07",
+        "name": "Alambre galvanizado cal. #16",
+        "unit": "lb",
+        "qty": 3.5,
+        "desp": 0,
+        "price": 43.94,
+        "subtotal": 153.79
+      },
+      {
+        "code": "MAT-03-30-00-17",
+        "name": "Madera, puntales y clavos p/ encofrado",
+        "unit": "p²",
+        "qty": 12,
+        "desp": 0,
+        "price": 88,
+        "subtotal": 1056
+      },
+      {
+        "code": "MO-03-20-00-02",
+        "name": "Trabajos de aceros en zapata aislada Z1",
+        "unit": "qq",
+        "qty": 1.85,
+        "desp": 0,
+        "price": 500,
+        "subtotal": 925
+      },
+      {
+        "code": "MO-03-30-00-03",
+        "name": "Encofrado y desencofrado madera",
+        "unit": "m²",
+        "qty": 1.8,
+        "desp": 0,
+        "price": 390,
+        "subtotal": 702
+      },
+      {
+        "code": "MO-03-00-00-01",
+        "name": "Brigada albañil + ayudante (vaciado)",
+        "unit": "Día",
+        "qty": 0.2,
+        "desp": 0,
+        "price": 5150,
+        "subtotal": 1030
+      }
+    ],
+    "direct_cost": 16357.68
+  },
+  "APU-03-30-00-07": {
+    "code": "APU-03-30-00-07",
+    "name": "Muro rampa escalera e=15 cm. Hormigón f'c=210 kg/cm². Acero Av 1/2\"@20 cm + AH 3/8\"@20 cm, 2 caras.",
+    "unit": "m3",
+    "csi_div": "Div. 03",
+    "csi_section": "03 30 00",
+    "items": [
+      {
+        "code": "MAT-03-31-00-02",
+        "name": "Hormigón f'c 210 kg/cm²",
+        "unit": "m³",
+        "qty": 1,
+        "desp": 5,
+        "price": 7312.93,
+        "subtotal": 7678.58
+      },
+      {
+        "code": "MAT-03-20-00-02",
+        "name": "Varilla Grado 60 1/2\"",
+        "unit": "qq",
+        "qty": 1.35,
+        "desp": 0,
+        "price": 2601.25,
+        "subtotal": 3511.69
+      },
+      {
+        "code": "MAT-03-20-00-01",
+        "name": "Varilla Grado 60 3/8\"",
+        "unit": "qq",
+        "qty": 0.75,
+        "desp": 0,
+        "price": 2637.76,
+        "subtotal": 1978.32
+      },
+      {
+        "code": "MAT-03-20-00-07",
+        "name": "Alambre galvanizado cal. #16",
+        "unit": "lb",
+        "qty": 4,
+        "desp": 0,
+        "price": 43.94,
+        "subtotal": 175.76
+      },
+      {
+        "code": "MAT-03-30-00-17",
+        "name": "Madera, puntales y clavos p/ encofrado",
+        "unit": "p²",
+        "qty": 20,
+        "desp": 0,
+        "price": 88,
+        "subtotal": 1760
+      },
+      {
+        "code": "MO-03-20-00-02",
+        "name": "Armado y colocación de acero en muro",
+        "unit": "qq",
+        "qty": 2.1,
+        "desp": 0,
+        "price": 500,
+        "subtotal": 1050
+      },
+      {
+        "code": "MO-03-30-00-03",
+        "name": "Encofrado y desencofrado madera",
+        "unit": "m²",
+        "qty": 13.3,
+        "desp": 0,
+        "price": 390,
+        "subtotal": 5187
+      },
+      {
+        "code": "MO-03-00-00-01",
+        "name": "Brigada albañil + ayudante (vaciado)",
+        "unit": "Día",
+        "qty": 0.25,
+        "desp": 0,
+        "price": 5150,
+        "subtotal": 1287.5
+      }
+    ],
+    "direct_cost": 22628.85
+  },
+  "APU-03-30-00-08": {
+    "code": "APU-03-30-00-08",
+    "name": "Columnas CF1 15x40 cm (4 niveles). Hormigón f'c=210 kg/cm². Acero 8#4 + 2x3/8\"@15 cm.",
+    "unit": "m3",
+    "csi_div": "Div. 03",
+    "csi_section": "03 30 00",
+    "items": [
+      {
+        "code": "MAT-03-31-00-02",
+        "name": "Hormigón f'c 210 kg/cm²",
+        "unit": "m³",
+        "qty": 1,
+        "desp": 5,
+        "price": 7312.93,
+        "subtotal": 7678.58
+      },
+      {
+        "code": "MAT-03-20-00-02",
+        "name": "Varilla Grado 60 1/2\"",
+        "unit": "qq",
+        "qty": 2.9,
+        "desp": 0,
+        "price": 2601.25,
+        "subtotal": 7543.62
+      },
+      {
+        "code": "MAT-03-20-00-01",
+        "name": "Varilla Grado 60 3/8\"",
+        "unit": "qq",
+        "qty": 1.15,
+        "desp": 0,
+        "price": 2637.76,
+        "subtotal": 3033.42
+      },
+      {
+        "code": "MAT-03-20-00-07",
+        "name": "Alambre galvanizado cal. #16",
+        "unit": "lb",
+        "qty": 6,
+        "desp": 0,
+        "price": 43.94,
+        "subtotal": 263.64
+      },
+      {
+        "code": "MAT-03-30-00-17",
+        "name": "Madera, puntales y clavos p/ encofrado",
+        "unit": "p²",
+        "qty": 22,
+        "desp": 0,
+        "price": 88,
+        "subtotal": 1936
+      },
+      {
+        "code": "MO-03-20-00-02",
+        "name": "Armado y colocación de acero en columnas",
+        "unit": "qq",
+        "qty": 4.05,
+        "desp": 0,
+        "price": 500,
+        "subtotal": 2025
+      },
+      {
+        "code": "MO-03-30-00-03",
+        "name": "Encofrado y desencofrado madera",
+        "unit": "m²",
+        "qty": 18.3,
+        "desp": 0,
+        "price": 390,
+        "subtotal": 7137
+      },
+      {
+        "code": "MO-03-00-00-01",
+        "name": "Brigada albañil + ayudante (vaciado)",
+        "unit": "Día",
+        "qty": 0.3,
+        "desp": 0,
+        "price": 5150,
+        "subtotal": 1545
+      }
+    ],
+    "direct_cost": 31162.26
+  },
+  "APU-03-30-00-09": {
+    "code": "APU-03-30-00-09",
+    "name": "Dinteles 0.15x0.20 m. Hormigón f'c=210 kg/cm². Acero 5#3 + estribos Ø3/8\"@0.20 m.",
+    "unit": "m3",
+    "csi_div": "Div. 03",
+    "csi_section": "03 30 00",
+    "items": [
+      {
+        "code": "MAT-03-31-00-02",
+        "name": "Hormigón f'c 210 kg/cm²",
+        "unit": "m³",
+        "qty": 1,
+        "desp": 5,
+        "price": 7312.93,
+        "subtotal": 7678.58
+      },
+      {
+        "code": "MAT-03-20-00-01",
+        "name": "Varilla Grado 60 3/8\"",
+        "unit": "qq",
+        "qty": 2.4,
+        "desp": 0,
+        "price": 2637.76,
+        "subtotal": 6330.62
+      },
+      {
+        "code": "MAT-03-20-00-07",
+        "name": "Alambre galvanizado cal. #16",
+        "unit": "lb",
+        "qty": 4.5,
+        "desp": 0,
+        "price": 43.94,
+        "subtotal": 197.73
+      },
+      {
+        "code": "MAT-03-30-00-17",
+        "name": "Madera, puntales y clavos p/ encofrado",
+        "unit": "p²",
+        "qty": 18,
+        "desp": 0,
+        "price": 88,
+        "subtotal": 1584
+      },
+      {
+        "code": "MO-03-20-00-02",
+        "name": "Armado y colocación de acero en dinteles",
+        "unit": "qq",
+        "qty": 2.4,
+        "desp": 0,
+        "price": 500,
+        "subtotal": 1200
+      },
+      {
+        "code": "MO-03-30-00-03",
+        "name": "Encofrado y desencofrado madera",
+        "unit": "m²",
+        "qty": 13.3,
+        "desp": 0,
+        "price": 390,
+        "subtotal": 5187
+      },
+      {
+        "code": "MO-03-00-00-01",
+        "name": "Brigada albañil + ayudante (vaciado)",
+        "unit": "Día",
+        "qty": 0.3,
+        "desp": 0,
+        "price": 5150,
+        "subtotal": 1545
+      }
+    ],
+    "direct_cost": 23722.93
+  },
+  "APU-03-30-00-10": {
+    "code": "APU-03-30-00-10",
+    "name": "Vigas de amarre y entrepiso V1/V2 0.15x0.28 m. Hormigón f'c=210 kg/cm² bombeado.",
+    "unit": "m3",
+    "csi_div": "Div. 03",
+    "csi_section": "03 30 00",
+    "items": [
+      {
+        "code": "MAT-03-31-00-02",
+        "name": "Hormigón f'c 210 kg/cm²",
+        "unit": "m³",
+        "qty": 1,
+        "desp": 5,
+        "price": 7312.93,
+        "subtotal": 7678.58
+      },
+      {
+        "code": "MAT-03-20-00-02",
+        "name": "Varilla Grado 60 1/2\"",
+        "unit": "qq",
+        "qty": 1.05,
+        "desp": 0,
+        "price": 2601.25,
+        "subtotal": 2731.31
+      },
+      {
+        "code": "MAT-03-20-00-01",
+        "name": "Varilla Grado 60 3/8\"",
+        "unit": "qq",
+        "qty": 1.35,
+        "desp": 0,
+        "price": 2637.76,
+        "subtotal": 3560.98
+      },
+      {
+        "code": "MAT-03-20-00-07",
+        "name": "Alambre galvanizado cal. #16",
+        "unit": "lb",
+        "qty": 4.5,
+        "desp": 0,
+        "price": 43.94,
+        "subtotal": 197.73
+      },
+      {
+        "code": "MAT-03-30-00-17",
+        "name": "Madera, puntales y clavos p/ encofrado",
+        "unit": "p²",
+        "qty": 20,
+        "desp": 0,
+        "price": 88,
+        "subtotal": 1760
+      },
+      {
+        "code": "MAT-03-31-00-05",
+        "name": "Servicio de colocación/bombeo hormigón",
+        "unit": "m³",
+        "qty": 1,
+        "desp": 0,
+        "price": 135,
+        "subtotal": 135
+      },
+      {
+        "code": "MO-03-20-00-02",
+        "name": "Armado y colocación de acero en vigas",
+        "unit": "qq",
+        "qty": 2.4,
+        "desp": 0,
+        "price": 500,
+        "subtotal": 1200
+      },
+      {
+        "code": "MO-03-30-00-03",
+        "name": "Encofrado y desencofrado madera",
+        "unit": "m²",
+        "qty": 14.3,
+        "desp": 0,
+        "price": 390,
+        "subtotal": 5577
+      },
+      {
+        "code": "MO-03-00-00-01",
+        "name": "Brigada albañil + ayudante (vaciado)",
+        "unit": "Día",
+        "qty": 0.25,
+        "desp": 0,
+        "price": 5150,
+        "subtotal": 1287.5
+      }
+    ],
+    "direct_cost": 24128.1
+  },
+  "APU-03-30-00-11": {
+    "code": "APU-03-30-00-11",
+    "name": "Losas planas h=12 cm y vuelo h=15 cm. Hormigón industrial f'c=210 kg/cm².",
+    "unit": "m3",
+    "csi_div": "Div. 03",
+    "csi_section": "03 30 00",
+    "items": [
+      {
+        "code": "MAT-03-31-00-02",
+        "name": "Hormigón f'c 210 kg/cm²",
+        "unit": "m³",
+        "qty": 1,
+        "desp": 5,
+        "price": 7312.93,
+        "subtotal": 7678.58
+      },
+      {
+        "code": "MAT-03-20-00-01",
+        "name": "Varilla Grado 60 3/8\"",
+        "unit": "qq",
+        "qty": 1.25,
+        "desp": 0,
+        "price": 2637.76,
+        "subtotal": 3297.2
+      },
+      {
+        "code": "MAT-03-20-00-02",
+        "name": "Varilla Grado 60 1/2\" (vuelo)",
+        "unit": "qq",
+        "qty": 0.35,
+        "desp": 0,
+        "price": 2601.25,
+        "subtotal": 910.44
+      },
+      {
+        "code": "MAT-03-20-00-07",
+        "name": "Alambre galvanizado cal. #16",
+        "unit": "lb",
+        "qty": 3.5,
+        "desp": 0,
+        "price": 43.94,
+        "subtotal": 153.79
+      },
+      {
+        "code": "MAT-03-30-00-17",
+        "name": "Madera, puntales y clavos p/ encofrado",
+        "unit": "p²",
+        "qty": 18,
+        "desp": 0,
+        "price": 88,
+        "subtotal": 1584
+      },
+      {
+        "code": "MAT-03-31-00-05",
+        "name": "Servicio de colocación/bombeo hormigón",
+        "unit": "m³",
+        "qty": 1,
+        "desp": 0,
+        "price": 135,
+        "subtotal": 135
+      },
+      {
+        "code": "MO-03-20-00-02",
+        "name": "Armado y colocación de acero en losas",
+        "unit": "qq",
+        "qty": 1.6,
+        "desp": 0,
+        "price": 500,
+        "subtotal": 800
+      },
+      {
+        "code": "MO-03-30-00-03",
+        "name": "Encofrado y desencofrado madera",
+        "unit": "m²",
+        "qty": 8.33,
+        "desp": 0,
+        "price": 390,
+        "subtotal": 3248.7
+      },
+      {
+        "code": "MO-03-00-00-01",
+        "name": "Brigada albañil + ayudante (vaciado)",
+        "unit": "Día",
+        "qty": 0.2,
+        "desp": 0,
+        "price": 5150,
+        "subtotal": 1030
+      }
+    ],
+    "direct_cost": 18837.71
+  },
+  "APU-03-30-00-12": {
+    "code": "APU-03-30-00-12",
+    "name": "Rampa y escalones de escalera h=15 cm (4 tramos). Acero 1/2\"@20 cm L.L. + 3/8\"@20 cm L.C. Hormigón f'c=210 kg/cm².",
+    "unit": "m3",
+    "csi_div": "Div. 03",
+    "csi_section": "03 30 00",
+    "items": [
+      {
+        "code": "MAT-03-31-00-02",
+        "name": "Hormigón f'c 210 kg/cm²",
+        "unit": "m³",
+        "qty": 1,
+        "desp": 5,
+        "price": 7312.93,
+        "subtotal": 7678.58
+      },
+      {
+        "code": "MAT-03-20-00-02",
+        "name": "Varilla Grado 60 1/2\"",
+        "unit": "qq",
+        "qty": 0.9,
+        "desp": 0,
+        "price": 2601.25,
+        "subtotal": 2341.12
+      },
+      {
+        "code": "MAT-03-20-00-01",
+        "name": "Varilla Grado 60 3/8\"",
+        "unit": "qq",
+        "qty": 0.5,
+        "desp": 0,
+        "price": 2637.76,
+        "subtotal": 1318.88
+      },
+      {
+        "code": "MAT-03-20-00-07",
+        "name": "Alambre galvanizado cal. #16",
+        "unit": "lb",
+        "qty": 3,
+        "desp": 0,
+        "price": 43.94,
+        "subtotal": 131.82
+      },
+      {
+        "code": "MAT-03-30-00-17",
+        "name": "Madera, puntales y clavos p/ encofrado",
+        "unit": "p²",
+        "qty": 20,
+        "desp": 0,
+        "price": 88,
+        "subtotal": 1760
+      },
+      {
+        "code": "MO-03-20-00-02",
+        "name": "Armado y colocación de acero en escalera",
+        "unit": "qq",
+        "qty": 1.4,
+        "desp": 0,
+        "price": 500,
+        "subtotal": 700
+      },
+      {
+        "code": "MO-03-30-00-03",
+        "name": "Encofrado y desencofrado escalera",
+        "unit": "m²",
+        "qty": 10,
+        "desp": 0,
+        "price": 390,
+        "subtotal": 3900
+      },
+      {
+        "code": "MO-03-00-00-01",
+        "name": "Brigada albañil + ayudante (vaciado)",
+        "unit": "Día",
+        "qty": 0.3,
+        "desp": 0,
+        "price": 5150,
+        "subtotal": 1545
+      }
+    ],
+    "direct_cost": 19375.4
+  },
+  "APU-03-30-00-13": {
+    "code": "APU-03-30-00-13",
+    "name": "Losa piso parqueos aptos. h=10 cm. Malla electrosoldada D2.3x2.3 (10x10 cm). Hormigón industrial f'c=210 kg/cm².",
+    "unit": "m3",
+    "csi_div": "Div. 03",
+    "csi_section": "03 30 00",
+    "items": [
+      {
+        "code": "MAT-03-31-00-02",
+        "name": "Hormigón f'c 210 kg/cm²",
+        "unit": "m³",
+        "qty": 1,
+        "desp": 5,
+        "price": 7312.93,
+        "subtotal": 7678.58
+      },
+      {
+        "code": "MAT-03-20-00-08",
+        "name": "Malla electrosoldada D2.3x2.3 (10x10 cm)",
+        "unit": "m²",
+        "qty": 10,
+        "desp": 10,
+        "price": 195,
+        "subtotal": 2145
+      },
+      {
+        "code": "MAT-03-31-00-05",
+        "name": "Servicio de colocación hormigón",
+        "unit": "m³",
+        "qty": 1,
+        "desp": 0,
+        "price": 135,
+        "subtotal": 135
+      },
+      {
+        "code": "MO-03-00-00-01",
+        "name": "Brigada albañil + ayudante (vaciado y terminación)",
+        "unit": "Día",
+        "qty": 0.25,
+        "desp": 0,
+        "price": 5150,
+        "subtotal": 1287.5
+      }
+    ],
+    "direct_cost": 11246.08
+}
 }
