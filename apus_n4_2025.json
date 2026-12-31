@@ -1781,22 +1781,6 @@
         "price": 750.0,
         "subtotal": 750.0
       },
-      {
-        "code": "MAT-07-14-00-20",
-        "name": "Primer / Sellador Acrílico de Imprimación (Galón)",
-        "unit": "gal",
-        "qty": 0.05,
-        "price": 1180.0,
-        "subtotal": 59.0
-      },
-      {
-        "code": "MO-07-14-00-03",
-        "name": "Lona Asfáltica. Acarreo, Instalación y Terminacion de Juntas",
-        "unit": "m2",
-        "qty": 1.0,
-        "price": 100.0,
-        "subtotal": 100.0
-      }
     ],
     "direct_cost": 984.0
   },
