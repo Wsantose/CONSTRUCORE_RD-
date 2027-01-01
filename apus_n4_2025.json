@@ -2033,7 +2033,7 @@
       },
       {
         "code": "MAT-03-30-00-10",
-        "name": "Arena de Panete Rio",
+        "name": "Arena de Pañete Rio",
         "unit": "m3",
         "qty": 0.015,
         "price": 1700.0,
@@ -2067,7 +2067,7 @@
       },
       {
         "code": "MAT-03-30-00-10",
-        "name": "Arena de Panete Rio",
+        "name": "Arena de Pañete Rio",
         "unit": "m3",
         "qty": 0.035,
         "price": 1700.0,
@@ -2083,7 +2083,7 @@
       },
       {
         "code": "MO-09-24-00-03",
-        "name": "Pa馿te en mezcla en Muros Exteriores",
+        "name": "Pañete en mezcla en Muros Exteriores",
         "unit": "m2",
         "qty": 1.0,
         "price": 200.0,
@@ -2109,7 +2109,7 @@
       },
       {
         "code": "MAT-03-30-00-10",
-        "name": "Arena de Panete Rio",
+        "name": "Arena de Pañete Rio",
         "unit": "m3",
         "qty": 0.032,
         "price": 1700.0,
@@ -2117,7 +2117,7 @@
       },
       {
         "code": "MO-09-24-00-04",
-        "name": "Pa馿te en mezcla en Muros Interiores",
+        "name": "Pañete en mezcla en Muros Interiores",
         "unit": "m2",
         "qty": 1.0,
         "price": 200.0,
@@ -2151,7 +2151,7 @@
       },
       {
         "code": "MO-09-24-00-10",
-        "name": "Pa馿te en Techo",
+        "name": "Pañete en Techo",
         "unit": "m2",
         "qty": 1.0,
         "price": 250.0,
@@ -2227,7 +2227,7 @@
       },
       {
         "code": "MAT-03-30-00-10",
-        "name": "Arena de Panete Rio",
+        "name": "Arena de Pañete Rio",
         "unit": "m3",
         "qty": 0.008,
         "price": 1700.0,
@@ -2419,7 +2419,7 @@
       },
       {
         "code": "MO-09-30-00-08",
-        "name": "Escalones revestidos de cer醡ica. incluyendo huella y contrahuella",
+        "name": "Escalones revestidos de ceramica. incluyendo huella y contrahuella",
         "unit": "m",
         "qty": 1.0,
         "price": 450.0,
@@ -2469,7 +2469,7 @@
       },
       {
         "code": "MO-09-30-00-10",
-        "name": "Colocació en paredes de losetas de cer醡ica de 30 x 60cms.",
+        "name": "Colocación en paredes de losetas de ceramica de 30 x 60cms.",
         "unit": "m2",
         "qty": 1.0,
         "price": 600.0,
@@ -3963,7 +3963,7 @@
 "items": [
 {
 "code": "MAT-26-05-00-01",
-"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"name": "Tubería PVC conduits 3/4\" eléctrica",
 "unit": "m",
 "qty": 3.5,
 "desp": 5,
@@ -4009,7 +4009,7 @@
 "items": [
 {
 "code": "MAT-26-05-00-01",
-"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"name": "Tubería PVC conduits 3/4\" eléctrica",
 "unit": "m",
 "qty": 3.0,
 "desp": 5,
@@ -4055,7 +4055,7 @@
 "items": [
 {
 "code": "MAT-26-05-00-01",
-"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"name": "Tubería PVC conduits 3/4\" eléctrica",
 "unit": "m",
 "qty": 8.0,
 "desp": 5,
@@ -4101,7 +4101,7 @@
 "items": [
 {
 "code": "MAT-26-05-00-07",
-"name": "Tubería PVC conduits 1\" SCH-40 eléctrica",
+"name": "Tubería PVC conduits 1\" eléctrica",
 "unit": "m",
 "qty": 10.0,
 "desp": 5,
@@ -4147,7 +4147,7 @@
 "items": [
 {
 "code": "MAT-26-05-00-01",
-"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"name": "Tubería PVC conduits 3/4\" eléctrica",
 "unit": "m",
 "qty": 2.5,
 "desp": 5,
@@ -4193,7 +4193,7 @@
 "items": [
 {
 "code": "MAT-26-05-00-01",
-"name": "Tubería PVC conduits 3/4" SCH-40 eléctrica",
+"name": "Tubería PVC conduits 3/4\" eléctrica",
 "unit": "m",
 "qty": 2.8,
 "desp": 5,
@@ -4239,7 +4239,7 @@
 "items": [
 {
 "code": "MAT-26-05-00-01",
-"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"name": "Tubería PVC conduits 3/4\" eléctrica",
 "unit": "m",
 "qty": 3.5,
 "desp": 5,
@@ -4285,7 +4285,7 @@
 "items": [
 {
 "code": "MAT-26-05-00-01",
-"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"name": "Tubería PVC conduits 3/4\" eléctrica",
 "unit": "m",
 "qty": 4.0,
 "desp": 5,
@@ -4331,7 +4331,7 @@
 "items": [
 {
 "code": "MAT-26-05-00-01",
-"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"name": "Tubería PVC conduits 3/4\" eléctrica",
 "unit": "m",
 "qty": 3.5,
 "desp": 5,
@@ -4377,12 +4377,12 @@
 "items": [
 {
 "code": "MAT-26-05-00-01",
-"name": "Tubería PVC conduits 1/2\" eléctrica",
+"name": "Tubería PVC conduits 3/4\" eléctrica",
 "unit": "m",
 "qty": 3.0,
 "desp": 5,
-"price": 48.0,
-"subtotal": 151.2
+"price": 62.0,
+"subtotal": 195.3
 },
 {
 "code": "MAT-26-05-00-09",
@@ -4423,12 +4423,12 @@
 "items": [
 {
 "code": "MAT-26-05-00-01",
-"name": "Tubería PVC conduits 1/2\"  S\" eléctrica",
+"name": "Tubería PVC conduits 3/4\" eléctrica",
 "unit": "m",
 "qty": 3.0,
 "desp": 5,
-"price": 48.0,
-"subtotal": 151.2
+"price": 62.0,
+"subtotal": 195.3
 },
 {
 "code": "MAT-26-05-00-09",
@@ -4469,7 +4469,7 @@
 "items": [
 {
 "code": "MAT-26-05-00-01",
-"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"name": "Tubería PVC conduits 3/4\" eléctrica",
 "unit": "m",
 "qty": 4.0,
 "desp": 5,
@@ -4515,7 +4515,7 @@
 "items": [
 {
 "code": "MAT-26-05-00-01",
-"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"name": "Tubería PVC conduits 3/4\" eléctrica",
 "unit": "m",
 "qty": 3.5,
 "desp": 5,
@@ -4561,7 +4561,7 @@
 "items": [
 {
 "code": "MAT-26-05-00-01",
-"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"name": "Tubería PVC conduits 3/4\" eléctrica",
 "unit": "m",
 "qty": 3.5,
 "desp": 5,
@@ -4607,7 +4607,7 @@
 "items": [
 {
 "code": "MAT-26-05-00-01",
-"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"name": "Tubería PVC conduits 3/4\" eléctrica",
 "unit": "m",
 "qty": 5.0,
 "desp": 5,
@@ -4653,7 +4653,7 @@
 "items": [
 {
 "code": "MAT-26-05-00-01",
-"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"name": "Tubería PVC conduits 3/4\" eléctrica",
 "unit": "m",
 "qty": 3.5,
 "desp": 5,
@@ -4699,7 +4699,7 @@
 "items": [
 {
 "code": "MAT-26-05-00-01",
-"name": "Tubería PVC conduits 3/4\" SCH-40 eléctrica",
+"name": "Tubería PVC conduits 3/4\" eléctrica",
 "unit": "m",
 "qty": 3.5,
 "desp": 5,
@@ -5429,7 +5429,7 @@
       },
       {
         "code": "MAT-03-20-00-01",
-        "name": "Varilla Grado 60 3/8\"",
+        "name": "Varilla Grado 60 3/8",
         "unit": "qq",
         "qty": 1.4,
         "desp": 0,
@@ -5461,7 +5461,7 @@
         "qty": 16.67,
         "desp": 0,
         "price": 177.50,
-        "subtotal": 700
+        "subtotal": 2,958.93
       },
       {
         "code": "MO-03-00-00-01",
@@ -5566,12 +5566,12 @@
       },
       {
         "code": "MAT-03-20-00-01",
-        "name": "Varilla Grado 60 3/8\"",
+        "name": "Varilla Grado 60 3/8",
         "unit": "m",
         "qty": 9.80,
         "desp": 0,
         "price": 177.50,
-        "subtotal": 1714.54
+        "subtotal": 1739.5
       },
       {
         "code": "MAT-03-20-00-07",
@@ -5610,7 +5610,7 @@
         "subtotal": 1030
       }
     ],
-    "direct_cost": 14435.11
+    "direct_cost": 15299.61
   },
   "APU-03-30-00-06": {
     "code": "APU-03-30-00-06",
@@ -5630,7 +5630,7 @@
       },
       {
         "code": "MAT-03-20-00-02",
-        "name": "Varilla Grado 60 1/2\"",
+        "name": "Varilla Grado 60 1/2",
         "unit": "qq",
         "qty": 1.85,
         "desp": 0,
@@ -5703,7 +5703,7 @@
       },
       {
         "code": "MAT-03-20-00-02",
-        "name": "Varilla Grado 60 1/2\"",
+        "name": "Varilla Grado 60 1/2",
         "unit": "qq",
         "qty": 1.35,
         "desp": 0,
@@ -5794,7 +5794,7 @@
       },
       {
         "code": "MAT-03-20-00-01",
-        "name": "Varilla Grado 60 3/8\"",
+        "name": "Varilla Grado 60 3/8",
         "unit": "qq",
         "qty": 1.15,
         "desp": 0,
@@ -5826,7 +5826,7 @@
         "qty": 16.67,
         "desp": 0,
         "price": 403.33,
-        "subtotal": 2025
+        "subtotal": 6,723.51
       },
       {
         "code": "MO-03-30-00-03",
@@ -5847,7 +5847,7 @@
         "subtotal": 1545
       }
     ],
-    "direct_cost": 31162.26
+    "direct_cost": 35860.77
   },
   "APU-03-30-00-09": {
     "code": "APU-03-30-00-09",
@@ -5867,7 +5867,7 @@
       },
       {
         "code": "MAT-03-20-00-01",
-        "name": "Varilla Grado 60 3/8\"",
+        "name": "Varilla Grado 60 3/8",
         "unit": "qq",
         "qty": 2.4,
         "desp": 0,
@@ -5899,7 +5899,7 @@
         "qty": 33.30,
         "desp": 0,
         "price": 185,
-        "subtotal": 1200
+        "subtotal": 6160.50
       },
       {
         "code": "MO-03-30-00-03",
@@ -5920,7 +5920,7 @@
         "subtotal": 1545
       }
     ],
-    "direct_cost": 23722.93
+    "direct_cost": 28683.43
   },
   "APU-03-30-00-10": {
     "code": "APU-03-30-00-10",
@@ -5940,7 +5940,7 @@
       },
       {
         "code": "MAT-03-20-00-02",
-        "name": "Varilla Grado 60 1/2\"",
+        "name": "Varilla Grado 60 1/2",
         "unit": "qq",
         "qty": 1.05,
         "desp": 0,
@@ -5990,7 +5990,7 @@
         "qty": 23.81,
         "desp": 0,
         "price": 185,
-        "subtotal": 1200
+        "subtotal": 4404.85
       },
       {
         "code": "MO-03-30-00-03",
@@ -6010,8 +6010,8 @@
         "price": 5150,
         "subtotal": 1287.5
       }
-    ],
-    "direct_cost": 24128.1
+    ]
+    "direct_cost": 27332.95
   },
   "APU-03-30-00-11": {
     "code": "APU-03-30-00-11",
@@ -6031,7 +6031,7 @@
       },
       {
         "code": "MAT-03-20-00-01",
-        "name": "Varilla Grado 60 3/8\"",
+        "name": "Varilla Grado 60 3/8",
         "unit": "qq",
         "qty": 1.25,
         "desp": 0,
@@ -6122,7 +6122,7 @@
       },
       {
         "code": "MAT-03-20-00-02",
-        "name": "Varilla Grado 60 1/2\"",
+        "name": "Varilla Grado 60 1/2",
         "unit": "qq",
         "qty": 0.9,
         "desp": 0,
@@ -6131,7 +6131,7 @@
       },
       {
         "code": "MAT-03-20-00-01",
-        "name": "Varilla Grado 60 3/8\"",
+        "name": "Varilla Grado 60 3/8",
         "unit": "qq",
         "qty": 0.5,
         "desp": 0,
