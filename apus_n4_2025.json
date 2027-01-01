@@ -5272,7 +5272,7 @@
 "items": [
 {
 "code": "MAT-32-17-00-01",
-"name": "Paragomas de concreto 6' x 5" x 4.5" prefabricado + anclajes + pintura",
+"name": "Paragomas de concreto 6' x 5\" x 4.5\" prefabricado + anclajes + pintura",
 "unit": "ud",
 "qty": 1.0,
 "desp": 0,
@@ -5321,14 +5321,14 @@
 },
 "APU-32-17-00-03": {
 "code": "APU-32-17-00-03",
-"name": "Letreros para señalización de parqueos en PVC, pintados, 3" x 4" (16.00 ud)",
+"name": "Letreros para señalización de parqueos en PVC, pintados, 3\" x 4\" (16.00 ud)",
 "unit": "ud",
 "csi_div": "Div. 32",
 "csi_section": "32 17 00",
 "items": [
 {
 "code": "MAT-32-17-00-03",
-"name": "Letrero PVC rotulado/pintado 3" x 4" con fijación",
+"name": "Letrero PVC rotulado/pintado 3\" x 4\" con fijación",
 "unit": "ud",
 "qty": 1.0,
 "desp": 0,
